@@ -2,8 +2,12 @@ package com.finquest.api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.scheduling.annotation.EnableAsync;
+import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
+@EnableScheduling // atualização diária das cotações do simulador
+@EnableAsync
 public class ApiApplication {
 
 	public static void main(String[] args) {

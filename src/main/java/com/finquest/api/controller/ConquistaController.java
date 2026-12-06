@@ -2,6 +2,7 @@ package com.finquest.api.controller;
 
 import com.finquest.api.model.Conquista;
 import com.finquest.api.service.ConquistaService;
+import com.finquest.api.service.TrofeuService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -16,6 +17,15 @@ public class ConquistaController {
 
     @Autowired
     private ConquistaService conquistaService;
+
+    @Autowired
+    private TrofeuService trofeuService;
+
+    // Catálogo completo com "obtido": true/false, pra tela mostrar também os bloqueados
+    @GetMapping("/catalogo/{jogadorId}")
+    public ResponseEntity<?> catalogo(@PathVariable Long jogadorId) {
+        return ResponseEntity.ok(trofeuService.catalogoDoJogador(jogadorId));
+    }
 
     @PostMapping
     public ResponseEntity<Conquista> conceder(@RequestBody @Valid Conquista conquista) {

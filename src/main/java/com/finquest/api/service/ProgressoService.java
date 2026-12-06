@@ -1,10 +1,15 @@
 package com.finquest.api.service;
 
+import com.finquest.api.model.Jogador;
+import com.finquest.api.model.Licao;
 import com.finquest.api.model.Progresso;
 import com.finquest.api.repository.ProgressoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 @Service
@@ -12,6 +17,33 @@ public class ProgressoService {
 
     @Autowired
     private ProgressoRepository progressoRepository;
+
+    @Autowired
+    private OfensivaService ofensivaService;
+
+    @Autowired
+    private LicaoService licaoService;
+
+    @Autowired
+    private JogadorService jogadorService;
+
+    @Autowired
+    private CarteiraService carteiraService;
+
+    @Autowired
+    private TransacaoService transacaoService;
+
+    @Autowired
+    private TrofeuService trofeuService;
+
+    @Autowired
+    private QuestaoService questaoService;
+
+    @Autowired
+    private TrilhaService trilhaService;
+
+    @Autowired
+    private MissaoService missaoService;
 
     // Registrar ou atualizar progresso de uma lição para um jogador
     public Progresso salvar(Progresso progresso) {
@@ -32,7 +64,76 @@ public class ProgressoService {
         progresso.setConcluida(true);
         progresso.setPontuacao(pontuacao);
         progresso.setDataConclusao(java.time.LocalDateTime.now());
-        return progressoRepository.save(progresso);
+        Progresso salvo = progressoRepository.save(progresso);
+        ofensivaService.registrarAtividade(jogadorId); // primeira lição do dia conta pra ofensiva
+        return salvo;
+    }
+
+    /**
+     * Conclusão completa de lição, usada por POST /progresso/concluir:
+     * 1. registra o progresso (e a ofensiva, dentro de concluirLicao);
+     * 2. na PRIMEIRA conclusão daquela lição, paga o XP e as moedas da lição.
+     * Refazer uma lição já concluída não paga de novo (evita farmar moeda).
+     */
+    public Map<String, Object> concluirComRecompensa(Long jogadorId, Long licaoId, Integer pontuacao) {
+        Licao licao = licaoService.buscarPorId(licaoId)
+                .orElseThrow(() -> new IllegalArgumentException("Lição não encontrada"));
+        if (!trilhaService.licaoLiberada(jogadorId, licao)) {
+            throw new IllegalStateException("Trilha bloqueada: conclua todas as lições da trilha anterior.");
+        }
+        boolean primeiraVez = !isLicaoConcluida(jogadorId, licaoId);
+
+        List<String> trofeusNovos = new ArrayList<>();
+        Progresso progresso = concluirLicao(jogadorId, licaoId, pontuacao);
+
+        int xp = 0;
+        double moedas = 0;
+        if (primeiraVez) {
+            xp = licao.getXpRecompensa() != null ? licao.getXpRecompensa() : 0;
+            moedas = licao.getMoedaRecompensa() != null ? licao.getMoedaRecompensa() : 0;
+            if (xp > 0) jogadorService.darXp(jogadorId, xp);
+            if (moedas > 0) {
+                Jogador j = jogadorService.buscarPorId(jogadorId).orElseThrow();
+                carteiraService.adicionarCredito(j, moedas);
+                transacaoService.registrar(j, moedas, "GANHO", "Lição concluída: " + licao.getTitulo());
+            }
+
+            long concluidas = listarProgressoPorJogador(jogadorId).stream().filter(Progresso::isConcluida).count();
+            if (concluidas >= 1 && trofeuService.conceder(jogadorId, "primeira_licao")) trofeusNovos.add("primeira_licao");
+            if (concluidas >= 5 && trofeuService.conceder(jogadorId, "cinco_licoes")) trofeusNovos.add("cinco_licoes");
+            if (concluidas >= 10 && trofeuService.conceder(jogadorId, "dez_licoes")) trofeusNovos.add("dez_licoes");
+        }
+
+        // Sem erros: pontuação = número de acertos; vale também ao refazer a lição
+        int totalQuestoes = questaoService.listarPorLicao(licaoId).size();
+        boolean semErros = pontuacao != null && totalQuestoes > 0 && pontuacao >= totalQuestoes;
+        if (semErros && trofeuService.conceder(jogadorId, "sem_erros")) {
+            trofeusNovos.add("sem_erros");
+        }
+
+        // Missões: refazer lição também conta (é treino), e cada missão só paga 1 vez por período
+        List<String> missoesCumpridas = new ArrayList<>();
+        missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "CONCLUIR_LICAO", 1));
+        if (pontuacao != null) {
+            missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "ACERTAR_QUESTAO", pontuacao));
+        }
+        if (semErros) {
+            missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "LICAO_SEM_ERROS", 1));
+        }
+
+        Jogador jogador = jogadorService.buscarPorId(jogadorId).orElseThrow();
+        Map<String, Object> r = new HashMap<>();
+        r.put("progresso", progresso);
+        r.put("primeiraVez", primeiraVez);
+        r.put("xpGanho", xp);
+        r.put("moedasGanhas", moedas);
+        r.put("xpPlayer", jogador.getXpPlayer());
+        r.put("nivelAtual", jogador.getNivelAtual());
+        r.put("ofensivaAtual", jogador.getOfensivaAtual());
+        r.put("moedas", carteiraService.buscarPorJogador(jogador).getCreditosTotais());
+        r.put("trofeusNovos", trofeusNovos);
+        r.put("missoesCumpridas", missoesCumpridas); // códigos; os de nível/XP/ofensiva aparecem em /conquistas
+        return r;
     }
 
     // Verificar se uma lição já foi concluída pelo jogador

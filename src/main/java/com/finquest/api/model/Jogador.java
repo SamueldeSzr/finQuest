@@ -1,17 +1,20 @@
 package com.finquest.api.model;
 
-import jakarta.persistence.*;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+import org.springframework.data.mongodb.core.index.Indexed;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 
-@Entity
-@Table(name = "jogadores")
+
+@Document(collection = "jogadores")
 @Data
 public class Jogador {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank
@@ -19,7 +22,7 @@ public class Jogador {
 
     @Email
     @NotBlank
-    @Column(unique=true)
+    @Indexed(unique = true)
     private String email;
 
     @NotBlank
@@ -27,5 +30,16 @@ public class Jogador {
 
     private int nivelAtual=1;
     private int xpPlayer=0;
-    private int vidasJogador=1;
+    private int vidasJogador=5;
+
+    // Momento a partir do qual conta o tempo da próxima vida (só importa quando vidas < 5)
+    private LocalDateTime ultimaRecargaVida;
+
+    // Ofensiva (streak): dias seguidos com pelo menos 1 lição concluída
+    private int ofensivaAtual=0;
+    private int maiorOfensiva=0;
+    private LocalDate ultimoDiaOfensiva;
+
+    // Resultado do questionário do simulador: CONSERVADOR, MODERADO ou ARROJADO (null = não respondeu)
+    private String perfilInvestidor;
 }

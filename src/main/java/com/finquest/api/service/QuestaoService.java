@@ -17,6 +17,9 @@ public class QuestaoService {
     @Autowired
     private JogadorService jogadorService;
 
+    @Autowired
+    private VidaService vidaService;
+
     public Questao cadastrar(Questao questao) {
         return questaoRepository.save(questao);
     }
@@ -37,10 +40,16 @@ public class QuestaoService {
         Questao questao = questaoRepository.findById(questaoId)
                 .orElseThrow(() -> new RuntimeException("Questão não encontrada"));
 
+        if (!vidaService.temVida(jogadorId)) {
+            throw new IllegalStateException("Sem vidas. Espere a recarga ou compre uma vida.");
+        }
+
         boolean correta = questao.getRespostaCorreta().equalsIgnoreCase(respostaInformada);
 
         if (correta) {
             jogadorService.darXp(jogadorId, questao.getXpRecompensa());
+        } else {
+            vidaService.perderVida(jogadorId);
         }
 
         return correta;

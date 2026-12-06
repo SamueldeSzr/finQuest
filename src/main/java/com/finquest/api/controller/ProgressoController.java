@@ -19,13 +19,20 @@ public class ProgressoController {
 
     // Endpoint para marcar lição como concluída
     @PostMapping("/concluir")
-    public ResponseEntity<Progresso> concluirLicao(@RequestBody Map<String, Object> payload) {
+    public ResponseEntity<?> concluirLicao(@RequestBody Map<String, Object> payload) {
         // Espera JSON com { "jogadorId": 1, "licaoId": 5, "pontuacao": 100 }
         Long jogadorId = Long.valueOf(payload.get("jogadorId").toString());
         Long licaoId = Long.valueOf(payload.get("licaoId").toString());
-        Integer pontuacao = payload.containsKey("pontuacao") ? (Integer) payload.get("pontuacao") : null;
-        Progresso progresso = progressoService.concluirLicao(jogadorId, licaoId, pontuacao);
-        return ResponseEntity.status(HttpStatus.CREATED).body(progresso);
+        Integer pontuacao = payload.get("pontuacao") != null ? Integer.valueOf(payload.get("pontuacao").toString()) : null;
+        try {
+            // Devolve o progresso + o que o jogador ganhou (xpGanho, moedasGanhas, ofensivaAtual, moedas...)
+            return ResponseEntity.status(HttpStatus.CREATED)
+                    .body(progressoService.concluirComRecompensa(jogadorId, licaoId, pontuacao));
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of("erro", e.getMessage()));
+        } catch (IllegalStateException e) {
+            return ResponseEntity.status(HttpStatus.FORBIDDEN).body(Map.of("erro", e.getMessage()));
+        }
     }
 
     // Verificar se uma lição foi concluída

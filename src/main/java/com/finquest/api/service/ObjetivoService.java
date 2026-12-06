@@ -14,6 +14,9 @@ public class ObjetivoService {
     @Autowired
     private ObjetivoRepository objetivoRepository;
 
+    @Autowired
+    private TrofeuService trofeuService;
+
     public Objetivo cadastrar(Objetivo objetivo) {
         return objetivoRepository.save(objetivo);
     }
@@ -37,11 +40,17 @@ public class ObjetivoService {
     public Objetivo atualizarValorAtual(Long id, Double novoValor) {
         Objetivo objetivo = objetivoRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Objetivo não encontrado"));
+        boolean jaEstavaConcluido = objetivo.isConcluido();
         objetivo.setValorAtual(novoValor);
         if (novoValor >= objetivo.getValorMeta()) {
             objetivo.concluir();
         }
-        return objetivoRepository.save(objetivo);
+        Objetivo salvo = objetivoRepository.save(objetivo);
+        // Meta dá troféu, não moeda: o valor é digitado pelo jogador, daria pra trapacear (decisão de 06/12)
+        if (!jaEstavaConcluido && salvo.isConcluido()) {
+            trofeuService.conceder(salvo.getJogadorId(), "primeira_meta");
+        }
+        return salvo;
     }
 
     public void deletar(Long id) {

@@ -10,6 +10,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/jogadores")
@@ -21,10 +22,7 @@ public class JogadorController {
     @PostMapping("/cadastrar")
     public ResponseEntity<JogadorResponse> cadastrar(@RequestBody @Valid Jogador jogador) {
         Jogador novo = jogadorService.cadastrar(jogador);
-        JogadorResponse response = new JogadorResponse(
-                novo.getId(), novo.getNomePlayer(), novo.getEmail(),
-                novo.getNivelAtual(), novo.getXpPlayer(), novo.getVidasJogador()
-        );
+        JogadorResponse response = JogadorResponse.de(novo);
         return ResponseEntity.status(HttpStatus.CREATED).body(response);
     }
 
@@ -32,8 +30,7 @@ public class JogadorController {
     public ResponseEntity<List<JogadorResponse>> listarTodos() {
         List<Jogador> jogadores = jogadorService.listarTodos();
         List<JogadorResponse> response = jogadores.stream()
-                .map(j -> new JogadorResponse(j.getId(), j.getNomePlayer(), j.getEmail(),
-                        j.getNivelAtual(), j.getXpPlayer(), j.getVidasJogador()))
+                .map(j -> JogadorResponse.de(j))
                 .toList();
         return ResponseEntity.ok(response);
     }
@@ -41,8 +38,7 @@ public class JogadorController {
     @GetMapping("/{id}")
     public ResponseEntity<JogadorResponse> buscarPorId(@PathVariable Long id) {
         return jogadorService.buscarPorId(id)
-                .map(j -> new JogadorResponse(j.getId(), j.getNomePlayer(), j.getEmail(),
-                        j.getNivelAtual(), j.getXpPlayer(), j.getVidasJogador()))
+                .map(j -> JogadorResponse.de(j))
                 .map(ResponseEntity::ok)
                 .orElse(ResponseEntity.notFound().build());
     }
@@ -51,10 +47,7 @@ public class JogadorController {
     public ResponseEntity<JogadorResponse> darXp(@PathVariable Long id, @RequestParam int quantidade) {
         try {
             Jogador atualizado = jogadorService.darXp(id, quantidade);
-            JogadorResponse response = new JogadorResponse(
-                    atualizado.getId(), atualizado.getNomePlayer(), atualizado.getEmail(),
-                    atualizado.getNivelAtual(), atualizado.getXpPlayer(), atualizado.getVidasJogador()
-            );
+            JogadorResponse response = JogadorResponse.de(atualizado);
             return ResponseEntity.ok(response);
         } catch (RuntimeException e) {
             return ResponseEntity.notFound().build();
@@ -65,5 +58,10 @@ public class JogadorController {
     public ResponseEntity<Void> deletar(@PathVariable long id) {
         jogadorService.deletar(id);
         return ResponseEntity.noContent().build();
+    }
+
+    @PutMapping("/{id}/xp")
+    public ResponseEntity<Jogador> darXp(@PathVariable Long id, @RequestBody Map<String, Integer> body) {
+        return ResponseEntity.ok(jogadorService.darXp(id, body.get("xp")));
     }
 }

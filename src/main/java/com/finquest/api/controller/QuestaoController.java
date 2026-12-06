@@ -41,18 +41,23 @@ public class QuestaoController {
     }
 
     @PostMapping("/{id}/responder")
-    public ResponseEntity<Map<String, Object>> responder(
+    public ResponseEntity<?> responder(
             @PathVariable Long id,
             @RequestBody Map<String, Object> payload) {
 
         Long jogadorId = Long.valueOf(payload.get("jogadorId").toString());
         String resposta = payload.get("resposta").toString();
 
-        boolean correta = questaoService.verificarResposta(id, jogadorId, resposta);
+        boolean correta;
+        try {
+            correta = questaoService.verificarResposta(id, jogadorId, resposta);
+        } catch (IllegalStateException e) {
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(Map.of("erro", e.getMessage()));
+        }
 
         return ResponseEntity.ok(Map.of(
                 "correta", correta,
-                "mensagem", correta ? "Resposta correta! XP adicionado." : "Resposta errada. Tente novamente."
+                "mensagem", correta ? "Resposta correta! XP adicionado." : "Resposta errada. Você perdeu 1 vida."
         ));
     }
 

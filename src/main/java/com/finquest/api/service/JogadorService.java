@@ -18,6 +18,12 @@ public class JogadorService {
     @Autowired
     private BCryptPasswordEncoder passwordEncoder;
 
+    @Autowired
+    private VidaService vidaService;
+
+    @Autowired
+    private TrofeuService trofeuService;
+
     public Jogador cadastrar(Jogador jogador) {
         jogador.setSenha(passwordEncoder.encode(jogador.getSenha()));
         return jogadorRepository.save(jogador);
@@ -28,11 +34,11 @@ public class JogadorService {
     }
 
     public Optional<Jogador> buscarPorId(Long id) {
-        return jogadorRepository.findById(id);
+        return jogadorRepository.findById(id).map(vidaService::recarregar);
     }
 
     public Optional<Jogador> buscarPorEmail(String email) {
-        return jogadorRepository.findByEmail(email);
+        return jogadorRepository.findByEmail(email).map(vidaService::recarregar);
     }
 
     public void deletar(Long id) {
@@ -45,26 +51,23 @@ public class JogadorService {
 
         jogador.setXpPlayer(jogador.getXpPlayer() + xp);
         verificarNivel(jogador);
+        jogadorRepository.save(jogador);
 
-        return jogadorRepository.save(jogador);
+        verificarTrofeusDeProgresso(jogador);
+        // Relê do banco: o XP dos troféus pode ter mudado o jogador
+        return jogadorRepository.findById(jogadorId).orElse(jogador);
     }
 
-    public boolean temXpSuficiente(Long jogadorId, int nivelDaLicao) {
-        Jogador jogador = jogadorRepository.findById(jogadorId)
-                .orElseThrow(() -> new RuntimeException("Jogador não encontrado"));
-
-        int xpMinimo = (nivelDaLicao - 1) * 100;
-        return jogador.getXpPlayer() >= xpMinimo;
+    private void verificarTrofeusDeProgresso(Jogador jogador) {
+        Long id = jogador.getId();
+        if (jogador.getNivelAtual() >= 2) trofeuService.conceder(id, "nivel_2");
+        if (jogador.getNivelAtual() >= 5) trofeuService.conceder(id, "nivel_5");
+        if (jogador.getXpPlayer() >= 500) trofeuService.conceder(id, "xp_500");
+        if (jogador.getXpPlayer() >= 1000) trofeuService.conceder(id, "xp_1000");
     }
 
+    // O nível sai direto do XP total pela curva crescente (ver CurvaNivel)
     private void verificarNivel(Jogador jogador) {
-        while (true) {
-            int xpParaProximoNivel = jogador.getNivelAtual() * 100;
-            if (jogador.getXpPlayer() >= xpParaProximoNivel) {
-                jogador.setNivelAtual(jogador.getNivelAtual() + 1);
-            } else {
-                break;
-            }
-        }
+        jogador.setNivelAtual(CurvaNivel.nivelPorXp(jogador.getXpPlayer()));
     }
 }

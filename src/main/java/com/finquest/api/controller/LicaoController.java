@@ -1,7 +1,7 @@
 package com.finquest.api.controller;
 
 import com.finquest.api.model.Licao;
-import com.finquest.api.service.JogadorService;
+import com.finquest.api.service.TrilhaService;
 import com.finquest.api.service.LicaoService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,7 +20,7 @@ public class LicaoController {
     private LicaoService licaoService;
 
     @Autowired
-    private JogadorService jogadorService;
+    private TrilhaService trilhaService;
 
     @PostMapping
     public ResponseEntity<Licao> cadastrar(@RequestBody @Valid Licao licao) {
@@ -45,13 +45,9 @@ public class LicaoController {
             @PathVariable Long jogadorId) {
 
         return licaoService.buscarPorId(id).map(licao -> {
-            boolean temAcesso = jogadorService.temXpSuficiente(jogadorId, licao.getNivelId().intValue());
-            if (!temAcesso) {
+            if (!trilhaService.licaoLiberada(jogadorId, licao)) {
                 return ResponseEntity.status(HttpStatus.FORBIDDEN)
-                        .body(Map.of(
-                                "erro", "XP insuficiente para acessar esta lição",
-                                "xpNecessario", (licao.getNivelId().intValue() - 1) * 100
-                        ));
+                        .body(Map.of("erro", "Trilha bloqueada: conclua todas as lições da trilha anterior."));
             }
             return ResponseEntity.ok(licao);
         }).orElse(ResponseEntity.notFound().build());

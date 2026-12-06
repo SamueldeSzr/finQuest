@@ -2,6 +2,7 @@ package com.finquest.api.controller;
 
 import com.finquest.api.model.Nivel;
 import com.finquest.api.service.NivelService;
+import com.finquest.api.service.TrilhaService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -16,6 +17,15 @@ public class NivelController {
 
     @Autowired
     private NivelService nivelService;
+
+    @Autowired
+    private TrilhaService trilhaService;
+
+    // Trilhas em ordem, com "liberada", "licoesConcluidas" e "totalLicoes" pro jogador
+    @GetMapping("/jogador/{jogadorId}")
+    public ResponseEntity<?> trilhasDoJogador(@PathVariable Long jogadorId) {
+        return ResponseEntity.ok(trilhaService.trilhasDoJogador(jogadorId));
+    }
 
     @PostMapping
     public ResponseEntity<Nivel> cadastrar(@RequestBody @Valid Nivel nivel) {

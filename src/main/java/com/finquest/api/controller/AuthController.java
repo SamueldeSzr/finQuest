@@ -3,6 +3,7 @@ package com.finquest.api.controller;
 import com.finquest.api.dto.LoginRequest;
 import com.finquest.api.model.Jogador;
 import com.finquest.api.security.JwtUtil;
+import com.finquest.api.service.CurvaNivel;
 import com.finquest.api.service.JogadorService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -49,6 +50,8 @@ public class AuthController {
                 response.put("nivelAtual", j.getNivelAtual());
                 response.put("xpPlayer", j.getXpPlayer());
                 response.put("vidasJogador", j.getVidasJogador());
+                response.put("xpNivelAtual", CurvaNivel.xpParaNivel(j.getNivelAtual()));
+                response.put("xpProximoNivel", CurvaNivel.xpParaNivel(j.getNivelAtual() + 1));
                 return ResponseEntity.ok(response);
             }
 

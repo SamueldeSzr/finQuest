@@ -3,6 +3,9 @@ package com.finquest.api.service;
 import com.finquest.api.model.Jogador;
 import com.finquest.api.repository.JogadorRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.mongodb.core.MongoTemplate;
+import org.springframework.data.mongodb.core.query.Criteria;
+import org.springframework.data.mongodb.core.query.Query;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -11,6 +14,10 @@ import java.util.Optional;
 
 @Service
 public class JogadorService {
+
+    @Autowired
+    private MongoTemplate mongoTemplate;
+
 
     @Autowired
     private JogadorRepository jogadorRepository;
@@ -41,7 +48,18 @@ public class JogadorService {
         return jogadorRepository.findByEmail(email).map(vidaService::recarregar);
     }
 
+    /**
+     * Exclui a conta e TUDO o que é do jogador (pedido de exclusão da Política de Privacidade).
+     * Carteira e transações guardam o jogador como referência (@DBRef, campo "jogador.$id");
+     * as outras coleções guardam o número em "jogadorId".
+     */
     public void deletar(Long id) {
+        for (String colecao : List.of("carteiras", "transacoes")) {
+            mongoTemplate.remove(Query.query(Criteria.where("jogador.$id").is(id)), colecao);
+        }
+        for (String colecao : List.of("progressos", "objetivos", "conquistas", "posicoes", "progresso_missoes")) {
+            mongoTemplate.remove(Query.query(Criteria.where("jogadorId").is(id)), colecao);
+        }
         jogadorRepository.deleteById(id);
     }
 

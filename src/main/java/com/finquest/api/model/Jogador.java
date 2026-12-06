@@ -5,6 +5,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 import org.springframework.data.mongodb.core.index.Indexed;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 
 import java.time.LocalDate;
@@ -25,6 +26,8 @@ public class Jogador {
     @Indexed(unique = true)
     private String email;
 
+    // WRITE_ONLY: a senha entra no cadastro, mas nunca sai em resposta nenhuma (nem o hash)
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     @NotBlank
     private String senha;
 

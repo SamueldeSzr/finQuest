@@ -19,3 +19,5 @@ services:
         sync: false
       - key: CORS_ORIGENS
         sync: false
+      - key: ADMIN_EMAILS
+        sync: false

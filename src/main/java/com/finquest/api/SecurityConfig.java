@@ -3,6 +3,7 @@ package com.finquest.api;
 import com.finquest.api.security.JogadorUserDetailsService;
 import com.finquest.api.security.JwtAuthenticationFilter;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.AuthenticationManager;
@@ -29,6 +30,10 @@ public class SecurityConfig {
 
     @Autowired
     private JwtAuthenticationFilter jwtAuthenticationFilter;
+
+    // Lista de origens do front que podem chamar a API (application.properties / CORS_ORIGENS)
+    @Value("${app.cors.origens:http://localhost:4200}")
+    private String origens;
 
     @Bean
     public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
@@ -72,8 +77,8 @@ public class SecurityConfig {
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
         
-        // Permite exatamente a origem do seu frontend
-        configuration.setAllowedOrigins(Arrays.asList("http://localhost:4200"));
+        // Permite as origens do frontend configuradas (local + site publicado)
+        configuration.setAllowedOrigins(Arrays.stream(origens.split(",")).map(String::trim).filter(o -> !o.isEmpty()).toList());
         
         // Permite os métodos HTTP necessários
         configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));

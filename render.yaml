@@ -1,0 +1,21 @@
+# Blueprint do Render: cria o serviço da API a partir deste repo (Dockerfile).
+# Os valores marcados com sync: false o Render pede na hora de criar, e ficam só no painel dele.
+services:
+  - type: web
+    name: finquest-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /auth/google/configurado
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: BRAPI_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: CORS_ORIGENS
+        sync: false

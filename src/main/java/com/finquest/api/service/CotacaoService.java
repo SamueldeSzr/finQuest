@@ -19,8 +19,13 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
+import java.time.Instant;
+import java.util.ArrayList;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * Busca os preços reais que movem o simulador.
@@ -128,6 +133,88 @@ public class CotacaoService {
         if (!c.has("regularMarketPrice")) throw new IllegalStateException("sem preço na resposta da brapi");
         a.setPrecoAtual(c.get("regularMarketPrice").asDouble());
         a.setVariacaoDia(c.path("regularMarketChangePercent").asDouble(0));
+        if (c.hasNonNull("coinImageUrl")) a.setLogoUrl(c.get("coinImageUrl").asText());
+    }
+
+    // ── Histórico de preço (gráfico do ativo) ─────────────────────────────
+    public static final Set<String> PERIODOS = Set.of("5d", "1mo", "3mo");
+    private static final long CACHE_MS = 30 * 60 * 1000;       // 30 min: poupa a cota grátis da brapi
+    private final Map<String, Object[]> cacheHistorico = new ConcurrentHashMap<>();
+
+    /**
+     * Preço de fechamento dia a dia no período (5d, 1mo ou 3mo).
+     * Renda fixa não tem cotação de mercado: o histórico é o índice rendendo pelo CDI/Selic de cada dia útil,
+     * ajustado pra terminar no preço atual.
+     * Cada ponto: { data: "2026-12-05", preco: 24.0 }.
+     */
+    @SuppressWarnings("unchecked")
+    public List<Map<String, Object>> historico(Ativo a, String periodo) {
+        String chave = a.getCodigo() + ":" + periodo;
+        Object[] guardado = cacheHistorico.get(chave);
+        if (guardado != null && (long) guardado[0] > System.currentTimeMillis()) return (List<Map<String, Object>>) guardado[1];
+        List<Map<String, Object>> pontos;
+        try {
+            pontos = switch (a.getFonte()) {
+                case "BRAPI" -> historicoBrapi(getJson("https://brapi.dev/api/quote/" + a.getCodigo()
+                        + "?range=" + periodo + "&interval=1d" + (token().isEmpty() ? "" : "&token=" + brapiToken))
+                        .path("results").path(0));
+                case "BRAPI_CRIPTO" -> historicoBrapi(getJson("https://brapi.dev/api/v2/crypto?coin=" + a.getCodigo()
+                        + "&currency=BRL&range=" + periodo + "&interval=1d" + (token().isEmpty() ? "" : "&token=" + brapiToken))
+                        .path("coins").path(0));
+                case "BCB" -> historicoRendaFixa(a, periodo);
+                default -> List.of();
+            };
+        } catch (org.springframework.web.client.RestClientResponseException e) {
+            throw new IllegalStateException("Não deu pra buscar o histórico agora (fonte respondeu " + e.getStatusCode().value() + ").");
+        } catch (IllegalStateException e) {
+            throw e;
+        } catch (Exception e) {
+            throw new IllegalStateException("Não deu pra buscar o histórico agora.");
+        }
+        cacheHistorico.put(chave, new Object[]{System.currentTimeMillis() + CACHE_MS, pontos});
+        return pontos;
+    }
+
+    private List<Map<String, Object>> historicoBrapi(JsonNode r) {
+        List<Map<String, Object>> pontos = new ArrayList<>();
+        for (JsonNode d : r.path("historicalDataPrice")) {
+            if (!d.hasNonNull("close")) continue;
+            LocalDate dia = Instant.ofEpochSecond(d.get("date").asLong()).atZone(FUSO).toLocalDate();
+            pontos.add(ponto(dia, d.get("close").asDouble()));
+        }
+        return pontos;
+    }
+
+    private List<Map<String, Object>> historicoRendaFixa(Ativo a, String periodo) throws Exception {
+        // O BCB só aceita "últimos N" até 20; pra 1 e 3 meses pede por intervalo de datas.
+        int diasCorridos = switch (periodo) { case "5d" -> 10; case "3mo" -> 92; default -> 31; };
+        LocalDate hoje = LocalDate.now(FUSO);
+        JsonNode todas = getJson("https://api.bcb.gov.br/dados/serie/bcdata.sgs." + a.getSerieBcb()
+                + "/dados?formato=json&dataInicial=" + hoje.minusDays(diasCorridos).format(BR) + "&dataFinal=" + hoje.format(BR));
+        List<JsonNode> taxas = new ArrayList<>();
+        todas.forEach(taxas::add);
+        if ("5d".equals(periodo) && taxas.size() > 5) taxas = taxas.subList(taxas.size() - 5, taxas.size());
+        double pct = a.getPercentualIndice() == null ? 100.0 : a.getPercentualIndice();
+        List<LocalDate> datas = new ArrayList<>();
+        List<Double> valores = new ArrayList<>();
+        double v = 1.0;
+        for (JsonNode t : taxas) {
+            v *= 1 + Double.parseDouble(t.get("valor").asText()) / 100.0 * pct / 100.0;
+            datas.add(LocalDate.parse(t.get("data").asText(), BR));
+            valores.add(v);
+        }
+        double fim = a.getPrecoAtual() == null ? 1.0 : a.getPrecoAtual();
+        double escala = valores.isEmpty() ? 1.0 : fim / valores.get(valores.size() - 1);
+        List<Map<String, Object>> pontos = new ArrayList<>();
+        for (int i = 0; i < datas.size(); i++) pontos.add(ponto(datas.get(i), valores.get(i) * escala));
+        return pontos;
+    }
+
+    private static Map<String, Object> ponto(LocalDate dia, double preco) {
+        Map<String, Object> p = new LinkedHashMap<>();
+        p.put("data", dia.toString());
+        p.put("preco", preco);
+        return p;
     }
 
     private String mensagemBrapi(String corpo) {

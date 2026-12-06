@@ -25,6 +25,7 @@ import java.util.function.Supplier;
  * GET  /simulador/perfil/questionario
  * POST /simulador/perfil     { jogadorId, respostas: [1..3, 1..3, 1..3, 1..3, 1..3] }
  * GET  /simulador/perfil/{jogadorId}
+ * GET  /simulador/historico/{codigo}?periodo=5d|1mo|3mo   (preço dia a dia, pro gráfico do ativo)
  */
 @RestController
 @RequestMapping("/simulador")
@@ -33,6 +34,7 @@ public class SimuladorController {
     @Autowired private SimuladorService simuladorService;
     @Autowired private CotacaoService cotacaoService;
     @Autowired private PerfilInvestidorService perfilService;
+    @Autowired private com.finquest.api.repository.AtivoRepository ativoRepository;
 
     private ResponseEntity<?> responder(Supplier<Object> acao) {
         try {
@@ -53,6 +55,28 @@ public class SimuladorController {
     @GetMapping("/aviso")
     public Map<String, String> aviso() {
         return Map.of("aviso", SimuladorService.AVISO);
+    }
+
+    @GetMapping("/historico/{codigo}")
+    public ResponseEntity<?> historico(@PathVariable String codigo, @RequestParam(defaultValue = "1mo") String periodo) {
+        return responder(() -> {
+            if (!CotacaoService.PERIODOS.contains(periodo)) throw new IllegalArgumentException("Período inválido. Use 5d, 1mo ou 3mo.");
+            var ativo = ativoRepository.findByCodigo(codigo.toUpperCase())
+                    .orElseThrow(() -> new IllegalArgumentException("Ativo não encontrado: " + codigo));
+            List<Map<String, Object>> pontos = cotacaoService.historico(ativo, periodo);
+            Map<String, Object> r = new java.util.LinkedHashMap<>();
+            r.put("codigo", ativo.getCodigo());
+            r.put("nome", ativo.getNome());
+            r.put("tipo", ativo.getTipo());
+            r.put("periodo", periodo);
+            r.put("pontos", pontos);
+            if (pontos.size() >= 2) {
+                double ini = ((Number) pontos.get(0).get("preco")).doubleValue();
+                double fim = ((Number) pontos.get(pontos.size() - 1).get("preco")).doubleValue();
+                r.put("variacaoPeriodo", ini == 0 ? 0 : (fim / ini - 1) * 100);
+            }
+            return r;
+        });
     }
 
     @GetMapping("/ativos")

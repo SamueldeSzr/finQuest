@@ -45,4 +45,13 @@ public class Ativo {
     private boolean disponivel = false; // fica false até conseguir o primeiro preço
     @Column(columnDefinition = "TEXT")
     private String ultimoErro;
+
+    @Column(columnDefinition = "TEXT")
+    private String logoUrl;            // cripto: vem da brapi na atualização de preço
+
+    /** Ações, FIIs e ETFs têm logo num endereço fixo da brapi; cripto usa o que veio na última atualização. */
+    public String getLogoUrl() {
+        if (logoUrl != null && !logoUrl.isBlank()) return logoUrl;
+        return "BRAPI".equals(fonte) ? "https://icons.brapi.dev/icons/" + codigo + ".svg" : null;
+    }
 }

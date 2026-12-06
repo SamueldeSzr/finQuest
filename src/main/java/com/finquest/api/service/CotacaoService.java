@@ -40,7 +40,7 @@ import java.util.concurrent.ConcurrentHashMap;
 public class CotacaoService {
 
     private static final Logger log = LoggerFactory.getLogger(CotacaoService.class);
-    private static final ZoneId FUSO = ZoneId.of("America/Sao_Paulo");
+    public static final ZoneId FUSO = ZoneId.of("America/Sao_Paulo");
     private static final DateTimeFormatter BR = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     @Value("${brapi.token:}")

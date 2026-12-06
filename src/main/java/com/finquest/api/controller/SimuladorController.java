@@ -26,6 +26,7 @@ import java.util.function.Supplier;
  * POST /simulador/perfil     { jogadorId, respostas: [1..3, 1..3, 1..3, 1..3, 1..3] }
  * GET  /simulador/perfil/{jogadorId}
  * GET  /simulador/historico/{codigo}?periodo=5d|1mo|3mo   (preço dia a dia, pro gráfico do ativo)
+ * GET  /simulador/evolucao/{jogadorId}?periodo=5d|1mo|3mo&codigo=   (quanto a carteira valia dia a dia)
  */
 @RestController
 @RequestMapping("/simulador")
@@ -77,6 +78,12 @@ public class SimuladorController {
             }
             return r;
         });
+    }
+
+    @GetMapping("/evolucao/{jogadorId}")
+    public ResponseEntity<?> evolucao(@PathVariable Long jogadorId, @RequestParam(defaultValue = "1mo") String periodo,
+                                      @RequestParam(required = false) String codigo) {
+        return responder(() -> simuladorService.evolucao(jogadorId, periodo, codigo));
     }
 
     @GetMapping("/ativos")

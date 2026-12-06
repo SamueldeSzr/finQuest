@@ -42,4 +42,13 @@ public class Jogador {
 
     // Resultado do questionário do simulador: CONSERVADOR, MODERADO ou ARROJADO (null = não respondeu)
     private String perfilInvestidor;
+
+    // Endereço
+    private String cep;
+    private String logradouro;
+    private String numero;
+    private String complemento;
+    private String bairro;
+    private String cidade;
+    private String estado;
 }

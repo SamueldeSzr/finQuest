@@ -22,23 +22,18 @@ public class JogadorController {
     @PostMapping("/cadastrar")
     public ResponseEntity<JogadorResponse> cadastrar(@RequestBody @Valid Jogador jogador) {
         Jogador novo = jogadorService.cadastrar(jogador);
-        JogadorResponse response = JogadorResponse.de(novo);
-        return ResponseEntity.status(HttpStatus.CREATED).body(response);
+        return ResponseEntity.status(HttpStatus.CREATED).body(toResponse(novo));
     }
 
     @GetMapping
     public ResponseEntity<List<JogadorResponse>> listarTodos() {
-        List<Jogador> jogadores = jogadorService.listarTodos();
-        List<JogadorResponse> response = jogadores.stream()
-                .map(j -> JogadorResponse.de(j))
-                .toList();
-        return ResponseEntity.ok(response);
+        return ResponseEntity.ok(jogadorService.listarTodos().stream().map(this::toResponse).toList());
     }
 
     @GetMapping("/{id}")
     public ResponseEntity<JogadorResponse> buscarPorId(@PathVariable Long id) {
         return jogadorService.buscarPorId(id)
-                .map(j -> JogadorResponse.de(j))
+                .map(this::toResponse)
                 .map(ResponseEntity::ok)
                 .orElse(ResponseEntity.notFound().build());
     }
@@ -46,9 +41,7 @@ public class JogadorController {
     @PatchMapping("/{id}/xp")
     public ResponseEntity<JogadorResponse> darXp(@PathVariable Long id, @RequestParam int quantidade) {
         try {
-            Jogador atualizado = jogadorService.darXp(id, quantidade);
-            JogadorResponse response = JogadorResponse.de(atualizado);
-            return ResponseEntity.ok(response);
+            return ResponseEntity.ok(toResponse(jogadorService.darXp(id, quantidade)));
         } catch (RuntimeException e) {
             return ResponseEntity.notFound().build();
         }
@@ -63,5 +56,9 @@ public class JogadorController {
     @PutMapping("/{id}/xp")
     public ResponseEntity<Jogador> darXp(@PathVariable Long id, @RequestBody Map<String, Integer> body) {
         return ResponseEntity.ok(jogadorService.darXp(id, body.get("xp")));
+    }
+
+    private JogadorResponse toResponse(Jogador j) {
+        return JogadorResponse.de(j);
     }
 }

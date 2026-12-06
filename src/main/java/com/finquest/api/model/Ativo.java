@@ -1,9 +1,8 @@
 package com.finquest.api.model;
 
+import jakarta.persistence.*;
+
 import lombok.Data;
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.index.Indexed;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -19,18 +18,21 @@ import java.time.LocalDateTime;
  *             (taxa do dia × percentualIndice). Assim tudo vira "cotas × preço", igual pra todos os tipos.
  */
 @Data
-@Document(collection = "ativos")
+@Entity
+@Table(name = "ativos")
 public class Ativo {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Indexed(unique = true)
+    @Column(unique = true)
     private String codigo;      // PETR4, HGLG11, BTC, CDB_100_CDI...
 
     private String nome;
     private String tipo;
     private String fonte;
+    @Column(columnDefinition = "TEXT")
     private String descricao;   // texto educativo sobre o tipo de ativo
 
     private Integer serieBcb;          // 11 = Selic diária, 12 = CDI diário (só renda fixa)
@@ -41,5 +43,6 @@ public class Ativo {
     private Double variacaoDia;        // % do último pregão (renda variável)
     private LocalDateTime atualizadoEm;
     private boolean disponivel = false; // fica false até conseguir o primeiro preço
+    @Column(columnDefinition = "TEXT")
     private String ultimoErro;
 }

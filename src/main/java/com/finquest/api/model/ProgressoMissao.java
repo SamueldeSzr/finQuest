@@ -1,8 +1,8 @@
 package com.finquest.api.model;
 
+import jakarta.persistence.*;
+
 import lombok.Data;
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDateTime;
 
@@ -13,10 +13,12 @@ import java.time.LocalDateTime;
  * sem precisar de tarefa agendada pra "zerar" nada.
  */
 @Data
-@Document(collection = "progresso_missoes")
+@Entity
+@Table(name = "progresso_missoes")
 public class ProgressoMissao {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private Long jogadorId;

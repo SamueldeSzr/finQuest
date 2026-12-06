@@ -1,16 +1,18 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 import java.time.LocalDateTime;
 
 @Data
-@Document(collection = "progressos")
+@Entity
+@Table(name = "progressos")
 public class Progresso {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotNull(message = "O ID do jogador é obrigatório")

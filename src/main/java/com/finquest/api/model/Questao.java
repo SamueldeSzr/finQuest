@@ -1,19 +1,22 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 @Data
-@Document(collection = "questoes")
+@Entity
+@Table(name = "questoes")
 public class Questao {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank(message = "O enunciado é obrigatório")
+    @Column(columnDefinition = "TEXT")
     private String enunciado;
 
     @NotBlank(message = "A alternativa A é obrigatória")

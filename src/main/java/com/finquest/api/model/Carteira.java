@@ -1,20 +1,22 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
-import org.springframework.data.mongodb.core.mapping.DBRef;
+import jakarta.persistence.*;
+
 import lombok.Data;
 
 @Data
-@Document(collection = "carteiras")
+@Entity
+@Table(name = "carteiras")
 public class Carteira {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private double creditosGanhos = 0.0;
     private double creditosGastos = 0.0;
     private double creditosTotais = 0.0;
 
-    @DBRef
+    @OneToOne
+    @JoinColumn(name = "jogador_id")
     private Jogador jogador;
 }

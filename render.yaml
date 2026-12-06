@@ -1,5 +1,12 @@
 # Blueprint do Render: cria o serviço da API a partir deste repo (Dockerfile).
 # Os valores marcados com sync: false o Render pede na hora de criar, e ficam só no painel dele.
+# O banco PostgreSQL também é criado aqui, e o endereço/usuário/senha dele entram sozinhos na API.
+databases:
+  - name: finquest-db
+    plan: free
+    databaseName: finquest
+    user: finquest
+
 services:
   - type: web
     name: finquest-api
@@ -7,8 +14,16 @@ services:
     plan: free
     healthCheckPath: /auth/google/configurado
     envVars:
-      - key: MONGODB_URI
-        sync: false
+      - key: DB_HOST
+        fromDatabase: { name: finquest-db, property: host }
+      - key: DB_PORT
+        fromDatabase: { name: finquest-db, property: port }
+      - key: DB_NAME
+        fromDatabase: { name: finquest-db, property: database }
+      - key: DATABASE_USER
+        fromDatabase: { name: finquest-db, property: user }
+      - key: DATABASE_PASSWORD
+        fromDatabase: { name: finquest-db, property: password }
       - key: JWT_SECRET
         generateValue: true
       - key: BRAPI_TOKEN

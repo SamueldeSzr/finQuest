@@ -1,17 +1,19 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 import java.time.LocalDateTime;
 
 @Data
-@Document(collection = "conquistas")
+@Entity
+@Table(name = "conquistas")
 public class Conquista {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     // Identificador fixo do troféu no catálogo (ex.: "primeira_licao"). Impede ganhar o mesmo troféu 2 vezes.
@@ -19,6 +21,7 @@ public class Conquista {
 
     @NotBlank(message = "O título é obrigatório")
     private String titulo;
+    @Column(columnDefinition = "TEXT")
     private String descricao;
 
     private String icone;

@@ -1,8 +1,7 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
-import org.springframework.data.mongodb.core.mapping.DBRef;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
@@ -10,9 +9,11 @@ import lombok.Data;
 import java.util.Date;
 
 @Data
-@Document(collection = "transacoes")
+@Entity
+@Table(name = "transacoes")
 public class Transacao {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private double valor;
@@ -26,6 +27,7 @@ public class Transacao {
     @NotNull
     private Date data;
 
-    @DBRef
+    @ManyToOne
+    @JoinColumn(name = "jogador_id")
     private Jogador jogador;
 }

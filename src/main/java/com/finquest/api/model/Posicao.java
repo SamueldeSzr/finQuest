@@ -1,8 +1,8 @@
 package com.finquest.api.model;
 
+import jakarta.persistence.*;
+
 import lombok.Data;
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDateTime;
 
@@ -13,10 +13,12 @@ import java.time.LocalDateTime;
  * Valor atual = cotas × preço atual do ativo.
  */
 @Data
-@Document(collection = "posicoes")
+@Entity
+@Table(name = "posicoes")
 public class Posicao {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private Long jogadorId;

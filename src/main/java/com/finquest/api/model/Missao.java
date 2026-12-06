@@ -1,10 +1,10 @@
 package com.finquest.api.model;
 
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 /**
  * Missão do catálogo: igual pra todos os jogadores, cadastrada pelo grupo (POST /missoes).
@@ -18,14 +18,18 @@ import org.springframework.data.mongodb.core.mapping.Document;
  *   INVESTIR         -> cada investimento no simulador (quando o simulador existir)
  */
 @Data
-@Document(collection = "missoes")
+@Entity
+@Table(name = "missoes")
 public class Missao {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank
     private String titulo;
+
+    @Column(columnDefinition = "TEXT")
 
     private String descricao;
 

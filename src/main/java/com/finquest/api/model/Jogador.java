@@ -1,8 +1,7 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
-import org.springframework.data.mongodb.core.index.Indexed;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import com.fasterxml.jackson.annotation.JsonProperty;
@@ -12,10 +11,12 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 
-@Document(collection = "jogadores")
+@Entity
+@Table(name = "jogadores")
 @Data
 public class Jogador {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank
@@ -23,7 +24,7 @@ public class Jogador {
 
     @Email
     @NotBlank
-    @Indexed(unique = true)
+    @Column(unique = true)
     private String email;
 
     // WRITE_ONLY: a senha entra no cadastro, mas nunca sai em resposta nenhuma (nem o hash)

@@ -1,4 +1,4 @@
-package com.finquest.api.mongo;
+package com.finquest.api.dados;
 
 import com.finquest.api.model.Ativo;
 import com.finquest.api.repository.AtivoRepository;

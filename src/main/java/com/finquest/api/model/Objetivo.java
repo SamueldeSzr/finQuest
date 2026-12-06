@@ -1,7 +1,7 @@
 package com.finquest.api.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
+import jakarta.persistence.*;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.Data;
@@ -9,14 +9,17 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Data
-@Document(collection = "objetivos")
+@Entity
+@Table(name = "objetivos")
 public class Objetivo {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank(message = "O título é obrigatório")
     private String titulo;
+    @Column(columnDefinition = "TEXT")
     private String descricao;
 
     @NotNull(message = "O ID do jogador é obrigatório")

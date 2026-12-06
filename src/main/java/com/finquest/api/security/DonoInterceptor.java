@@ -34,7 +34,12 @@ public class DonoInterceptor implements HandlerInterceptor {
             "POST /termos", "DELETE /termos/*",
             "POST /missoes", "DELETE /missoes/delete/*",
             "DELETE /progresso/*",
-            "POST /simulador/precos/atualizar"
+            "POST /simulador/precos/atualizar",
+            // Dar XP/moedas direto: só admin. O jogador ganha pelas regras do jogo (POST /progresso/concluir,
+            // missões, troféus), senão qualquer um se daria moedas e subiria no ranking.
+            "PUT /carteiras/adicionar/*", "PUT /carteiras/debitar/*",
+            "PATCH /jogadores/*/xp", "PUT /jogadores/*/xp",
+            "POST /transacoes/registrar/*"
     );
 
     private final DonoDoRecurso dono;

@@ -89,6 +89,7 @@ public class AuthController {
         response.put("vidasJogador", j.getVidasJogador());
         response.put("xpNivelAtual", CurvaNivel.xpParaNivel(j.getNivelAtual()));
         response.put("xpProximoNivel", CurvaNivel.xpParaNivel(j.getNivelAtual() + 1));
+        response.put("avatar", j.getAvatar());
         return response;
     }
 }

@@ -47,6 +47,22 @@ public class JogadorController {
         }
     }
 
+    /** Troca o avatar: corpo {"avatar": 3}, de 1 a 8. Só o próprio jogador (DonoInterceptor confere o {id}). */
+    @PutMapping("/{id}/avatar")
+    public ResponseEntity<?> trocarAvatar(@PathVariable Long id, @RequestBody Map<String, Object> body) {
+        Object v = body == null ? null : body.get("avatar");
+        if (!(v instanceof Integer avatar)) {
+            return ResponseEntity.badRequest().body(Map.of("erro", "Avatar tem que ser um número de 1 a 8"));
+        }
+        try {
+            return jogadorService.trocarAvatar(id, avatar)
+                    .<ResponseEntity<?>>map(j -> ResponseEntity.ok(toResponse(j)))
+                    .orElse(ResponseEntity.notFound().build());
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.badRequest().body(Map.of("erro", e.getMessage()));
+        }
+    }
+
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deletar(@PathVariable long id) {
         jogadorService.deletar(id);

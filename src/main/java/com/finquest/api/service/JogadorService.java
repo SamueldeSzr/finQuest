@@ -61,6 +61,17 @@ public class JogadorService {
         jogadorRepository.deleteById(id);
     }
 
+    /** Troca o avatar pixel do jogador (1 a 8). Fora disso: IllegalArgumentException (vira 400). */
+    public Optional<Jogador> trocarAvatar(Long id, Integer avatar) {
+        if (avatar == null || avatar < 1 || avatar > 8) {
+            throw new IllegalArgumentException("Avatar tem que ser de 1 a 8");
+        }
+        return jogadorRepository.findById(id).map(j -> {
+            j.setAvatar(avatar);
+            return jogadorRepository.save(j);
+        });
+    }
+
     public Jogador darXp(Long jogadorId, int xp) {
         Jogador jogador = jogadorRepository.findById(jogadorId)
                 .orElseThrow(() -> new RuntimeException("Jogador não encontrado"));

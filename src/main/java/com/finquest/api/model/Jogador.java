@@ -3,6 +3,8 @@ package com.finquest.api.model;
 import jakarta.persistence.*;
 
 import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.Max;
+import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
@@ -46,6 +48,11 @@ public class Jogador {
 
     // Resultado do questionário do simulador: CONSERVADOR, MODERADO ou ARROJADO (null = não respondeu)
     private String perfilInvestidor;
+
+    // Avatar pixel escolhido pelo jogador: 1 a 8 (null = ainda não escolheu; o front cai num padrão pelo id)
+    @Min(1)
+    @Max(8)
+    private Integer avatar;
 
     // Endereço
     private String cep;

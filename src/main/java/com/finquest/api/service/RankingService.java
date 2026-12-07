@@ -47,6 +47,7 @@ public class RankingService {
             l.put("jogadorId", j.getId());
             l.put("nomePlayer", j.getNomePlayer()); // só nome e nível: e-mail e senha nunca saem aqui
             l.put("nivelAtual", j.getNivelAtual());
+            l.put("avatar", j.getAvatar());
             l.put("moedas", moedas);
             l.put("investido", investido);
             l.put("patrimonio", moedas + investido);

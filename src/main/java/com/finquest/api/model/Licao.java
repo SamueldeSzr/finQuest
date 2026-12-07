@@ -23,6 +23,10 @@ public class Licao {
     @NotNull(message = "A ordem no nível é obrigatória")
     private Integer ordemNoNivel;
 
+    // Identificador fixo da lição no arquivo de conteúdo (resources/conteudo/trilhas.json).
+    // Deixa a lição mudar de trilha ou de posição sem perder o id nem o progresso dos jogadores.
+    private String chave;
+
     @NotNull(message = "O ID do nível é obrigatório")
     private Long nivelId;
 

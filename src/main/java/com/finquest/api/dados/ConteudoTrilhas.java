@@ -21,12 +21,15 @@ import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.HashSet;
 import java.util.Objects;
+import java.util.Set;
 
 /**
  * Conteúdo das trilhas (aulas, termos e quiz) mora em resources/conteudo/trilhas.json.
  * Toda vez que a API sobe, este arquivo é aplicado no banco:
- *  - trilha (Nivel) achada pelo numeroNivel; lição achada pela trilha + ordem;
+ *  - trilha (Nivel) achada pelo numeroNivel; lição achada pela "chave" (fixa), então pode mudar de trilha e de
+ *    ordem sem trocar de id; trilha que sai do arquivo e fica vazia é apagada;
  *  - termos e questões são atualizados no lugar, na ordem do arquivo (mantém os ids, cria os que faltam,
  *    apaga os que sobram).
  * Assim o banco local e o de produção ficam iguais sem ninguém mexer no banco na mão.
@@ -60,13 +63,22 @@ public class ConteudoTrilhas implements CommandLineRunner {
             raiz = new ObjectMapper().readTree(in);
         }
         int licoes = 0;
+        List<Licao> todas = licaoRepository.findAll();
+        Set<Integer> numeros = new HashSet<>();
         for (JsonNode n : raiz.get("niveis")) {
             Nivel nivel = salvarNivel(n);
+            numeros.add(nivel.getNumeroNivel());
             for (JsonNode l : n.get("licoes")) {
-                Licao licao = salvarLicao(nivel, l);
+                Licao licao = salvarLicao(nivel, l, todas);
                 salvarTermos(licao.getId(), l.get("termos"));
                 salvarQuestoes(licao.getId(), l.get("questoes"));
                 licoes++;
+            }
+        }
+        // Trilha que saiu do arquivo e ficou sem lição nenhuma: apaga (senão aparece vazia no mapa)
+        for (Nivel n : nivelRepository.findAll()) {
+            if (!numeros.contains(n.getNumeroNivel()) && licaoRepository.findByNivelId(n.getId()).isEmpty()) {
+                nivelRepository.delete(n);
             }
         }
         log.info("Conteúdo das trilhas aplicado: {} trilhas, {} lições", raiz.get("niveis").size(), licoes);
@@ -83,11 +95,15 @@ public class ConteudoTrilhas implements CommandLineRunner {
         return nivelRepository.save(nivel);
     }
 
-    private Licao salvarLicao(Nivel nivel, JsonNode l) {
+    /** Acha a lição pela chave; se ela ainda não tem chave (banco antigo), pelo título. Senão cria. */
+    private Licao salvarLicao(Nivel nivel, JsonNode l, List<Licao> todas) {
         int ordem = l.get("ordem").asInt();
-        Licao licao = licaoRepository.findByNivelId(nivel.getId()).stream()
-                .filter(x -> Objects.equals(x.getOrdemNoNivel(), ordem))
-                .findFirst().orElseGet(Licao::new);
+        String chave = l.get("chave").asText();
+        String titulo = l.get("titulo").asText();
+        Licao licao = todas.stream().filter(x -> chave.equals(x.getChave())).findFirst()
+                .or(() -> todas.stream().filter(x -> x.getChave() == null && titulo.equals(x.getTitulo())).findFirst())
+                .orElseGet(Licao::new);
+        licao.setChave(chave);
         licao.setNivelId(nivel.getId());
         licao.setOrdemNoNivel(ordem);
         licao.setTitulo(l.get("titulo").asText());

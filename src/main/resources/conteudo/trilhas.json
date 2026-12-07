@@ -2,10 +2,363 @@
  "niveis": [
   {
    "numeroNivel": 1,
-   "titulo": "Fundamentos do dinheiro",
-   "descricao": "Conceitos básicos sobre dinheiro, renda e gastos",
+   "titulo": "Saindo das dívidas",
+   "descricao": "Entenda o que você deve, ataque a dívida mais cara e negocie sem cair em golpe",
    "licoes": [
     {
+     "chave": "divida-entender",
+     "ordem": 1,
+     "titulo": "Entendendo a sua dívida",
+     "conteudo": "## O que é uma dívida\n**Dívida** é todo dinheiro que você usou e ainda precisa devolver. Fatura do cartão, cheque especial, empréstimo, carnê da loja e conta atrasada são dívidas.\nEstar devendo não é motivo de vergonha: milhões de brasileiros estão. O problema é deixar a dívida crescer sem plano.\n\n## Juros: o que faz a dívida crescer\n**Juros** são o preço de usar o dinheiro dos outros. Quando você deve, os juros entram **todo mês** em cima do que falta pagar.\nExemplo: você deve R$ 1.000 com juros de 10% ao mês. No mês seguinte deve R$ 1.100. No outro, os 10% entram sobre R$ 1.100 e a dívida vira R$ 1.210. Isso é **juros sobre juros**, e é por isso que a dívida parece \"andar sozinha\".\n\n## As dívidas mais caras\n- **Rotativo do cartão:** acontece quando você paga só uma parte da fatura. O resto vira dívida com uma das taxas **mais altas do país**. Por lei, desde 2024 os juros e encargos do rotativo não podem passar de **100% do valor da dívida**, mas mesmo assim uma dívida de R$ 500 pode chegar a R$ 1.000.\n- **Cheque especial:** o limite que o banco deixa na conta quando o saldo fica negativo. A lei limita os juros a **8% ao mês**, o que ainda é caríssimo.\n- **Empréstimo pessoal:** o banco empresta um valor e você paga em parcelas fixas. Costuma ter juros **menores** que o rotativo e o cheque especial.\n- **Consignado:** empréstimo com a parcela descontada direto do salário ou do benefício. Tem um dos juros mais baixos, porque o banco tem a garantia de receber.\n\n## Nome sujo\nQuando uma conta fica atrasada, a empresa pode registrar seu CPF nos birôs de crédito, como **Serasa** e **SPC**. É o famoso **nome sujo** (negativado). Com o nome sujo fica difícil conseguir crédito, alugar imóvel ou fazer crediário.\n\n## O primeiro passo: parar de cavar\nQuem está num buraco precisa primeiro **parar de cavar**. Enquanto organiza as dívidas, **não faça dívida nova**: guarde o cartão, não use o cheque especial e não pegue empréstimo novo pra pagar gasto do dia a dia.\n\n## Resumo\nDívida é o dinheiro que você usou e precisa devolver, e os juros fazem ela crescer todo mês, com juros sobre juros. Rotativo do cartão e cheque especial são as dívidas mais caras; empréstimo pessoal e consignado costumam ser mais baratos. Conta atrasada pode levar o CPF pro Serasa e SPC, o nome sujo. O primeiro passo é não fazer dívida nova.",
+     "termos": [
+      [
+       "Dívida",
+       "Dinheiro que você usou e ainda precisa devolver.",
+       "Uma fatura de R$ 800 que não foi paga."
+      ],
+      [
+       "Rotativo do cartão",
+       "Dívida que nasce quando você paga só parte da fatura, com juros altíssimos.",
+       "Fatura de R$ 1.000, pagou R$ 200: os R$ 800 vão pro rotativo."
+      ],
+      [
+       "Cheque especial",
+       "Limite do banco usado quando a conta fica negativa, com juros de até 8% ao mês.",
+       "Saldo de R$ 0 e uma compra de R$ 150: você entrou no cheque especial."
+      ],
+      [
+       "Consignado",
+       "Empréstimo com a parcela descontada direto do salário ou benefício.",
+       "Parcela de R$ 200 que já vem descontada no holerite."
+      ],
+      [
+       "Nome sujo",
+       "CPF registrado no Serasa ou SPC por conta atrasada.",
+       "Conta de celular atrasada há 3 meses levou o CPF pro Serasa."
+      ]
+     ],
+     "questoes": [
+      [
+       "O que é uma dívida?",
+       "Dinheiro que você usou e ainda precisa devolver",
+       "Dinheiro guardado no banco",
+       "O salário que vai cair no mês",
+       "Um investimento de risco",
+       "A"
+      ],
+      [
+       "Por que uma dívida parece crescer sozinha?",
+       "Porque o banco erra a conta",
+       "Porque os juros entram todo mês, e há juros sobre juros",
+       "Porque a inflação zera a dívida",
+       "Porque o CPF fica sujo",
+       "B"
+      ],
+      [
+       "Dívida de R$ 1.000 com juros de 10% ao mês. Quanto ela vale depois de 2 meses sem pagar?",
+       "R$ 1.020",
+       "R$ 1.100",
+       "R$ 1.200",
+       "R$ 1.210",
+       "D"
+      ],
+      [
+       "Qual destas costuma ser uma das dívidas MAIS caras?",
+       "Consignado",
+       "Empréstimo pessoal",
+       "Rotativo do cartão",
+       "Financiamento imobiliário",
+       "C"
+      ],
+      [
+       "Quando você entra no rotativo do cartão?",
+       "Quando paga a fatura inteira",
+       "Quando paga só uma parte da fatura",
+       "Quando compra à vista",
+       "Quando usa o débito",
+       "B"
+      ],
+      [
+       "Qual é o limite de juros do cheque especial definido por lei?",
+       "8% ao mês",
+       "1% ao ano",
+       "50% ao mês",
+       "Não existe limite",
+       "A"
+      ],
+      [
+       "Por que o consignado costuma ter juros mais baixos?",
+       "Porque é dado pelo governo de graça",
+       "Porque não tem juros",
+       "Porque só jovem pode pegar",
+       "Porque a parcela sai direto do salário e o banco tem garantia de receber",
+       "D"
+      ],
+      [
+       "O que significa ter o nome sujo?",
+       "Ter muito dinheiro no banco",
+       "Ter o CPF registrado no Serasa ou SPC por conta atrasada",
+       "Ter o cartão bloqueado por senha errada",
+       "Ter recebido um PIX errado",
+       "B"
+      ],
+      [
+       "Qual é o primeiro passo pra sair das dívidas?",
+       "Pegar um empréstimo novo pra gastar",
+       "Usar o cheque especial pra respirar",
+       "Parar de fazer dívida nova",
+       "Esperar a dívida sumir",
+       "C"
+      ],
+      [
+       "Desde 2024, qual é o limite dos juros e encargos do rotativo do cartão?",
+       "10% da dívida",
+       "100% do valor da dívida",
+       "Não existe limite",
+       "1% ao mês",
+       "B"
+      ]
+     ]
+    },
+    {
+     "chave": "divida-priorizar",
+     "ordem": 2,
+     "titulo": "Listar e priorizar as dívidas",
+     "conteudo": "## Colocar tudo no papel\nNão dá pra resolver o que você não enxerga. Faça uma **lista de todas as dívidas** com quatro informações:\n- **Com quem** é a dívida (banco, loja, empresa de luz).\n- **Quanto falta** pagar.\n- **Juros** ao mês.\n- **Parcela** e se está **atrasada**.\nPra achar dívidas com bancos que você esqueceu, o **Registrato**, do Banco Central, mostra de graça tudo que está no seu CPF. O site do **Serasa** mostra o que está negativado.\n\n## Quanto sobra pra pagar\nCompare a sua renda com os gastos essenciais (aluguel, comida, luz, transporte). O que sobra é quanto dá pra usar nas dívidas.\nExemplo: renda de R$ 2.000 e gastos essenciais de R$ 1.600. Sobram **R$ 400 por mês** pra atacar as dívidas.\n\n## Primeiro as contas essenciais\nAntes das dívidas de cartão, garanta o que mantém sua vida de pé: **aluguel, água, luz, gás e comida**. Ficar sem luz ou ser despejado custa mais caro que atrasar o cartão.\n\n## Depois, a mais cara primeiro\nCom o essencial garantido, pague o mínimo de todas e coloque **todo o dinheiro extra na dívida com os juros mais altos**. Quase sempre é o **rotativo do cartão** ou o **cheque especial**.\nExemplo: você tem R$ 1.000 no rotativo a 12% ao mês e R$ 1.000 num empréstimo a 3% ao mês. Os juros do rotativo custam R$ 120 por mês e os do empréstimo, R$ 30. Quitar o rotativo primeiro economiza **R$ 90 por mês**.\nQuando a mais cara acabar, o dinheiro que ia pra ela vai pra próxima. Esse é o **método avalanche**.\n\n## Trocar dívida cara por barata\nÀs vezes vale pegar um empréstimo **mais barato** (como o consignado) pra **quitar uma dívida mais cara** (como o rotativo). Isso é **portabilidade** ou **troca de dívida**. Só funciona se você **não voltar a usar o cartão** enquanto paga o empréstimo; senão fica com as duas dívidas.\n\n## Resumo\nListe todas as dívidas com credor, valor, juros e parcela; o Registrato do Banco Central mostra as dívidas com bancos. Primeiro garanta as contas essenciais, como aluguel, luz e comida. Depois coloque o dinheiro extra na dívida com os juros mais altos, o método avalanche. Trocar dívida cara por uma mais barata ajuda, desde que você não volte a usar o cartão.",
+     "termos": [
+      [
+       "Lista de dívidas",
+       "Tabela com credor, valor que falta, juros e parcela de cada dívida.",
+       "Cartão: R$ 1.000 a 12% ao mês; loja: R$ 300 a 5% ao mês."
+      ],
+      [
+       "Registrato",
+       "Serviço gratuito do Banco Central que mostra suas dívidas com bancos.",
+       "Consultar o CPF e descobrir um cheque especial esquecido."
+      ],
+      [
+       "Método avalanche",
+       "Pagar o mínimo de todas e pôr o extra na dívida de juros mais altos.",
+       "Quitar primeiro o rotativo a 12% e depois o empréstimo a 3%."
+      ],
+      [
+       "Contas essenciais",
+       "Gastos que mantêm a vida de pé e vêm antes das outras dívidas.",
+       "Aluguel, água, luz, gás e comida."
+      ],
+      [
+       "Troca de dívida",
+       "Pegar um crédito mais barato pra quitar um mais caro.",
+       "Consignado a 2% ao mês pra quitar o rotativo a 12%."
+      ]
+     ],
+     "questoes": [
+      [
+       "Quais informações uma boa lista de dívidas precisa ter?",
+       "Só o nome do banco",
+       "Credor, valor que falta, juros e parcela",
+       "Só a data de vencimento",
+       "Só o valor total junto",
+       "B"
+      ],
+      [
+       "Pra que serve o Registrato do Banco Central?",
+       "Pra mostrar de graça as dívidas com bancos no seu CPF",
+       "Pra pagar boletos",
+       "Pra investir no Tesouro",
+       "Pra limpar o nome automaticamente",
+       "A"
+      ],
+      [
+       "Renda de R$ 2.000 e gastos essenciais de R$ 1.600. Quanto sobra por mês pras dívidas?",
+       "R$ 1.600",
+       "R$ 2.000",
+       "R$ 3.600",
+       "R$ 400",
+       "D"
+      ],
+      [
+       "O que vem ANTES de pagar o cartão atrasado?",
+       "Uma compra parcelada nova",
+       "As contas essenciais, como aluguel, luz e comida",
+       "O streaming",
+       "Um presente",
+       "B"
+      ],
+      [
+       "Depois do essencial, qual dívida atacar primeiro com o dinheiro extra?",
+       "A de menor valor sempre",
+       "A que vence por último",
+       "A com os juros mais altos",
+       "A do parente",
+       "C"
+      ],
+      [
+       "R$ 1.000 no rotativo a 12% ao mês custa quanto de juros em um mês?",
+       "R$ 12",
+       "R$ 30",
+       "R$ 1.012",
+       "R$ 120",
+       "D"
+      ],
+      [
+       "Rotativo a 12% e empréstimo a 3% ao mês, R$ 1.000 cada. Quitar o rotativo primeiro economiza quanto por mês?",
+       "R$ 90",
+       "R$ 30",
+       "R$ 9",
+       "R$ 150",
+       "A"
+      ],
+      [
+       "O que é o método avalanche?",
+       "Pagar todas as dívidas ao mesmo tempo com o mesmo valor",
+       "Parar de pagar tudo",
+       "Pagar o mínimo de todas e pôr o extra na de juros mais altos",
+       "Pegar um empréstimo por mês",
+       "C"
+      ],
+      [
+       "Quando a troca de dívida cara por barata funciona?",
+       "Sempre, mesmo usando o cartão de novo",
+       "Quando você não volta a usar o cartão enquanto paga",
+       "Só se o empréstimo for mais caro",
+       "Nunca funciona",
+       "B"
+      ],
+      [
+       "Onde você vê se seu CPF está negativado?",
+       "No site do Serasa",
+       "No extrato do mercado",
+       "Na conta de luz",
+       "No aplicativo de streaming",
+       "A"
+      ]
+     ]
+    },
+    {
+     "chave": "divida-negociar",
+     "ordem": 3,
+     "titulo": "Negociar sem cair em golpe",
+     "conteudo": "## Negociar é um direito\nQuem cobra **prefere receber menos do que não receber nada**. Por isso é comum conseguir **desconto nos juros e na multa**, e às vezes no valor principal, principalmente em dívidas antigas.\nAntes de negociar, saiba **quanto você consegue pagar por mês** sem deixar faltar o essencial. Nunca aceite uma parcela que não cabe: um acordo quebrado volta com tudo.\n\n## Onde negociar\n- **Direto com o credor:** pelo aplicativo do banco ou da loja.\n- **Serasa Limpa Nome:** site e app onde várias empresas oferecem acordos com desconto. Funciona o ano todo e tem **feirões** com descontos maiores em algumas épocas.\n- **Mutirões de negociação:** bancos e órgãos como o Procon e o Banco Central fazem mutirões com condições especiais.\n- **Programas do governo:** o **Desenrola Brasil**, em 2023 e 2024, foi um programa oficial pra renegociar dívidas com desconto. Programas assim só valem nos **canais oficiais** (sites terminados em **gov.br**).\n- **Superendividamento:** quem deve tanto que não consegue pagar o básico pode pedir ajuda ao **Procon** ou à **Defensoria Pública**, que montam um plano com todos os credores.\n\n## À vista ou parcelado\n**À vista** costuma ter o maior desconto. Se não der, **parcelado** com uma parcela que cabe no orçamento.\nExemplo: dívida de R$ 3.000. Proposta à vista: R$ 900. Parcelado: 10 × R$ 150 = R$ 1.500. Se você tem R$ 900 guardados, o à vista economiza R$ 600.\n\n## Cuidado com golpes\nGolpistas aproveitam quem está desesperado com dívida:\n- **Boleto falso de acordo:** confira se o **beneficiário** do boleto é a empresa credora ou o Serasa.\n- **\"Taxa pra limpar o nome\":** ninguém precisa pagar adiantado pra negociar. **Pedir dinheiro antes é golpe.**\n- **Link de \"Desenrola\" ou \"feirão\" por WhatsApp:** abra sempre o site oficial digitando o endereço.\n- **Empresa que promete \"limpar o nome em 24 horas\" sem pagar a dívida:** isso não existe.\n\n## Depois do acordo\nGuarde o **comprovante** de cada pagamento. Com o acordo pago (ou a primeira parcela, conforme o caso), a empresa tem **até 5 dias úteis** pra tirar seu nome do cadastro de inadimplentes. E agora vem a parte mais importante: **não voltar a se endividar**, que é a próxima trilha.\n\n## Resumo\nCredor prefere receber menos a não receber, então negociar costuma dar desconto em juros e multa. Negocie direto com o credor, no Serasa Limpa Nome, em mutirões ou em programas oficiais em sites gov.br. À vista dá mais desconto, mas só aceite parcela que caiba no orçamento. Ninguém cobra taxa antecipada pra limpar o nome, e o boleto do acordo tem que ter o credor como beneficiário.",
+     "termos": [
+      [
+       "Renegociação",
+       "Novo acordo com o credor, com outro valor, prazo ou juros.",
+       "Dívida de R$ 3.000 que vira 10 × R$ 150."
+      ],
+      [
+       "Serasa Limpa Nome",
+       "Plataforma onde empresas oferecem acordos com desconto pra quem está negativado.",
+       "Achar uma dívida de celular com 80% de desconto à vista."
+      ],
+      [
+       "Feirão de negociação",
+       "Período com descontos maiores pra quitar dívidas.",
+       "Um mês em que o Serasa e os bancos oferecem condições especiais."
+      ],
+      [
+       "Superendividamento",
+       "Quando a pessoa deve tanto que não consegue pagar o básico pra viver.",
+       "Procurar o Procon pra montar um plano com todos os credores."
+      ],
+      [
+       "Canal oficial",
+       "Site ou app verdadeiro da empresa ou do governo.",
+       "Um endereço terminado em gov.br, digitado por você."
+      ]
+     ],
+     "questoes": [
+      [
+       "Por que o credor costuma aceitar desconto na negociação?",
+       "Porque prefere receber menos do que não receber nada",
+       "Porque é obrigado a perdoar toda dívida",
+       "Porque a dívida some sozinha",
+       "Porque o banco não tem lucro",
+       "A"
+      ],
+      [
+       "O que saber antes de negociar uma dívida?",
+       "Quanto o vizinho deve",
+       "A cor do boleto",
+       "Quanto você consegue pagar por mês sem faltar o essencial",
+       "O nome do gerente",
+       "C"
+      ],
+      [
+       "Por que nunca aceitar uma parcela que não cabe no orçamento?",
+       "Porque o banco não deixa",
+       "Porque o acordo quebrado faz a dívida voltar",
+       "Porque parcela alta tem desconto maior",
+       "Porque o nome fica limpo do mesmo jeito",
+       "B"
+      ],
+      [
+       "Dívida de R$ 3.000: à vista por R$ 900 ou 10 × R$ 150. Quanto o à vista economiza?",
+       "R$ 150",
+       "R$ 900",
+       "R$ 1.500",
+       "R$ 600",
+       "D"
+      ],
+      [
+       "Uma empresa pede uma taxa adiantada pra limpar seu nome. Isso é:",
+       "Normal em todo acordo",
+       "Golpe, ninguém precisa pagar antes pra negociar",
+       "Exigência do Serasa",
+       "Obrigatório por lei",
+       "B"
+      ],
+      [
+       "Antes de pagar o boleto de um acordo, o que conferir?",
+       "Se o beneficiário é a empresa credora ou o Serasa",
+       "Se o boleto é colorido",
+       "Se chegou por WhatsApp",
+       "Se o valor é redondo",
+       "A"
+      ],
+      [
+       "Como saber se um programa do governo de renegociação é verdadeiro?",
+       "Se veio num link de WhatsApp",
+       "Se promete limpar o nome em 24 horas sem pagar",
+       "Se pede taxa antecipada",
+       "Se está num site oficial terminado em gov.br",
+       "D"
+      ],
+      [
+       "Quem não consegue pagar nem o básico pode pedir ajuda a quem?",
+       "A um agiota",
+       "Ao Procon ou à Defensoria Pública",
+       "A uma empresa que limpa nome sem pagar",
+       "A ninguém",
+       "B"
+      ],
+      [
+       "Depois de pagar o acordo, em quanto tempo a empresa deve tirar seu nome do cadastro de inadimplentes?",
+       "Até 5 dias úteis",
+       "Até 5 anos",
+       "Na hora, sempre",
+       "Nunca tira",
+       "A"
+      ],
+      [
+       "Depois de quitar as dívidas, qual é o passo mais importante?",
+       "Pegar um cartão novo com limite alto",
+       "Comemorar parcelando uma viagem",
+       "Não voltar a se endividar",
+       "Usar o cheque especial",
+       "C"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "numeroNivel": 2,
+   "titulo": "Organizando o dinheiro",
+   "descricao": "Renda, despesas, orçamento e reserva pra não voltar a dever",
+   "licoes": [
+    {
+     "chave": "dinheiro",
      "ordem": 1,
      "titulo": "O que é dinheiro?",
      "conteudo": "## Antes do dinheiro: o escambo\nMuito tempo atrás, ninguém tinha dinheiro. As pessoas faziam **escambo**: trocavam um bem direto por outro. Quem tinha arroz e queria sapato precisava achar alguém que tivesse sapato **e** quisesse arroz ao mesmo tempo.\nIsso dava muito trabalho. E como saber quantos quilos de arroz vale um par de sapatos?\n\n## Para que serve o dinheiro\nO dinheiro resolveu esse problema. Ele tem três funções:\n- **Meio de troca:** você vende seu trabalho por R$ 1.500 e usa esse dinheiro pra comprar o que quiser.\n- **Unidade de medida de valor:** dá pra comparar preços. Um lanche de R$ 25 custa metade de uma pizza de R$ 50.\n- **Reserva de valor:** dá pra guardar hoje e usar depois.\nDinheiro **não** é garantia de felicidade. Ele é uma ferramenta.\n\n## Por que o dinheiro vale alguma coisa\nUma nota de R$ 100 é só papel. Ela vale porque **a sociedade aceita e confia** nela como meio de troca. O padeiro aceita sua nota porque sabe que vai conseguir usar ela no mercado.\nNo Brasil, quem é responsável por emitir o dinheiro é o **Banco Central do Brasil**.\n\n## As formas do dinheiro hoje\n- **Moeda física:** notas e moedas em espécie, aquelas que cabem na carteira.\n- **Dinheiro digital:** o saldo da sua conta no banco ou no aplicativo, e as transferências, como o **PIX**.\n- **Dinheiro eletrônico:** pagamentos com cartão de débito ou de crédito.\nExemplo: você recebe R$ 50 por PIX (digital), saca R$ 20 em notas (física) e paga o ônibus no cartão de débito (eletrônico).\n\n## Por que aprender isso\nEntender o que é dinheiro é a base pra **tomar decisões financeiras conscientes**. Todo o resto do FinQuest parte daqui.\n\n## Resumo\nAntes do dinheiro existia o escambo, a troca direta de bens. O dinheiro serve como meio de troca, unidade de medida e reserva de valor, e vale porque a sociedade confia nele. No Brasil quem emite é o Banco Central. Notas e moedas são moeda física, saldo e PIX são dinheiro digital, cartão é dinheiro eletrônico.",
@@ -120,6 +473,7 @@
      ]
     },
     {
+     "chave": "renda-despesas",
      "ordem": 2,
      "titulo": "Renda e despesas",
      "conteudo": "## O que é renda\n**Renda** é tudo que entra no seu bolso. Exemplos: salário, um freela no fim de semana, um aluguel que você recebe, a mesada.\n- **Renda fixa:** vem com o mesmo valor todo mês, como um salário de R$ 1.800.\n- **Renda variável:** muda de um mês pro outro, como um freela que um mês rende R$ 300 e no outro R$ 0.\n\n## O que é despesa\n**Despesa** é tudo que sai: aluguel, comida, transporte, internet.\n- **Despesa fixa:** tem o mesmo valor todo mês, como o aluguel de R$ 700.\n- **Despesa variável:** muda conforme o uso ou a escolha, como a conta de luz, o lanche fora ou um presente.\nContas de água, luz e internet são despesas do dia a dia. Algumas têm valor fixo (internet), outras variam (luz).\n\n## Sobra ou falta\nCompare quanto entra com quanto sai:\n- Renda **maior** que despesa: sobra dinheiro. Isso se chama **superávit**.\n- Renda **menor** que despesa: falta dinheiro. Isso se chama **déficit**.\nExemplo: entra R$ 2.000 e sai R$ 1.700. Sobra R$ 300, então é superávit. Se saíssem R$ 2.300, faltariam R$ 300, então é déficit.\n\n## O perigo do déficit seguido\nUm mês no vermelho acontece. Mas déficit por **vários meses seguidos** faz você cobrir a diferença com cartão, cheque especial ou empréstimo. Resultado: você **acumula dívidas**. O salário não aumenta sozinho e o banco não cobre de graça.\n\n## O primeiro passo\nO primeiro passo pra controlar as finanças é **saber quanto entra e quanto sai todo mês**. Anote tudo por 30 dias e você já vai enxergar onde o dinheiro vai.\n\n## Resumo\nRenda é o que entra, despesa é o que sai. Fixa tem o mesmo valor todo mês, variável muda. Sobra é superávit e falta é déficit, e déficit por meses seguidos vira dívida. O primeiro passo é saber quanto entra e quanto sai.",
@@ -234,6 +588,7 @@
      ]
     },
     {
+     "chave": "necessidades-desejos",
      "ordem": 3,
      "titulo": "Necessidades x desejos",
      "conteudo": "## Necessidade\n**Necessidade** é o gasto essencial pra viver. Sem ele, sua vida fica em risco ou você não consegue trabalhar e estudar.\nExemplos: moradia (aluguel), alimentação básica, saúde e remédios, transporte pra ir ao trabalho.\n\n## Desejo\n**Desejo** é o gasto que traz conforto ou prazer, mas não é indispensável. Você vive bem sem ele.\nExemplos: celular de última geração, roupa de grife, viagem internacional, console de videogame, assinatura de streaming.\n\n## O caso que engana\nComer é necessidade. Mas **comer fora em restaurante todo dia** é desejo, ou hábito de consumo. Ir ao trabalho é necessidade, mas ir de carro por aplicativo todo dia quando há ônibus é escolha.\nPergunta útil antes de comprar: \"Se eu não comprar, alguma coisa essencial da minha vida para?\" Se a resposta é não, é desejo.\n\n## Por que separar os dois\nQuando você coloca os **desejos antes das necessidades**, falta dinheiro para o essencial. Aí entra o cartão ou o empréstimo, e começa a dívida.\nQuem **confunde desejo com necessidade** tende a gastar mais do que deveria, porque tudo parece urgente.\nDiferenciar não significa nunca comprar nada por prazer. Significa **priorizar o essencial** e deixar os desejos pra depois.\n\n## O ganho de cortar desejos\nImagine que você corta R$ 40 por mês de streaming que quase não usa e R$ 60 de lanches por impulso. São R$ 100 por mês. Em um ano, **sobra R$ 1.200 pra poupar**. A renda não aumentou: você só escolheu melhor.\n\n## Resumo\nNecessidade é o essencial pra viver, como moradia, comida, saúde e transporte pro trabalho. Desejo traz conforto mas não é indispensável, como streaming e celular novo. Priorizar desejos faz faltar dinheiro pro essencial e gera dívida. Cortar desejos que não fazem falta deixa mais dinheiro pra poupar.",
@@ -341,234 +696,10 @@
        "A"
       ]
      ]
-    }
-   ]
-  },
-  {
-   "numeroNivel": 2,
-   "titulo": "Poupança e orçamento",
-   "descricao": "Como guardar dinheiro e planejar suas finanças",
-   "licoes": [
-    {
-     "ordem": 1,
-     "titulo": "O que é poupar?",
-     "conteudo": "## O que é poupar\n**Poupar** é reservar parte da renda **antes** de gastar. Não é guardar o que sobra: é tirar primeiro a parte do futuro e viver com o resto.\n\n## A regra dos 10%\nA regra mais simples: **ao receber, separe pelo menos 10% imediatamente**.\nExemplo: recebeu R$ 1.500? Separe R$ 150 no mesmo dia. Esperar o fim do mês pra ver o que sobra quase sempre dá zero.\n\n## Por que é difícil\nPoupar é difícil porque os **desejos imediatos competem com os objetivos futuros**. A promoção de hoje parece mais real que a reserva de daqui a um ano.\nO principal inimigo da poupança é o **consumo impulsivo e sem planejamento**: aquela compra que você não tinha pensado e fez porque viu.\n\n## O truque: automatizar\nO hábito que mais ajuda é **automatizar**. Programe uma transferência automática pra outra conta no dia do pagamento. Assim você nem vê o dinheiro e não precisa de força de vontade todo mês.\n\n## Pra que serve o que você guardou\nPoupar cria uma **reserva para emergências** e abre portas para **investimentos** e para realizar objetivos, como um curso ou uma moto.\nGuardar sem objetivo é melhor que nada, mas ter uma **meta** (\"R$ 1.200 até dezembro\") ajuda muito a manter o hábito.\nQuem poupa regularmente não fica rico de um dia pro outro, mas ganha **segurança financeira ao longo do tempo**.\n\n## Resumo\nPoupar é separar parte da renda antes de gastar, de preferência 10% assim que receber. O maior inimigo é o consumo por impulso, e o melhor aliado é a transferência automática. A poupança vira reserva de emergência e base pra investir. Ter uma meta ajuda a não desistir.",
-     "termos": [
-      [
-       "Poupar",
-       "Reservar parte da renda antes de gastar.",
-       "Separar R$ 150 de um salário de R$ 1.500 no dia do pagamento."
-      ],
-      [
-       "Regra dos 10%",
-       "Guardar pelo menos 10% de tudo que você recebe.",
-       "Ganhou R$ 300 de freela: guarde R$ 30."
-      ],
-      [
-       "Consumo impulsivo",
-       "Compra feita no calor do momento, sem planejar.",
-       "Ver um fone em promoção e comprar na hora sem precisar."
-      ],
-      [
-       "Transferência automática",
-       "Ordem no banco que move o dinheiro sozinha numa data marcada.",
-       "Todo dia 5, R$ 150 vão pra conta da reserva."
-      ]
-     ],
-     "questoes": [
-      [
-       "O que significa poupar dinheiro?",
-       "Reservar parte da renda antes de gastar",
-       "Gastar tudo no final do mês",
-       "Pedir empréstimo no banco",
-       "Investir na bolsa de valores",
-       "A"
-      ],
-      [
-       "Segundo a regra sugerida na lição, qual percentual mínimo da renda deve ser poupado?",
-       "1%",
-       "10%",
-       "5%",
-       "50%",
-       "B"
-      ],
-      [
-       "Qual é o momento ideal para separar o dinheiro da poupança?",
-       "No final do mês, com o que sobrar",
-       "Apenas quando tiver uma promoção no trabalho",
-       "Assim que receber a renda",
-       "Depois de pagar todas as contas de lazer",
-       "C"
-      ],
-      [
-       "Para que serve a poupança?",
-       "Para gastar em viagens luxuosas",
-       "Evitar pagar impostos",
-       "Pagar dívidas do cartão de crédito",
-       "Criar reserva para emergências e futuros investimentos",
-       "D"
-      ],
-      [
-       "Por que poupar é difícil para muitas pessoas?",
-       "Porque os desejos imediatos competem com objetivos futuros",
-       "Porque a renda nunca é suficiente",
-       "Porque os bancos cobram taxa para poupar",
-       "Porque poupar não traz nenhum benefício",
-       "A"
-      ],
-      [
-       "Qual hábito ajuda mais a poupar consistentemente?",
-       "Esperar sobrar dinheiro no fim do mês",
-       "Automatizar a transferência para a poupança ao receber",
-       "Cortar todos os gastos com alimentação",
-       "Trabalhar mais horas extras",
-       "B"
-      ],
-      [
-       "O que a poupança permite no futuro?",
-       "Evitar trabalhar",
-       "Gastar mais no presente",
-       "Fazer investimentos e realizar objetivos financeiros",
-       "Ter acesso a mais crédito",
-       "C"
-      ],
-      [
-       "Guardar dinheiro sem objetivo definido é:",
-       "Inútil",
-       "Proibido pelo Banco Central",
-       "Suficiente para qualquer situação",
-       "Melhor que nada, mas metas ajudam a manter o hábito",
-       "D"
-      ],
-      [
-       "Qual é o principal inimigo da poupança?",
-       "O consumo impulsivo e sem planejamento",
-       "A inflação",
-       "Os impostos",
-       "O salário baixo",
-       "A"
-      ],
-      [
-       "Pessoas que poupam regularmente tendem a:",
-       "Ficar ricas instantaneamente",
-       "Ter mais segurança financeira ao longo do tempo",
-       "Nunca conseguir comprar o que querem",
-       "Perder dinheiro para a inflação",
-       "B"
-      ]
-     ]
     },
     {
-     "ordem": 2,
-     "titulo": "Reserva de emergência",
-     "conteudo": "## O que é reserva de emergência\nA **reserva de emergência** é um dinheiro guardado só pra cobrir **imprevistos**: perda do emprego, uma doença, um conserto urgente na moto que você usa pra trabalhar.\n\n## Quanto guardar\nO ideal é ter **entre 3 e 6 meses dos seus gastos mensais**.\nExemplo: você gasta R$ 1.200 por mês. Então a reserva ideal fica entre 3 × R$ 1.200 = R$ 3.600 e 6 × R$ 1.200 = R$ 7.200.\nPor isso ela é o **primeiro objetivo financeiro** de qualquer pessoa: vem antes de imóvel, de bolsa e de abrir empresa.\n\n## Onde guardar\nA reserva precisa de duas coisas: **segurança** e **liquidez diária**. Liquidez é a facilidade de transformar o investimento em dinheiro na mão. Liquidez diária quer dizer que dá pra sacar no mesmo dia, **quando precisar**.\nBons lugares: um **CDB com liquidez diária** ou o Tesouro Selic. Lugares ruins: bolsa de valores (o preço pode estar em queda justo quando você precisa), imóvel (demora pra vender) e embaixo do colchão (pode ser roubado e perde pra inflação).\n\n## Quando usar\nUse só em **imprevisto de verdade**, como a perda repentina do emprego. Celular novo em promoção, viagem de férias planejada ou trocar de carro **não** são emergência. Usar a reserva pra isso é um erro que deixa você desprotegido.\nUsou? O ideal é **recompor o valor o mais rápido possível**.\n\n## O que acontece sem ela\nSem reserva, o imprevisto vira **dívida com juros altos**: cheque especial, rotativo do cartão, empréstimo. Com reserva, o imprevisto vira só um mês mais apertado. A sensação é de **tranquilidade e segurança**.\n\n## Resumo\nReserva de emergência é dinheiro guardado só pra imprevistos, como perder o emprego. O tamanho ideal é de 3 a 6 meses de gastos. Ela fica em aplicação segura e com liquidez diária, como CDB de liquidez diária. Sem ela, o imprevisto vira dívida, e depois de usar é preciso recompor.",
-     "termos": [
-      [
-       "Reserva de emergência",
-       "Dinheiro guardado só pra imprevistos.",
-       "R$ 3.600 guardados pra cobrir 3 meses de gastos de R$ 1.200."
-      ],
-      [
-       "Imprevisto",
-       "Gasto urgente que você não planejou.",
-       "Perder o emprego ou consertar a moto de trabalho."
-      ],
-      [
-       "Liquidez diária",
-       "Poder sacar o dinheiro no mesmo dia em que pedir.",
-       "Um CDB que deixa resgatar a qualquer dia útil."
-      ],
-      [
-       "CDB",
-       "Título de um banco: você empresta dinheiro a ele e recebe juros.",
-       "Aplicar R$ 1.000 num CDB que rende 100% do CDI."
-      ]
-     ],
-     "questoes": [
-      [
-       "O que é uma reserva de emergência?",
-       "Dinheiro guardado para viagens",
-       "Valor reservado para cobrir imprevistos financeiros",
-       "Investimento de longo prazo na bolsa",
-       "Limite do cheque especial",
-       "B"
-      ],
-      [
-       "Qual o valor ideal de uma reserva de emergência?",
-       "1 semana de gastos",
-       "1 mês de gastos",
-       "Entre 3 e 6 meses de gastos mensais",
-       "1 ano de salário",
-       "C"
-      ],
-      [
-       "Onde é mais indicado guardar a reserva de emergência?",
-       "Na bolsa de valores",
-       "Embaixo do colchão",
-       "Em imóveis",
-       "Em aplicação segura e de fácil acesso, como CDB liquidez diária",
-       "D"
-      ],
-      [
-       "Qual dos exemplos abaixo justifica usar a reserva de emergência?",
-       "Perda repentina do emprego",
-       "Comprar um celular novo em promoção",
-       "Viagem de férias planejada",
-       "Trocar de carro por um mais novo",
-       "A"
-      ],
-      [
-       "Por que a reserva de emergência deve ter liquidez diária?",
-       "Para render mais juros",
-       "Para estar disponível imediatamente quando precisar",
-       "Para pagar menos imposto",
-       "Para diversificar investimentos",
-       "B"
-      ],
-      [
-       "Sem reserva de emergência, o que tende a acontecer em um imprevisto?",
-       "O governo cobre os custos",
-       "O empregador paga uma ajuda",
-       "A pessoa recorre a dívidas com juros altos",
-       "Os bancos oferecem crédito gratuito",
-       "C"
-      ],
-      [
-       "Qual é o primeiro objetivo financeiro que toda pessoa deveria ter?",
-       "Comprar um imóvel",
-       "Investir na bolsa",
-       "Abrir uma empresa",
-       "Construir a reserva de emergência",
-       "D"
-      ],
-      [
-       "Usar a reserva de emergência para comprar algo que não é urgente é:",
-       "Um erro que compromete a segurança financeira",
-       "Recomendado por especialistas",
-       "Uma boa decisão financeira",
-       "Permitido se o valor for pequeno",
-       "A"
-      ],
-      [
-       "Após usar parte da reserva de emergência, o ideal é:",
-       "Esperar o próximo imprevisto",
-       "Recompor o valor o mais rápido possível",
-       "Cancelar a conta onde estava guardada",
-       "Pedir empréstimo para cobrir",
-       "B"
-      ],
-      [
-       "Qual sentimento a reserva de emergência proporciona?",
-       "Ansiedade sobre o futuro",
-       "Vontade de gastar mais",
-       "Tranquilidade e segurança financeira",
-       "Sensação de dinheiro parado",
-       "C"
-      ]
-     ]
-    },
-    {
-     "ordem": 3,
+     "chave": "orcamento",
+     "ordem": 4,
      "titulo": "Criando um orçamento",
      "conteudo": "## O que é orçamento\n**Orçamento** é o planejamento de quanto você vai **receber** e quanto vai **gastar** num período, normalmente um mês. É diferente do extrato: o extrato mostra o que já aconteceu, o orçamento decide antes.\n\n## O método 50-30-20\nUm jeito fácil de dividir a renda:\n- **50% para necessidades:** aluguel, comida, transporte, contas.\n- **30% para desejos:** lazer, streaming, lanche fora.\n- **20% para poupança e investimentos.**\nExemplo com renda de R$ 2.000: R$ 1.000 pra necessidades, R$ 600 pra desejos e R$ 400 pra poupar.\n\n## Quando a conta não fecha\nSe as necessidades passam de 50% da renda, não ignore o orçamento e não pegue crédito extra. **Reveja e procure reduzir os custos fixos**: um plano de celular mais barato, dividir o aluguel, trocar de mercado. Cortar a poupança pra compensar é o último recurso, não o primeiro.\n\n## Anotar e revisar\nAnotar **todos** os gastos do mês ajuda a **identificar onde o dinheiro está sendo desperdiçado**. Aqueles R$ 8 de café por dia viram R$ 240 no mês.\nUse uma **planilha ou um aplicativo de finanças pessoais**. Só o extrato do cartão não mostra tudo.\n**Revise o orçamento todo mês**: a renda e os gastos mudam.\n\n## Por que vale o esforço\nCom orçamento você tem **controle sobre para onde o dinheiro vai**. Quem não tem orçamento tende a **perder o controle dos gastos** e levar sustos no fim do mês.\n\n## Resumo\nOrçamento é planejar quanto vai entrar e sair no mês. No 50-30-20, 50% vai pra necessidades, 30% pra desejos e 20% pra poupar. Se as necessidades passam de 50%, o caminho é reduzir custos fixos. Anote tudo numa planilha ou app e revise todo mês.",
      "termos": [
@@ -675,234 +806,127 @@
        "D"
       ]
      ]
+    },
+    {
+     "chave": "reserva-emergencia",
+     "ordem": 5,
+     "titulo": "Reserva de emergência",
+     "conteudo": "## O que é reserva de emergência\nA **reserva de emergência** é um dinheiro guardado só pra cobrir **imprevistos**: perda do emprego, uma doença, um conserto urgente na moto que você usa pra trabalhar.\n\n## Quanto guardar\nO ideal é ter **entre 3 e 6 meses dos seus gastos mensais**.\nExemplo: você gasta R$ 1.200 por mês. Então a reserva ideal fica entre 3 × R$ 1.200 = R$ 3.600 e 6 × R$ 1.200 = R$ 7.200.\nPor isso ela é o **primeiro objetivo financeiro** de qualquer pessoa: vem antes de imóvel, de bolsa e de abrir empresa.\n\n## Onde guardar\nA reserva precisa de duas coisas: **segurança** e **liquidez diária**. Liquidez é a facilidade de transformar o investimento em dinheiro na mão. Liquidez diária quer dizer que dá pra sacar no mesmo dia, **quando precisar**.\nBons lugares: um **CDB com liquidez diária** ou o Tesouro Selic. Lugares ruins: bolsa de valores (o preço pode estar em queda justo quando você precisa), imóvel (demora pra vender) e embaixo do colchão (pode ser roubado e perde pra inflação).\n\n## Quando usar\nUse só em **imprevisto de verdade**, como a perda repentina do emprego. Celular novo em promoção, viagem de férias planejada ou trocar de carro **não** são emergência. Usar a reserva pra isso é um erro que deixa você desprotegido.\nUsou? O ideal é **recompor o valor o mais rápido possível**.\n\n## O que acontece sem ela\nSem reserva, o imprevisto vira **dívida com juros altos**: cheque especial, rotativo do cartão, empréstimo. Com reserva, o imprevisto vira só um mês mais apertado. A sensação é de **tranquilidade e segurança**.\n\n## Resumo\nReserva de emergência é dinheiro guardado só pra imprevistos, como perder o emprego. O tamanho ideal é de 3 a 6 meses de gastos. Ela fica em aplicação segura e com liquidez diária, como CDB de liquidez diária. Sem ela, o imprevisto vira dívida, e depois de usar é preciso recompor.",
+     "termos": [
+      [
+       "Reserva de emergência",
+       "Dinheiro guardado só pra imprevistos.",
+       "R$ 3.600 guardados pra cobrir 3 meses de gastos de R$ 1.200."
+      ],
+      [
+       "Imprevisto",
+       "Gasto urgente que você não planejou.",
+       "Perder o emprego ou consertar a moto de trabalho."
+      ],
+      [
+       "Liquidez diária",
+       "Poder sacar o dinheiro no mesmo dia em que pedir.",
+       "Um CDB que deixa resgatar a qualquer dia útil."
+      ],
+      [
+       "CDB",
+       "Título de um banco: você empresta dinheiro a ele e recebe juros.",
+       "Aplicar R$ 1.000 num CDB que rende 100% do CDI."
+      ]
+     ],
+     "questoes": [
+      [
+       "O que é uma reserva de emergência?",
+       "Dinheiro guardado para viagens",
+       "Valor reservado para cobrir imprevistos financeiros",
+       "Investimento de longo prazo na bolsa",
+       "Limite do cheque especial",
+       "B"
+      ],
+      [
+       "Qual o valor ideal de uma reserva de emergência?",
+       "1 semana de gastos",
+       "1 mês de gastos",
+       "Entre 3 e 6 meses de gastos mensais",
+       "1 ano de salário",
+       "C"
+      ],
+      [
+       "Onde é mais indicado guardar a reserva de emergência?",
+       "Na bolsa de valores",
+       "Embaixo do colchão",
+       "Em imóveis",
+       "Em aplicação segura e de fácil acesso, como CDB liquidez diária",
+       "D"
+      ],
+      [
+       "Qual dos exemplos abaixo justifica usar a reserva de emergência?",
+       "Perda repentina do emprego",
+       "Comprar um celular novo em promoção",
+       "Viagem de férias planejada",
+       "Trocar de carro por um mais novo",
+       "A"
+      ],
+      [
+       "Por que a reserva de emergência deve ter liquidez diária?",
+       "Para render mais juros",
+       "Para estar disponível imediatamente quando precisar",
+       "Para pagar menos imposto",
+       "Para diversificar investimentos",
+       "B"
+      ],
+      [
+       "Sem reserva de emergência, o que tende a acontecer em um imprevisto?",
+       "O governo cobre os custos",
+       "O empregador paga uma ajuda",
+       "A pessoa recorre a dívidas com juros altos",
+       "Os bancos oferecem crédito gratuito",
+       "C"
+      ],
+      [
+       "Qual é o primeiro objetivo financeiro que toda pessoa deveria ter?",
+       "Comprar um imóvel",
+       "Investir na bolsa",
+       "Abrir uma empresa",
+       "Construir a reserva de emergência",
+       "D"
+      ],
+      [
+       "Usar a reserva de emergência para comprar algo que não é urgente é:",
+       "Um erro que compromete a segurança financeira",
+       "Recomendado por especialistas",
+       "Uma boa decisão financeira",
+       "Permitido se o valor for pequeno",
+       "A"
+      ],
+      [
+       "Após usar parte da reserva de emergência, o ideal é:",
+       "Esperar o próximo imprevisto",
+       "Recompor o valor o mais rápido possível",
+       "Cancelar a conta onde estava guardada",
+       "Pedir empréstimo para cobrir",
+       "B"
+      ],
+      [
+       "Qual sentimento a reserva de emergência proporciona?",
+       "Ansiedade sobre o futuro",
+       "Vontade de gastar mais",
+       "Tranquilidade e segurança financeira",
+       "Sensação de dinheiro parado",
+       "C"
+      ]
+     ]
     }
    ]
   },
   {
    "numeroNivel": 3,
-   "titulo": "Juros e crédito",
-   "descricao": "Entenda como juros funcionam e use o crédito com sabedoria",
+   "titulo": "Crédito e golpes",
+   "descricao": "Use o crédito sem se enrolar e proteja seu dinheiro de golpes",
    "licoes": [
     {
+     "chave": "credito-consciente",
      "ordem": 1,
-     "titulo": "O que são juros?",
-     "conteudo": "## O que são juros\n**Juros** são o **custo do dinheiro no tempo**. Quem usa o dinheiro de outra pessoa por um tempo paga um \"aluguel\" por isso.\n\n## Dois lados da mesma moeda\n- **Quando você empresta, você recebe juros.** Ao deixar dinheiro numa aplicação, como o **Tesouro Selic**, você está emprestando pro governo ou pro banco, e os juros são a sua **remuneração**.\n- **Quando você pega emprestado, você paga juros.** No empréstimo, no cheque especial ou numa **compra parcelada com acréscimo**, os juros são o **custo** de usar o dinheiro alheio.\nComprar à vista, sacar no caixa ou receber salário não envolve juros.\n\n## Como a taxa aparece\nA taxa de juros é escrita em **porcentagem**, quase sempre **ao mês** ou **ao ano**.\nUma taxa de **2% ao mês** quer dizer que, a cada mês, 2% do valor devido é cobrado como juros. Numa dívida de R$ 1.000, são R$ 20 no primeiro mês.\n\n## Mês ou ano?\nPra ter uma ideia rápida, divida a taxa anual por 12. **12% ao ano dá mais ou menos 1% ao mês** (12 ÷ 12 = 1). A conta exata dá um pouco menos, mas a aproximação serve pra comparar.\nCuidado com a propaganda: \"só 3% ao mês\" parece pouco, mas é mais de 40% ao ano.\n\n## Juros altos numa dívida\nQuanto mais alta a taxa, **mais rápido o valor da dívida cresce**. Por isso entender juros ajuda a **decidir melhor entre empréstimos e investimentos**: fugir das taxas altas quando deve, procurar as boas quando aplica.\n\n## Resumo\nJuros são o custo do dinheiro no tempo. Quem empresta ou aplica recebe juros, e quem pega emprestado ou parcela com acréscimo paga. A taxa vem em porcentagem ao mês ou ao ano, e 12% ao ano dá cerca de 1% ao mês. Juros altos fazem a dívida crescer mais rápido.",
-     "termos": [
-      [
-       "Juros",
-       "Custo do dinheiro no tempo: o preço de usar dinheiro de outra pessoa.",
-       "Pegar R$ 1.000 emprestado e devolver R$ 1.050."
-      ],
-      [
-       "Taxa de juros",
-       "Porcentagem que diz quanto de juros é cobrado por período.",
-       "2% ao mês sobre R$ 1.000 dá R$ 20 no mês."
-      ],
-      [
-       "Tesouro Selic",
-       "Título do governo em que você empresta dinheiro ao Tesouro e recebe juros.",
-       "Aplicar R$ 500 e ver render um pouco todo dia."
-      ],
-      [
-       "Parcelamento com acréscimo",
-       "Dividir uma compra pagando mais que o preço à vista.",
-       "TV de R$ 1.000 à vista ou 10 × R$ 115 = R$ 1.150."
-      ]
-     ],
-     "questoes": [
-      [
-       "O que são juros?",
-       "Um desconto concedido pelo banco",
-       "O valor da inflação anual",
-       "Uma taxa cobrada pelo governo",
-       "O custo do dinheiro no tempo",
-       "D"
-      ],
-      [
-       "Quando você guarda dinheiro em uma aplicação financeira, os juros representam:",
-       "Uma remuneração pelo dinheiro emprestado ao banco",
-       "Uma taxa que você paga ao banco",
-       "Uma multa por não gastar",
-       "O custo do seguro do dinheiro",
-       "A"
-      ],
-      [
-       "Quando você pede dinheiro emprestado, os juros representam:",
-       "Um presente do banco",
-       "O custo que você paga pelo uso do dinheiro alheio",
-       "Uma recompensa por ser bom pagador",
-       "Um imposto federal",
-       "B"
-      ],
-      [
-       "Como a taxa de juros é normalmente expressa?",
-       "Em quilos",
-       "Em anos de prazo",
-       "Em porcentagem ao mês ou ao ano",
-       "Em unidades de moeda",
-       "C"
-      ],
-      [
-       "Uma taxa de 2% ao mês significa que:",
-       "Você paga 2 reais fixos por mês",
-       "Você ganha 2% de desconto",
-       "O banco desconta 2% do seu salário",
-       "A cada mês, 2% do valor devido é cobrado como juros",
-       "D"
-      ],
-      [
-       "Qual dos casos abaixo envolve pagamento de juros?",
-       "Parcelar uma compra com acréscimo",
-       "Fazer um saque no caixa eletrônico",
-       "Comprar à vista no supermercado",
-       "Receber o salário",
-       "A"
-      ],
-      [
-       "Qual dos casos abaixo envolve recebimento de juros?",
-       "Pagar a fatura do cartão atrasada",
-       "Ter dinheiro rendendo no Tesouro Selic",
-       "Usar o cheque especial",
-       "Parcelar uma dívida",
-       "B"
-      ],
-      [
-       "Juros altos em uma dívida significam:",
-       "Que você vai pagar menos no total",
-       "Que o banco está te ajudando",
-       "Que o valor da dívida cresce mais rapidamente",
-       "Que o prazo é menor",
-       "C"
-      ],
-      [
-       "Por que entender juros é importante?",
-       "Para trabalhar em banco",
-       "Para negociar o salário",
-       "Para calcular o IR",
-       "Para tomar decisões melhores sobre empréstimos e investimentos",
-       "D"
-      ],
-      [
-       "Taxa de juros de 12% ao ano equivale aproximadamente a quanto ao mês?",
-       "1%",
-       "6%",
-       "12%",
-       "0,1%",
-       "A"
-      ]
-     ]
-    },
-    {
-     "ordem": 2,
-     "titulo": "Juros simples x compostos",
-     "conteudo": "## Juros simples\nNos **juros simples**, os juros são calculados **sempre sobre o valor inicial**.\nExemplo: R$ 1.000 a 10% ao mês, por 3 meses. Todo mês os juros são 10% de R$ 1.000 = R$ 100. No fim: R$ 1.000 + 3 × R$ 100 = R$ 1.300.\n\n## Juros compostos\nNos **juros compostos**, os juros são calculados **sobre o valor acumulado**, que já inclui os juros anteriores. É o famoso **juros sobre juros**: os juros de um mês se somam ao valor e geram novos juros no mês seguinte.\nMesmo exemplo, R$ 1.000 a 10% ao mês:\n- Mês 1: R$ 1.000 + R$ 100 = R$ 1.100\n- Mês 2: R$ 1.100 + R$ 110 = R$ 1.210\n- Mês 3: R$ 1.210 + R$ 121 = R$ 1.331\nO composto dá R$ 31 a mais que o simples, e a diferença cresce cada vez mais com o tempo.\n\n## A fórmula\nO montante dos juros compostos é **M = P × (1 + i)^t**. P é o valor inicial, i é a taxa e t é o tempo.\nExemplo: R$ 1.000 a 1% ao mês por 2 meses: 1.000 × 1,01 × 1,01 = **R$ 1.020,10**.\n\n## Contra você: as dívidas\n**Quase todo o mercado brasileiro usa juros compostos.** Por isso uma dívida cresce mais rápido que o esperado, de forma exponencial, e fica difícil de pagar. Juros compostos fazem a dívida crescer mais rápido que juros simples.\n\n## A favor de você: os investimentos\nQuando você investe, os juros compostos são **benéficos**: o rendimento de cada mês também passa a render. Quanto **mais cedo** você começa, mais tempo esse efeito tem pra multiplicar seu dinheiro.\n\n## Resumo\nJuros simples incidem sempre sobre o valor inicial, e juros compostos incidem sobre o valor acumulado, os juros sobre juros. A fórmula é M = P × (1 + i)^t. Quase todo o mercado usa juros compostos, por isso dívidas crescem rápido. No investimento, o efeito trabalha a seu favor, e começar cedo ajuda.",
-     "termos": [
-      [
-       "Juros simples",
-       "Juros calculados sempre sobre o valor inicial.",
-       "R$ 1.000 a 10% ao mês: R$ 100 de juros todo mês."
-      ],
-      [
-       "Juros compostos",
-       "Juros calculados sobre o valor acumulado, incluindo juros anteriores.",
-       "R$ 1.000 a 10% ao mês: R$ 1.100, depois R$ 1.210, depois R$ 1.331."
-      ],
-      [
-       "Montante",
-       "Valor final: o que você aplicou ou deve mais os juros.",
-       "Aplicou R$ 1.000 e no fim tem R$ 1.020,10: esse é o montante."
-      ],
-      [
-       "Juros sobre juros",
-       "Quando os juros de um período passam a gerar novos juros.",
-       "Os R$ 100 do mês 1 rendem R$ 10 no mês 2."
-      ]
-     ],
-     "questoes": [
-      [
-       "Nos juros simples, os juros incidem sobre:",
-       "Sempre o valor inicial da dívida ou investimento",
-       "O valor acumulado com juros anteriores",
-       "O valor final do contrato",
-       "A inflação do período",
-       "A"
-      ],
-      [
-       "Nos juros compostos, os juros incidem sobre:",
-       "Sempre o valor inicial",
-       "O valor acumulado, incluindo juros anteriores",
-       "Apenas a primeira parcela",
-       "O salário mínimo",
-       "B"
-      ],
-      [
-       "O que significa \"juros sobre juros\"?",
-       "Pagar duas taxas diferentes ao mesmo tempo",
-       "Um benefício concedido pelo banco",
-       "Os juros de um período se somam ao principal e geram novos juros",
-       "Uma forma de reduzir a dívida",
-       "C"
-      ],
-      [
-       "Qual tipo de juros faz uma dívida crescer mais rapidamente?",
-       "Juros simples",
-       "Juros negativos",
-       "Juros fixos",
-       "Juros compostos",
-       "D"
-      ],
-      [
-       "Qual tipo de juros é mais comum no mercado financeiro brasileiro?",
-       "Juros compostos",
-       "Juros simples",
-       "Juros zero",
-       "Juros anuais fixos",
-       "A"
-      ],
-      [
-       "Se você investe R$1.000 a juros compostos de 1% ao mês, após 2 meses você terá aproximadamente:",
-       "R$1.010",
-       "R$1.020,10",
-       "R$1.020",
-       "R$1.100",
-       "B"
-      ],
-      [
-       "Por que dívidas com juros compostos são perigosas?",
-       "Porque o banco pode cancelá-las",
-       "Porque têm prazo muito curto",
-       "Porque crescem exponencialmente e ficam difíceis de pagar",
-       "Porque reduzem o score de crédito",
-       "C"
-      ],
-      [
-       "Os juros compostos a favor do investidor são:",
-       "Prejudiciais sempre",
-       "Iguais aos juros simples",
-       "Ilegais no Brasil",
-       "Benéficos, pois fazem o dinheiro crescer mais rápido",
-       "D"
-      ],
-      [
-       "Qual é a fórmula dos juros compostos?",
-       "M = P x (1 + i)^t",
-       "M = P + (P x i x t)",
-       "M = P / (1 + i)",
-       "M = P x i / t",
-       "A"
-      ],
-      [
-       "Por que os juros compostos favorecem quem começa a investir cedo?",
-       "Porque o banco dá bônus pra quem é jovem",
-       "Porque o rendimento de cada mês também passa a render, e o tempo multiplica esse efeito",
-       "Porque juros compostos só valem pra quem tem menos de 30 anos",
-       "Porque quem começa cedo não paga imposto",
-       "B"
-      ]
-     ]
-    },
-    {
-     "ordem": 3,
      "titulo": "Uso consciente do crédito",
      "conteudo": "## O que é crédito\n**Crédito** é a possibilidade de **usar hoje um dinheiro que ainda não é seu** e pagar depois, quase sempre com juros. Salário, rendimento da poupança e PIX recebido **não** são crédito: esse dinheiro já é seu.\n\n## As formas mais comuns\n- **Cartão de crédito:** compra agora e paga na fatura.\n- **Cheque especial:** um limite que o banco deixa na conta. Quando o saldo fica negativo, você está usando, com **juros geralmente altíssimos**. Não é benefício gratuito e não serve de reserva de emergência.\n- **Empréstimo pessoal:** o banco empresta um valor e você devolve em parcelas.\n\n## A armadilha do mínimo\nNa fatura do cartão aparece um \"pagamento mínimo\". Se você paga só ele, **o resto vira dívida no crédito rotativo**, com juros compostos que estão entre os mais altos do mercado.\nExemplo: fatura de R$ 1.000, você paga R$ 150. Os R$ 850 restantes entram no rotativo e crescem todo mês.\nO **melhor uso do cartão é pagar a fatura total todo mês**.\n\n## Uso consciente\nUsar crédito com consciência é usar **só quando necessário e com capacidade de pagamento**. Bons sinais:\n- planejar compras parceladas **dentro do orçamento** do mês;\n- pagar a fatura inteira;\n- não usar limite como se fosse salário.\nQuando bem usado, o crédito ajuda a fazer **compras planejadas sem esvaziar o caixa de uma vez**.\n\n## Sinal de alerta\nO sinal de que saiu do controle: **comprometer mais de 30% da renda com parcelas de dívidas**. Com renda de R$ 2.000, isso é passar de R$ 600 por mês em parcelas. Ter vários cartões e usar todos, ou pegar empréstimo pra pagar cartão, também são alertas.\n\n## Resumo\nCrédito é usar hoje um dinheiro que ainda não é seu. Cartão, cheque especial e empréstimo são crédito, e o cheque especial tem juros muito altos. Pagar só o mínimo joga o resto no rotativo, por isso o certo é pagar a fatura total. Comprometer mais de 30% da renda com parcelas é sinal de descontrole.",
      "termos": [
@@ -1014,350 +1038,120 @@
        "C"
       ]
      ]
-    }
-   ]
-  },
-  {
-   "numeroNivel": 4,
-   "titulo": "Investir pra começar",
-   "descricao": "Renda fixa e variável, risco, prazo e diversificação",
-   "licoes": [
-    {
-     "ordem": 1,
-     "titulo": "Renda fixa x renda variável",
-     "conteudo": "## O que é investir\n**Investir** é colocar dinheiro pra trabalhar por você. Em vez de deixar R$ 1.000 parados, você aplica num lugar que devolve mais do que isso no futuro.\nAntes de investir, a regra é ter a **reserva de emergência** montada.\n\n## Renda fixa\nNa **renda fixa**, as regras do rendimento são combinadas **na hora em que você aplica**. Você sabe como o dinheiro vai render: uma taxa fixa (10% ao ano) ou atrelada a um índice (100% do CDI).\nExemplos: **Tesouro Direto**, **CDB**, LCI e LCA.\nNa renda fixa, você **empresta** dinheiro pro governo ou pra um banco, e eles te pagam juros.\n\n## Renda variável\nNa **renda variável**, o rendimento **não é combinado**: depende do mercado. O valor sobe e desce todo dia.\nExemplos: **ações**, fundos imobiliários (FIIs) e criptomoedas.\nNa ação, você vira **sócio** de um pedacinho de uma empresa. Se a empresa vai bem, a ação tende a subir; se vai mal, pode cair.\n\n## Qual rende mais?\nA renda variável **pode** render muito mais, mas também **pode dar prejuízo**. A renda fixa rende menos, mas é mais previsível.\nExemplo: R$ 1.000 num CDB a 10% ao ano viram cerca de R$ 1.100 em um ano. R$ 1.000 em ações podem virar R$ 1.300 ou R$ 800.\n\n## Proteção do FGC\nVários investimentos de renda fixa de banco, como o **CDB**, contam com o **FGC (Fundo Garantidor de Créditos)**: se o banco quebrar, ele devolve até **R$ 250 mil por pessoa** em cada instituição. Ações não têm essa garantia.\n\n## Resumo\nInvestir é pôr o dinheiro pra render, depois de montar a reserva de emergência. Na renda fixa as regras do rendimento são combinadas na aplicação, como no Tesouro e no CDB. Na renda variável, como em ações, o valor muda todo dia e pode dar lucro ou prejuízo. O FGC protege o CDB até R$ 250 mil, mas não protege ações.",
-     "termos": [
-      [
-       "Renda fixa",
-       "Investimento em que as regras do rendimento são combinadas na aplicação.",
-       "CDB que rende 10% ao ano."
-      ],
-      [
-       "Renda variável",
-       "Investimento cujo valor depende do mercado e muda todo dia.",
-       "Ações de uma empresa na bolsa."
-      ],
-      [
-       "Ação",
-       "Um pedacinho de uma empresa. Quem compra vira sócio.",
-       "Comprar 10 ações da Petrobras."
-      ],
-      [
-       "FGC",
-       "Fundo que devolve até R$ 250 mil por pessoa por banco se o banco quebrar.",
-       "Seu CDB de R$ 5.000 está protegido pelo FGC."
-      ]
-     ],
-     "questoes": [
-      [
-       "O que caracteriza um investimento de renda fixa?",
-       "As regras do rendimento são combinadas na hora da aplicação",
-       "O valor muda todo dia conforme o mercado",
-       "Não tem nenhum risco em nenhuma hipótese",
-       "Só pode ser feito por empresas",
-       "A"
-      ],
-      [
-       "Qual destes é um exemplo de renda variável?",
-       "CDB",
-       "Tesouro Direto",
-       "Ações",
-       "LCI",
-       "C"
-      ],
-      [
-       "Quem compra uma ação passa a ser:",
-       "Credor do governo",
-       "Sócio de um pedaço da empresa",
-       "Funcionário da empresa",
-       "Cliente do banco",
-       "B"
-      ],
-      [
-       "Na renda fixa, ao aplicar num CDB, você está:",
-       "Comprando um pedaço do banco",
-       "Apostando no preço do dólar",
-       "Emprestando dinheiro ao banco em troca de juros",
-       "Pagando uma taxa pra guardar dinheiro",
-       "C"
-      ],
-      [
-       "Qual afirmação sobre renda variável é verdadeira?",
-       "Sempre rende mais que a renda fixa",
-       "Tem rendimento garantido pelo FGC",
-       "Pode dar lucro ou prejuízo",
-       "Não muda de valor",
-       "C"
-      ],
-      [
-       "O que você deve ter montado antes de começar a investir?",
-       "Um carro quitado",
-       "A reserva de emergência",
-       "Uma empresa aberta",
-       "Um cartão de crédito com limite alto",
-       "B"
-      ],
-      [
-       "Até quanto o FGC devolve por pessoa em cada instituição?",
-       "R$ 25 mil",
-       "R$ 100 mil",
-       "R$ 250 mil",
-       "Não há limite",
-       "C"
-      ],
-      [
-       "Qual investimento NÃO tem a proteção do FGC?",
-       "Ações",
-       "CDB",
-       "LCI",
-       "LCA",
-       "A"
-      ],
-      [
-       "R$ 1.000 num CDB a 10% ao ano viram cerca de quanto em um ano?",
-       "R$ 1.010",
-       "R$ 1.100",
-       "R$ 1.500",
-       "R$ 2.000",
-       "B"
-      ],
-      [
-       "Por que a renda fixa é considerada mais previsível?",
-       "Porque o governo garante lucro em qualquer investimento",
-       "Porque o valor dela nunca muda",
-       "Porque ela é proibida de dar prejuízo por lei",
-       "Porque você sabe como o dinheiro vai render desde a aplicação",
-       "D"
-      ]
-     ]
     },
     {
+     "chave": "impulso-parcelamento",
      "ordem": 2,
-     "titulo": "Risco e prazo",
-     "conteudo": "## Todo investimento tem risco\n**Risco** é a chance de o investimento não sair como você esperava: render menos, oscilar ou até dar prejuízo. Não existe investimento com risco zero, mas uns têm muito mais risco que outros.\n\n## Risco e retorno andam juntos\nA regra de ouro: **quanto maior o retorno prometido, maior o risco**. Se alguém promete 10% ao **mês** garantido, desconfie: nem os investimentos mais arriscados garantem isso.\nExemplo: o Tesouro Selic rende pouco e varia pouco. Uma criptomoeda pode subir 50% num mês e cair 60% no outro.\n\n## O que é volatilidade\n**Volatilidade** é o quanto o preço sobe e desce. Ações e criptomoedas são **muito voláteis**. Renda fixa pós-fixada, como o Tesouro Selic, quase não oscila.\nVer o valor cair não quer dizer que você perdeu: a perda só se realiza se você **vender** naquele preço.\n\n## O prazo do seu objetivo\nEscolha o investimento pelo **prazo** em que você vai precisar do dinheiro:\n- **Curto prazo** (até 1 ano), como a reserva de emergência ou uma viagem em 6 meses: use **renda fixa com liquidez**.\n- **Longo prazo** (5 anos ou mais), como a aposentadoria: dá pra ter uma parte em **renda variável**, porque há tempo de esperar as quedas passarem.\nColocar o dinheiro da viagem do mês que vem em ações é arriscado: se cair, não dá tempo de recuperar.\n\n## Perfil de investidor\nO **perfil de investidor** diz quanto risco você aguenta: **conservador** (prefere segurança), **moderado** (aceita um pouco de risco) ou **arrojado** (aceita oscilação forte buscando mais retorno). No simulador do FinQuest tem um questionário pra descobrir o seu.\n\n## Resumo\nRisco é a chance de o investimento não render o esperado. Quanto maior o retorno prometido, maior o risco, e promessa de lucro alto garantido é sinal de alerta. Volatilidade é o sobe e desce do preço. Dinheiro de curto prazo vai pra renda fixa com liquidez, e só o de longo prazo aguenta renda variável.",
+     "titulo": "Compras por impulso e parcelamento",
+     "conteudo": "## O que é compra por impulso\n**Compra por impulso** é a que você não tinha planejado e faz no calor do momento: viu, gostou, comprou. Na hora dá prazer; dias depois, muitas vezes, vem o arrependimento.\n\n## Os gatilhos\nLojas e aplicativos usam truques pra apressar sua decisão:\n- **\"Só hoje\", \"últimas unidades\"**: criam escassez e pressa.\n- **Frete grátis acima de R$ 100**: você coloca mais coisa no carrinho pra \"ganhar\" o frete.\n- **Compra com um clique** e cartão salvo: quanto menos passos, menos você pensa.\n- **Emoção:** comprar pra aliviar tristeza, tédio ou estresse.\n\n## A regra das 24 horas\nAntes de comprar algo que não estava planejado, **espere 24 horas** (ou 7 dias, se for caro). Coloque no carrinho e feche o app. Se no dia seguinte ainda fizer sentido e couber no orçamento, compre. Muitas vezes a vontade passa.\nOutra pergunta útil: **\"Quantas horas de trabalho isso custa?\"** Ganhando R$ 10 por hora, um fone de R$ 200 custa 20 horas.\n\n## A armadilha do parcelamento\n\"10 × R$ 39,90\" parece pouco, mas é **R$ 399**. O parcelamento faz o preço parecer menor e engana o cérebro.\nPior: várias parcelas pequenas somam. Três compras de R$ 40, R$ 60 e R$ 80 por mês dão **R$ 180 presos** na renda por meses.\nSe o parcelado tem **juros**, o preço sobe. Compare: TV a R$ 1.000 à vista ou 12 × R$ 99 = R$ 1.188. O parcelado sai R$ 188 mais caro.\n\n## Quando parcelar faz sentido\nParcelar **sem juros**, algo **necessário** e com parcela que **cabe no orçamento**, pode ser ok. Antes, some todas as parcelas que você já tem. E sempre pergunte se há **desconto à vista**: muitas vezes há.\n\n## Resumo\nCompra por impulso é a compra não planejada, feita no calor do momento. Lojas usam pressa, escassez e frete grátis pra apressar você. A regra das 24 horas ajuda a separar vontade de necessidade. Parcela pequena esconde o preço total, e parcelar com juros encarece, então some as parcelas e peça desconto à vista.",
      "termos": [
       [
-       "Risco",
-       "Chance de o investimento render menos que o esperado ou dar prejuízo.",
-       "Comprar uma ação a R$ 20 e ela cair pra R$ 15."
+       "Compra por impulso",
+       "Compra não planejada, feita no calor do momento.",
+       "Ver um fone em promoção e comprar sem precisar."
       ],
       [
-       "Volatilidade",
-       "O quanto o preço de um investimento sobe e desce.",
-       "Uma cripto que sobe 30% numa semana e cai 25% na outra."
+       "Regra das 24 horas",
+       "Esperar um dia antes de uma compra não planejada.",
+       "Deixar o tênis no carrinho e decidir amanhã."
       ],
       [
-       "Prazo",
-       "Quanto tempo falta até você precisar do dinheiro.",
-       "Viagem em 6 meses é curto prazo; aposentadoria é longo prazo."
+       "Gatilho de escassez",
+       "Truque que faz parecer que o produto vai acabar.",
+       "\"Últimas 3 unidades!\""
       ],
       [
-       "Perfil de investidor",
-       "Quanto risco a pessoa aceita: conservador, moderado ou arrojado.",
-       "Quem não dorme se o investimento cai 5% é conservador."
+       "Preço total do parcelado",
+       "Valor da parcela vezes o número de parcelas.",
+       "10 × R$ 39,90 = R$ 399."
       ]
      ],
      "questoes": [
       [
-       "Qual é a relação entre risco e retorno?",
-       "Quanto maior o retorno prometido, menor o risco",
-       "Quanto maior o retorno prometido, maior o risco",
-       "Não existe relação",
-       "Só a renda fixa tem risco",
+       "O que é uma compra por impulso?",
+       "Uma compra planejada há meses",
+       "Uma compra não planejada, feita no calor do momento",
+       "Uma compra de mercado do mês",
+       "Uma compra à vista com desconto",
        "B"
       ],
       [
-       "Alguém promete 10% ao mês garantido. O que fazer?",
-       "Investir tudo rápido",
-       "Pegar empréstimo pra investir mais",
-       "Desconfiar, porque nenhum investimento garante isso",
-       "Indicar pra família",
-       "C"
-      ],
-      [
-       "O que é volatilidade?",
-       "A taxa cobrada pelo banco",
-       "O quanto o preço sobe e desce",
-       "O prazo de um investimento",
-       "A garantia do FGC",
-       "B"
-      ],
-      [
-       "Qual destes costuma ser o MAIS volátil?",
-       "Tesouro Selic",
-       "CDB de liquidez diária",
-       "Poupança",
-       "Criptomoeda",
-       "D"
-      ],
-      [
-       "Sua ação caiu 10% mas você não vendeu. O que é verdade?",
-       "A perda só se realiza se você vender nesse preço",
-       "Você já perdeu o dinheiro de forma definitiva",
-       "O FGC devolve a diferença",
-       "O banco é obrigado a recomprar",
+       "\"Só hoje\" e \"últimas unidades\" são exemplos de:",
+       "Gatilhos pra apressar a compra",
+       "Informações obrigatórias por lei",
+       "Garantia de preço baixo",
+       "Avisos do Banco Central",
        "A"
       ],
       [
-       "Onde guardar o dinheiro de uma viagem daqui a 6 meses?",
-       "Em ações de uma empresa nova",
-       "Em criptomoeda",
-       "Em renda fixa com liquidez",
-       "Num imóvel",
+       "Como funciona a regra das 24 horas?",
+       "Comprar tudo em até 24 horas",
+       "Devolver o produto em 24 horas",
+       "Esperar um dia antes de uma compra não planejada",
+       "Pagar a fatura em 24 horas",
        "C"
       ],
       [
-       "Pra qual objetivo faz mais sentido ter uma parte em renda variável?",
-       "Aposentadoria daqui a 20 anos",
-       "Conta de luz do mês que vem",
-       "Reserva de emergência",
-       "Aluguel do próximo mês",
-       "A"
-      ],
-      [
-       "Por que o longo prazo combina melhor com renda variável?",
-       "Porque o imposto é zero",
-       "Porque há tempo de esperar as quedas passarem",
-       "Porque a ação para de oscilar",
-       "Porque o banco garante o lucro",
-       "B"
-      ],
-      [
-       "Um investidor que prefere segurança e não aceita ver o dinheiro cair é:",
-       "Arrojado",
-       "Moderado",
-       "Especulador",
-       "Conservador",
+       "Quanto custa no total uma compra de 10 × R$ 39,90?",
+       "R$ 39,90",
+       "R$ 99,90",
+       "R$ 299",
+       "R$ 399",
        "D"
       ],
       [
-       "Existe investimento com risco zero?",
-       "Sim, a ação de empresa grande",
-       "Sim, qualquer cripto",
-       "Não, mas alguns têm muito menos risco que outros",
-       "Sim, todo investimento de banco",
+       "TV a R$ 1.000 à vista ou 12 × R$ 99. Quanto o parcelado sai mais caro?",
+       "R$ 188",
+       "R$ 99",
+       "R$ 12",
+       "Sai igual",
+       "A"
+      ],
+      [
+       "Ganhando R$ 10 por hora, um fone de R$ 200 custa quantas horas de trabalho?",
+       "2 horas",
+       "10 horas",
+       "20 horas",
+       "200 horas",
        "C"
+      ],
+      [
+       "Por que o frete grátis acima de R$ 100 é um gatilho?",
+       "Porque o frete é sempre caro",
+       "Porque faz você pôr mais coisa no carrinho pra ganhar o frete",
+       "Porque é proibido",
+       "Porque o produto fica melhor",
+       "B"
+      ],
+      [
+       "Três parcelas de R$ 40, R$ 60 e R$ 80 somam quanto por mês?",
+       "R$ 80",
+       "R$ 100",
+       "R$ 140",
+       "R$ 180",
+       "D"
+      ],
+      [
+       "Quando parcelar pode fazer sentido?",
+       "Sem juros, algo necessário e com parcela que cabe no orçamento",
+       "Sempre que a parcela for pequena",
+       "Quando tiver juros altos",
+       "Pra comprar por impulso",
+       "A"
+      ],
+      [
+       "Antes de parcelar, o que vale perguntar na loja?",
+       "Se tem desconto à vista",
+       "Se pode parcelar em mais vezes",
+       "Se aceita cheque especial",
+       "Se tem frete pago",
+       "A"
       ]
      ]
     },
     {
+     "chave": "golpe-pix",
      "ordem": 3,
-     "titulo": "Diversificação",
-     "conteudo": "## Não coloque todos os ovos na mesma cesta\n**Diversificar** é dividir o dinheiro entre investimentos diferentes. Se você carrega todos os ovos numa cesta só e ela cai, quebram todos. Se estão em várias cestas, uma queda não estraga tudo.\n\n## Por que diversificar\nInvestimentos diferentes reagem de jeitos diferentes. Quando um cai, outro pode subir ou ficar parado. Assim o **risco total diminui** sem você abrir mão de todo o retorno.\nExemplo: Ana colocou R$ 1.000 numa única ação, que caiu 40%. Ficou com R$ 600. Bia dividiu: R$ 600 em renda fixa (rendeu 5%), R$ 200 na mesma ação (caiu 40%) e R$ 200 num fundo imobiliário (subiu 10%). Ficou com R$ 630 + R$ 120 + R$ 220 = **R$ 970**.\n\n## Formas de diversificar\n- **Entre tipos:** renda fixa e renda variável.\n- **Dentro da renda variável:** ações de **setores diferentes** (banco, energia, varejo), não cinco empresas do mesmo setor.\n- **Entre prazos:** parte com liquidez, parte de longo prazo.\nTer 5 ações de bancos parece diversificado, mas se o setor bancário vai mal, todas caem juntas.\n\n## Fundos e ETFs\nQuem tem pouco dinheiro pode diversificar com **fundos**. Um **ETF** (fundo de índice) compra de uma vez uma cesta de ações, como as do Ibovespa. Com uma cota de cerca de R$ 100 você tem um pedacinho de dezenas de empresas.\n\n## Diversificar não é bagunçar\nDiversificação não é comprar de tudo sem pensar. Cada parte tem que ter **motivo**: a reserva fica na renda fixa com liquidez, o longo prazo pode ter ações. E diversificar **reduz** o risco, mas não **elimina**.\n\n## Resumo\nDiversificar é dividir o dinheiro entre investimentos diferentes, pra uma queda não derrubar tudo. Dá pra diversificar entre renda fixa e variável, entre setores e entre prazos. ETFs compram uma cesta de ações de uma vez. Diversificar reduz o risco, mas não elimina.",
-     "termos": [
-      [
-       "Diversificação",
-       "Dividir o dinheiro entre investimentos diferentes pra reduzir o risco.",
-       "R$ 600 em renda fixa, R$ 200 em ações e R$ 200 em FII."
-      ],
-      [
-       "Setor",
-       "Grupo de empresas do mesmo ramo.",
-       "Bancos, energia, varejo, mineração."
-      ],
-      [
-       "ETF",
-       "Fundo de índice: uma cota que acompanha uma cesta de ativos.",
-       "Uma cota do BOVA11 acompanha as ações do Ibovespa."
-      ],
-      [
-       "Carteira de investimentos",
-       "O conjunto de tudo que você tem investido.",
-       "Tesouro Selic + CDB + duas ações + um ETF."
-      ]
-     ],
-     "questoes": [
-      [
-       "O que significa diversificar os investimentos?",
-       "Colocar tudo no investimento que mais rendeu no ano",
-       "Trocar de banco todo mês",
-       "Dividir o dinheiro entre investimentos diferentes",
-       "Investir só em renda fixa",
-       "C"
-      ],
-      [
-       "Qual é o principal objetivo da diversificação?",
-       "Garantir lucro em qualquer situação",
-       "Reduzir o risco total da carteira",
-       "Pagar menos imposto",
-       "Aumentar a volatilidade",
-       "B"
-      ],
-      [
-       "Ana pôs R$ 1.000 em uma só ação, que caiu 40%. Com quanto ficou?",
-       "R$ 600",
-       "R$ 960",
-       "R$ 400",
-       "R$ 1.040",
-       "A"
-      ],
-      [
-       "Qual carteira é MAIS diversificada?",
-       "Cinco ações de bancos",
-       "Tudo em uma criptomoeda",
-       "Tudo em uma única ação",
-       "Renda fixa, ações de setores diferentes e um FII",
-       "D"
-      ],
-      [
-       "Por que 5 ações de bancos não é uma boa diversificação?",
-       "Porque banco não tem ação",
-       "Porque se o setor bancário for mal, todas tendem a cair juntas",
-       "Porque é proibido",
-       "Porque ações de banco não pagam nada",
-       "B"
-      ],
-      [
-       "O que é um ETF?",
-       "Um empréstimo do governo",
-       "Um tipo de cartão de crédito",
-       "Um fundo que acompanha uma cesta de ativos",
-       "Uma conta poupança",
-       "C"
-      ],
-      [
-       "Diversificar elimina todo o risco?",
-       "Sim, sempre",
-       "Só se tiver mais de 10 ações",
-       "Sim, se for feito pelo banco",
-       "Não, reduz o risco mas não elimina",
-       "D"
-      ],
-      [
-       "Qual destas é uma forma de diversificar?",
-       "Ter parte com liquidez e parte de longo prazo",
-       "Colocar tudo na poupança",
-       "Comprar a mesma ação em dois bancos",
-       "Investir só no que um amigo indicou",
-       "A"
-      ],
-      [
-       "Quem tem pouco dinheiro pode diversificar como?",
-       "Não pode, diversificar é só pra rico",
-       "Comprando cotas de um ETF",
-       "Pedindo empréstimo",
-       "Comprando uma ação só",
-       "B"
-      ],
-      [
-       "Diversificar é o mesmo que comprar de tudo sem critério?",
-       "Sim, quanto mais coisa melhor",
-       "Sim, se for barato",
-       "Não, cada parte da carteira precisa ter um motivo",
-       "Sim, desde que seja na bolsa",
-       "C"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "numeroNivel": 5,
-   "titulo": "Golpes e segurança",
-   "descricao": "Reconheça golpes e proteja seu dinheiro e seus dados",
-   "licoes": [
-    {
-     "ordem": 1,
      "titulo": "Golpe do PIX e falso parente",
      "conteudo": "## Como o golpe começa\nO golpe do **falso parente** chega por WhatsApp ou SMS: \"Oi mãe, troquei de número, salva esse\". Pouco depois vem o pedido: \"Preciso pagar uma conta urgente, me faz um PIX de R$ 800 que te devolvo amanhã.\"\nO golpista pega a **foto e o nome** do seu parente nas redes sociais pra parecer real.\n\n## Os sinais de alerta\n- **Número novo** dizendo que é alguém conhecido.\n- **Urgência:** \"tem que ser agora\", \"não dá pra esperar\".\n- **Pedido de dinheiro** ou de PIX pra conta de **outra pessoa**.\n- Desculpa pra **não atender ligação**: \"estou sem microfone\", \"tô no trabalho\".\nUrgência é a arma principal do golpista: com pressa, você não confere.\n\n## Como conferir\nAntes de transferir, **ligue para o número antigo** da pessoa, aquele que você já tinha salvo, ou faça uma **chamada de vídeo**. Também dá pra fazer uma pergunta que só a pessoa real saberia.\nSe não conseguir confirmar, **não transfira**. Um parente de verdade entende a espera.\n\n## Outros golpes com PIX\n- **Falsa central do banco:** alguém liga dizendo que é do banco e pede pra você fazer um PIX \"de teste\" ou \"pra proteger sua conta\". **Banco nunca pede isso.**\n- **PIX agendado falso:** o golpista manda print de um PIX \"agendado\" e pede o \"troco\". Confira no seu extrato se o dinheiro caiu.\n\n## Caí no golpe. E agora?\n1. Avise **seu banco na hora** e peça o **MED (Mecanismo Especial de Devolução)**, que pode bloquear o dinheiro na conta do golpista.\n2. Faça um **boletim de ocorrência**, que pode ser pela internet.\n3. Avise a pessoa cujo nome foi usado e seus contatos.\nQuanto mais rápido, maior a chance de recuperar.\n\n## Resumo\nNo golpe do falso parente, alguém com número novo finge ser conhecido e pede PIX com urgência. Os sinais são número novo, pressa e conta de terceiro. Confirme ligando para o número antigo ou por vídeo antes de transferir. Banco nunca pede PIX de teste, e quem caiu deve avisar o banco na hora pedindo o MED.",
      "termos": [
@@ -1466,7 +1260,8 @@
      ]
     },
     {
-     "ordem": 2,
+     "chave": "links-boletos",
+     "ordem": 4,
      "titulo": "Links e boletos falsos",
      "conteudo": "## O link que parece verdadeiro\nChega uma mensagem: \"Sua conta será bloqueada, clique aqui pra regularizar\" ou \"Você ganhou um prêmio, resgate em 24h\". O link leva a uma página **idêntica** à do banco ou da loja, mas falsa. Isso se chama **phishing**: \"pescar\" seus dados.\nQuando você digita senha, CPF ou cartão ali, o golpista copia tudo.\n\n## Como reconhecer um link falso\n- **Endereço estranho:** \"bancobrasil-seguro.net\" no lugar do site oficial. Letra trocada também engana: \"rn\" no lugar de \"m\".\n- **Ameaça ou prêmio:** bloqueio, multa, sorteio, promoção boa demais.\n- **Prazo curto:** \"só hoje\", \"em 24 horas\".\n- **Erros de português** e logotipos esquisitos.\nRegra prática: **não clique em link de mensagem**. Abra o aplicativo oficial ou digite o endereço do site você mesmo.\n\n## Promoção boa demais\nUm tênis de R$ 600 por R$ 99 num site que você nunca ouviu falar é quase sempre golpe. Antes de comprar, pesquise o nome da loja junto com \"reclamação\" e veja há quanto tempo ela existe.\n\n## Boleto falso\nNo golpe do **boleto falso**, o golpista troca os números do boleto. Você paga achando que quitou a conta, mas o dinheiro vai pra ele.\nPra se proteger:\n- Confira se o **nome do beneficiário** que aparece no aplicativo do banco, na hora de pagar, é a empresa certa.\n- Confira se o **valor** bate.\n- Prefira gerar a segunda via no **site ou aplicativo oficial** da empresa, não em link recebido.\n\n## QR Code também engana\nQR Code é só um link em forma de desenho. Antes de confirmar um PIX por QR Code, **leia o nome de quem vai receber**. Se não for quem você espera, cancele.\n\n## Resumo\nPhishing é a página falsa que imita banco ou loja pra roubar seus dados. Desconfie de link com ameaça, prêmio, prazo curto ou endereço estranho, e abra sempre o app oficial. No boleto, confira o nome do beneficiário e o valor antes de pagar. No QR Code, leia quem vai receber antes de confirmar.",
      "termos": [
@@ -1575,7 +1370,8 @@
      ]
     },
     {
-     "ordem": 3,
+     "chave": "senhas-dados",
+     "ordem": 5,
      "titulo": "Proteger senhas e dados",
      "conteudo": "## Sua senha é a chave da casa\nA senha do banco, do e-mail e do WhatsApp abre tudo. Quem tem a senha do seu **e-mail** consegue trocar a senha de quase todo o resto, porque o \"esqueci minha senha\" chega lá.\n\n## Senha forte\nUma senha forte é **longa** e **difícil de adivinhar**:\n- Pelo menos **12 caracteres**, misturando letras, números e símbolos.\n- Nada de data de nascimento, nome do pet ou \"123456\".\n- Uma ideia boa é uma frase: \"MeuGato-Come3Racoes!\"\nE o mais importante: **uma senha diferente pra cada serviço**. Se vazar a senha de uma loja e ela for igual à do banco, o golpista entra no banco.\nUm **gerenciador de senhas** guarda todas pra você.\n\n## Verificação em duas etapas\nA **verificação em duas etapas** pede, além da senha, um código que chega no seu celular ou num aplicativo. Mesmo que roubem a senha, sem o código não entram.\nAtive no WhatsApp, no e-mail e no banco. No WhatsApp, ela impede o golpe de **clonagem**.\n\n## Código de verificação é só seu\nAquele código de 6 dígitos que chega por SMS **nunca deve ser passado pra ninguém**. Golpistas pedem dizendo que é \"pra confirmar um cadastro\" ou \"pra liberar um prêmio\". Com ele, clonam seu WhatsApp.\nNenhum banco, loja ou empresa pede sua **senha** ou **código** por telefone ou mensagem.\n\n## Dados pessoais\nCPF, data de nascimento, endereço e foto do documento são usados pra abrir contas e pegar empréstimos no seu nome. Não poste foto de documento nem de cartão, e não preencha cadastro em site desconhecido.\nWi-Fi público (shopping, rodoviária) não é lugar pra entrar no banco.\n\n## Resumo\nSenha forte é longa, sem dados pessoais, e diferente em cada serviço. A verificação em duas etapas pede um código além da senha e protege até se a senha vazar. Código de verificação e senha nunca se passam pra ninguém, nem pra quem diz ser do banco. Proteja CPF e documentos e evite usar o banco em Wi-Fi público.",
      "termos": [
@@ -1691,12 +1487,343 @@
    ]
   },
   {
-   "numeroNivel": 6,
-   "titulo": "Metas e consumo consciente",
-   "descricao": "Metas com dinheiro, compras por impulso e planejar o futuro",
+   "numeroNivel": 4,
+   "titulo": "Começando a investir",
+   "descricao": "Poupar, fazer os juros trabalharem a seu favor e ter metas",
    "licoes": [
     {
+     "chave": "poupar",
      "ordem": 1,
+     "titulo": "O que é poupar?",
+     "conteudo": "## O que é poupar\n**Poupar** é reservar parte da renda **antes** de gastar. Não é guardar o que sobra: é tirar primeiro a parte do futuro e viver com o resto.\n\n## A regra dos 10%\nA regra mais simples: **ao receber, separe pelo menos 10% imediatamente**.\nExemplo: recebeu R$ 1.500? Separe R$ 150 no mesmo dia. Esperar o fim do mês pra ver o que sobra quase sempre dá zero.\n\n## Por que é difícil\nPoupar é difícil porque os **desejos imediatos competem com os objetivos futuros**. A promoção de hoje parece mais real que a reserva de daqui a um ano.\nO principal inimigo da poupança é o **consumo impulsivo e sem planejamento**: aquela compra que você não tinha pensado e fez porque viu.\n\n## O truque: automatizar\nO hábito que mais ajuda é **automatizar**. Programe uma transferência automática pra outra conta no dia do pagamento. Assim você nem vê o dinheiro e não precisa de força de vontade todo mês.\n\n## Pra que serve o que você guardou\nPoupar cria uma **reserva para emergências** e abre portas para **investimentos** e para realizar objetivos, como um curso ou uma moto.\nGuardar sem objetivo é melhor que nada, mas ter uma **meta** (\"R$ 1.200 até dezembro\") ajuda muito a manter o hábito.\nQuem poupa regularmente não fica rico de um dia pro outro, mas ganha **segurança financeira ao longo do tempo**.\n\n## Resumo\nPoupar é separar parte da renda antes de gastar, de preferência 10% assim que receber. O maior inimigo é o consumo por impulso, e o melhor aliado é a transferência automática. A poupança vira reserva de emergência e base pra investir. Ter uma meta ajuda a não desistir.",
+     "termos": [
+      [
+       "Poupar",
+       "Reservar parte da renda antes de gastar.",
+       "Separar R$ 150 de um salário de R$ 1.500 no dia do pagamento."
+      ],
+      [
+       "Regra dos 10%",
+       "Guardar pelo menos 10% de tudo que você recebe.",
+       "Ganhou R$ 300 de freela: guarde R$ 30."
+      ],
+      [
+       "Consumo impulsivo",
+       "Compra feita no calor do momento, sem planejar.",
+       "Ver um fone em promoção e comprar na hora sem precisar."
+      ],
+      [
+       "Transferência automática",
+       "Ordem no banco que move o dinheiro sozinha numa data marcada.",
+       "Todo dia 5, R$ 150 vão pra conta da reserva."
+      ]
+     ],
+     "questoes": [
+      [
+       "O que significa poupar dinheiro?",
+       "Reservar parte da renda antes de gastar",
+       "Gastar tudo no final do mês",
+       "Pedir empréstimo no banco",
+       "Investir na bolsa de valores",
+       "A"
+      ],
+      [
+       "Segundo a regra sugerida na lição, qual percentual mínimo da renda deve ser poupado?",
+       "1%",
+       "10%",
+       "5%",
+       "50%",
+       "B"
+      ],
+      [
+       "Qual é o momento ideal para separar o dinheiro da poupança?",
+       "No final do mês, com o que sobrar",
+       "Apenas quando tiver uma promoção no trabalho",
+       "Assim que receber a renda",
+       "Depois de pagar todas as contas de lazer",
+       "C"
+      ],
+      [
+       "Para que serve a poupança?",
+       "Para gastar em viagens luxuosas",
+       "Evitar pagar impostos",
+       "Pagar dívidas do cartão de crédito",
+       "Criar reserva para emergências e futuros investimentos",
+       "D"
+      ],
+      [
+       "Por que poupar é difícil para muitas pessoas?",
+       "Porque os desejos imediatos competem com objetivos futuros",
+       "Porque a renda nunca é suficiente",
+       "Porque os bancos cobram taxa para poupar",
+       "Porque poupar não traz nenhum benefício",
+       "A"
+      ],
+      [
+       "Qual hábito ajuda mais a poupar consistentemente?",
+       "Esperar sobrar dinheiro no fim do mês",
+       "Automatizar a transferência para a poupança ao receber",
+       "Cortar todos os gastos com alimentação",
+       "Trabalhar mais horas extras",
+       "B"
+      ],
+      [
+       "O que a poupança permite no futuro?",
+       "Evitar trabalhar",
+       "Gastar mais no presente",
+       "Fazer investimentos e realizar objetivos financeiros",
+       "Ter acesso a mais crédito",
+       "C"
+      ],
+      [
+       "Guardar dinheiro sem objetivo definido é:",
+       "Inútil",
+       "Proibido pelo Banco Central",
+       "Suficiente para qualquer situação",
+       "Melhor que nada, mas metas ajudam a manter o hábito",
+       "D"
+      ],
+      [
+       "Qual é o principal inimigo da poupança?",
+       "O consumo impulsivo e sem planejamento",
+       "A inflação",
+       "Os impostos",
+       "O salário baixo",
+       "A"
+      ],
+      [
+       "Pessoas que poupam regularmente tendem a:",
+       "Ficar ricas instantaneamente",
+       "Ter mais segurança financeira ao longo do tempo",
+       "Nunca conseguir comprar o que querem",
+       "Perder dinheiro para a inflação",
+       "B"
+      ]
+     ]
+    },
+    {
+     "chave": "juros",
+     "ordem": 2,
+     "titulo": "O que são juros?",
+     "conteudo": "## O que são juros\n**Juros** são o **custo do dinheiro no tempo**. Quem usa o dinheiro de outra pessoa por um tempo paga um \"aluguel\" por isso.\n\n## Dois lados da mesma moeda\n- **Quando você empresta, você recebe juros.** Ao deixar dinheiro numa aplicação, como o **Tesouro Selic**, você está emprestando pro governo ou pro banco, e os juros são a sua **remuneração**.\n- **Quando você pega emprestado, você paga juros.** No empréstimo, no cheque especial ou numa **compra parcelada com acréscimo**, os juros são o **custo** de usar o dinheiro alheio.\nComprar à vista, sacar no caixa ou receber salário não envolve juros.\n\n## Como a taxa aparece\nA taxa de juros é escrita em **porcentagem**, quase sempre **ao mês** ou **ao ano**.\nUma taxa de **2% ao mês** quer dizer que, a cada mês, 2% do valor devido é cobrado como juros. Numa dívida de R$ 1.000, são R$ 20 no primeiro mês.\n\n## Mês ou ano?\nPra ter uma ideia rápida, divida a taxa anual por 12. **12% ao ano dá mais ou menos 1% ao mês** (12 ÷ 12 = 1). A conta exata dá um pouco menos, mas a aproximação serve pra comparar.\nCuidado com a propaganda: \"só 3% ao mês\" parece pouco, mas é mais de 40% ao ano.\n\n## Juros altos numa dívida\nQuanto mais alta a taxa, **mais rápido o valor da dívida cresce**. Por isso entender juros ajuda a **decidir melhor entre empréstimos e investimentos**: fugir das taxas altas quando deve, procurar as boas quando aplica.\n\n## Resumo\nJuros são o custo do dinheiro no tempo. Quem empresta ou aplica recebe juros, e quem pega emprestado ou parcela com acréscimo paga. A taxa vem em porcentagem ao mês ou ao ano, e 12% ao ano dá cerca de 1% ao mês. Juros altos fazem a dívida crescer mais rápido.",
+     "termos": [
+      [
+       "Juros",
+       "Custo do dinheiro no tempo: o preço de usar dinheiro de outra pessoa.",
+       "Pegar R$ 1.000 emprestado e devolver R$ 1.050."
+      ],
+      [
+       "Taxa de juros",
+       "Porcentagem que diz quanto de juros é cobrado por período.",
+       "2% ao mês sobre R$ 1.000 dá R$ 20 no mês."
+      ],
+      [
+       "Tesouro Selic",
+       "Título do governo em que você empresta dinheiro ao Tesouro e recebe juros.",
+       "Aplicar R$ 500 e ver render um pouco todo dia."
+      ],
+      [
+       "Parcelamento com acréscimo",
+       "Dividir uma compra pagando mais que o preço à vista.",
+       "TV de R$ 1.000 à vista ou 10 × R$ 115 = R$ 1.150."
+      ]
+     ],
+     "questoes": [
+      [
+       "O que são juros?",
+       "Um desconto concedido pelo banco",
+       "O valor da inflação anual",
+       "Uma taxa cobrada pelo governo",
+       "O custo do dinheiro no tempo",
+       "D"
+      ],
+      [
+       "Quando você guarda dinheiro em uma aplicação financeira, os juros representam:",
+       "Uma remuneração pelo dinheiro emprestado ao banco",
+       "Uma taxa que você paga ao banco",
+       "Uma multa por não gastar",
+       "O custo do seguro do dinheiro",
+       "A"
+      ],
+      [
+       "Quando você pede dinheiro emprestado, os juros representam:",
+       "Um presente do banco",
+       "O custo que você paga pelo uso do dinheiro alheio",
+       "Uma recompensa por ser bom pagador",
+       "Um imposto federal",
+       "B"
+      ],
+      [
+       "Como a taxa de juros é normalmente expressa?",
+       "Em quilos",
+       "Em anos de prazo",
+       "Em porcentagem ao mês ou ao ano",
+       "Em unidades de moeda",
+       "C"
+      ],
+      [
+       "Uma taxa de 2% ao mês significa que:",
+       "Você paga 2 reais fixos por mês",
+       "Você ganha 2% de desconto",
+       "O banco desconta 2% do seu salário",
+       "A cada mês, 2% do valor devido é cobrado como juros",
+       "D"
+      ],
+      [
+       "Qual dos casos abaixo envolve pagamento de juros?",
+       "Parcelar uma compra com acréscimo",
+       "Fazer um saque no caixa eletrônico",
+       "Comprar à vista no supermercado",
+       "Receber o salário",
+       "A"
+      ],
+      [
+       "Qual dos casos abaixo envolve recebimento de juros?",
+       "Pagar a fatura do cartão atrasada",
+       "Ter dinheiro rendendo no Tesouro Selic",
+       "Usar o cheque especial",
+       "Parcelar uma dívida",
+       "B"
+      ],
+      [
+       "Juros altos em uma dívida significam:",
+       "Que você vai pagar menos no total",
+       "Que o banco está te ajudando",
+       "Que o valor da dívida cresce mais rapidamente",
+       "Que o prazo é menor",
+       "C"
+      ],
+      [
+       "Por que entender juros é importante?",
+       "Para trabalhar em banco",
+       "Para negociar o salário",
+       "Para calcular o IR",
+       "Para tomar decisões melhores sobre empréstimos e investimentos",
+       "D"
+      ],
+      [
+       "Taxa de juros de 12% ao ano equivale aproximadamente a quanto ao mês?",
+       "1%",
+       "6%",
+       "12%",
+       "0,1%",
+       "A"
+      ]
+     ]
+    },
+    {
+     "chave": "juros-compostos",
+     "ordem": 3,
+     "titulo": "Juros simples x compostos",
+     "conteudo": "## Juros simples\nNos **juros simples**, os juros são calculados **sempre sobre o valor inicial**.\nExemplo: R$ 1.000 a 10% ao mês, por 3 meses. Todo mês os juros são 10% de R$ 1.000 = R$ 100. No fim: R$ 1.000 + 3 × R$ 100 = R$ 1.300.\n\n## Juros compostos\nNos **juros compostos**, os juros são calculados **sobre o valor acumulado**, que já inclui os juros anteriores. É o famoso **juros sobre juros**: os juros de um mês se somam ao valor e geram novos juros no mês seguinte.\nMesmo exemplo, R$ 1.000 a 10% ao mês:\n- Mês 1: R$ 1.000 + R$ 100 = R$ 1.100\n- Mês 2: R$ 1.100 + R$ 110 = R$ 1.210\n- Mês 3: R$ 1.210 + R$ 121 = R$ 1.331\nO composto dá R$ 31 a mais que o simples, e a diferença cresce cada vez mais com o tempo.\n\n## A fórmula\nO montante dos juros compostos é **M = P × (1 + i)^t**. P é o valor inicial, i é a taxa e t é o tempo.\nExemplo: R$ 1.000 a 1% ao mês por 2 meses: 1.000 × 1,01 × 1,01 = **R$ 1.020,10**.\n\n## Contra você: as dívidas\n**Quase todo o mercado brasileiro usa juros compostos.** Por isso uma dívida cresce mais rápido que o esperado, de forma exponencial, e fica difícil de pagar. Juros compostos fazem a dívida crescer mais rápido que juros simples.\n\n## A favor de você: os investimentos\nQuando você investe, os juros compostos são **benéficos**: o rendimento de cada mês também passa a render. Quanto **mais cedo** você começa, mais tempo esse efeito tem pra multiplicar seu dinheiro.\n\n## Resumo\nJuros simples incidem sempre sobre o valor inicial, e juros compostos incidem sobre o valor acumulado, os juros sobre juros. A fórmula é M = P × (1 + i)^t. Quase todo o mercado usa juros compostos, por isso dívidas crescem rápido. No investimento, o efeito trabalha a seu favor, e começar cedo ajuda.",
+     "termos": [
+      [
+       "Juros simples",
+       "Juros calculados sempre sobre o valor inicial.",
+       "R$ 1.000 a 10% ao mês: R$ 100 de juros todo mês."
+      ],
+      [
+       "Juros compostos",
+       "Juros calculados sobre o valor acumulado, incluindo juros anteriores.",
+       "R$ 1.000 a 10% ao mês: R$ 1.100, depois R$ 1.210, depois R$ 1.331."
+      ],
+      [
+       "Montante",
+       "Valor final: o que você aplicou ou deve mais os juros.",
+       "Aplicou R$ 1.000 e no fim tem R$ 1.020,10: esse é o montante."
+      ],
+      [
+       "Juros sobre juros",
+       "Quando os juros de um período passam a gerar novos juros.",
+       "Os R$ 100 do mês 1 rendem R$ 10 no mês 2."
+      ]
+     ],
+     "questoes": [
+      [
+       "Nos juros simples, os juros incidem sobre:",
+       "Sempre o valor inicial da dívida ou investimento",
+       "O valor acumulado com juros anteriores",
+       "O valor final do contrato",
+       "A inflação do período",
+       "A"
+      ],
+      [
+       "Nos juros compostos, os juros incidem sobre:",
+       "Sempre o valor inicial",
+       "O valor acumulado, incluindo juros anteriores",
+       "Apenas a primeira parcela",
+       "O salário mínimo",
+       "B"
+      ],
+      [
+       "O que significa \"juros sobre juros\"?",
+       "Pagar duas taxas diferentes ao mesmo tempo",
+       "Um benefício concedido pelo banco",
+       "Os juros de um período se somam ao principal e geram novos juros",
+       "Uma forma de reduzir a dívida",
+       "C"
+      ],
+      [
+       "Qual tipo de juros faz uma dívida crescer mais rapidamente?",
+       "Juros simples",
+       "Juros negativos",
+       "Juros fixos",
+       "Juros compostos",
+       "D"
+      ],
+      [
+       "Qual tipo de juros é mais comum no mercado financeiro brasileiro?",
+       "Juros compostos",
+       "Juros simples",
+       "Juros zero",
+       "Juros anuais fixos",
+       "A"
+      ],
+      [
+       "Se você investe R$1.000 a juros compostos de 1% ao mês, após 2 meses você terá aproximadamente:",
+       "R$1.010",
+       "R$1.020,10",
+       "R$1.020",
+       "R$1.100",
+       "B"
+      ],
+      [
+       "Por que dívidas com juros compostos são perigosas?",
+       "Porque o banco pode cancelá-las",
+       "Porque têm prazo muito curto",
+       "Porque crescem exponencialmente e ficam difíceis de pagar",
+       "Porque reduzem o score de crédito",
+       "C"
+      ],
+      [
+       "Os juros compostos a favor do investidor são:",
+       "Prejudiciais sempre",
+       "Iguais aos juros simples",
+       "Ilegais no Brasil",
+       "Benéficos, pois fazem o dinheiro crescer mais rápido",
+       "D"
+      ],
+      [
+       "Qual é a fórmula dos juros compostos?",
+       "M = P x (1 + i)^t",
+       "M = P + (P x i x t)",
+       "M = P / (1 + i)",
+       "M = P x i / t",
+       "A"
+      ],
+      [
+       "Por que os juros compostos favorecem quem começa a investir cedo?",
+       "Porque o banco dá bônus pra quem é jovem",
+       "Porque o rendimento de cada mês também passa a render, e o tempo multiplica esse efeito",
+       "Porque juros compostos só valem pra quem tem menos de 30 anos",
+       "Porque quem começa cedo não paga imposto",
+       "B"
+      ]
+     ]
+    },
+    {
+     "chave": "metas",
+     "ordem": 4,
      "titulo": "Metas com dinheiro",
      "conteudo": "## Por que ter metas\n\"Quero juntar dinheiro\" é um desejo vago e quase sempre fica pra depois. \"Quero juntar R$ 1.200 até dezembro pra comprar uma bicicleta\" é uma **meta**. Meta clara dá direção e motivação, e ajuda a dizer não pra compra por impulso.\n\n## O método SMART\nUma boa meta é **SMART**, sigla em inglês pra cinco características:\n- **S (específica):** diz exatamente o quê. \"Comprar uma bicicleta\", não \"comprar coisas\".\n- **M (mensurável):** tem um número. \"R$ 1.200\".\n- **A (alcançável):** cabe no seu bolso. Juntar R$ 1.200 ganhando R$ 1.500 por mês é possível; R$ 50.000 em 2 meses, não.\n- **R (relevante):** importa de verdade pra você.\n- **T (temporal):** tem prazo. \"Até dezembro\".\n\n## Transformando a meta em valor por mês\nDivida o valor pelo número de meses. R$ 1.200 em 10 meses dá **R$ 120 por mês**. Se R$ 120 não cabem no orçamento, ajuste: aumente o prazo pra 12 meses (R$ 100 por mês) ou procure uma bicicleta mais barata.\n\n## Metas de prazos diferentes\n- **Curto prazo** (até 1 ano): um celular, um curso.\n- **Médio prazo** (1 a 5 anos): uma moto, a entrada de um carro.\n- **Longo prazo** (mais de 5 anos): uma casa, a aposentadoria.\nA primeira meta de todo mundo continua sendo a **reserva de emergência**.\n\n## Acompanhar o progresso\nAnote quanto já juntou e veja a barra crescer. No FinQuest, a tela **Objetivos** faz isso. Ver o progresso mantém a motivação. Se atrasar um mês, não desista: **ajuste o plano**.\n\n## Resumo\nMeta é um objetivo claro com valor e prazo, e dá direção ao dinheiro. O método SMART pede meta específica, mensurável, alcançável, relevante e com prazo. Pra saber quanto guardar por mês, divida o valor pelos meses. Acompanhe o progresso e ajuste o plano quando precisar.",
      "termos": [
@@ -1803,118 +1930,347 @@
        "C"
       ]
      ]
-    },
+    }
+   ]
+  },
+  {
+   "numeroNivel": 5,
+   "titulo": "Investindo com segurança",
+   "descricao": "Renda fixa e variável, risco, prazo, diversificação e o futuro",
+   "licoes": [
     {
-     "ordem": 2,
-     "titulo": "Compras por impulso e parcelamento",
-     "conteudo": "## O que é compra por impulso\n**Compra por impulso** é a que você não tinha planejado e faz no calor do momento: viu, gostou, comprou. Na hora dá prazer; dias depois, muitas vezes, vem o arrependimento.\n\n## Os gatilhos\nLojas e aplicativos usam truques pra apressar sua decisão:\n- **\"Só hoje\", \"últimas unidades\"**: criam escassez e pressa.\n- **Frete grátis acima de R$ 100**: você coloca mais coisa no carrinho pra \"ganhar\" o frete.\n- **Compra com um clique** e cartão salvo: quanto menos passos, menos você pensa.\n- **Emoção:** comprar pra aliviar tristeza, tédio ou estresse.\n\n## A regra das 24 horas\nAntes de comprar algo que não estava planejado, **espere 24 horas** (ou 7 dias, se for caro). Coloque no carrinho e feche o app. Se no dia seguinte ainda fizer sentido e couber no orçamento, compre. Muitas vezes a vontade passa.\nOutra pergunta útil: **\"Quantas horas de trabalho isso custa?\"** Ganhando R$ 10 por hora, um fone de R$ 200 custa 20 horas.\n\n## A armadilha do parcelamento\n\"10 × R$ 39,90\" parece pouco, mas é **R$ 399**. O parcelamento faz o preço parecer menor e engana o cérebro.\nPior: várias parcelas pequenas somam. Três compras de R$ 40, R$ 60 e R$ 80 por mês dão **R$ 180 presos** na renda por meses.\nSe o parcelado tem **juros**, o preço sobe. Compare: TV a R$ 1.000 à vista ou 12 × R$ 99 = R$ 1.188. O parcelado sai R$ 188 mais caro.\n\n## Quando parcelar faz sentido\nParcelar **sem juros**, algo **necessário** e com parcela que **cabe no orçamento**, pode ser ok. Antes, some todas as parcelas que você já tem. E sempre pergunte se há **desconto à vista**: muitas vezes há.\n\n## Resumo\nCompra por impulso é a compra não planejada, feita no calor do momento. Lojas usam pressa, escassez e frete grátis pra apressar você. A regra das 24 horas ajuda a separar vontade de necessidade. Parcela pequena esconde o preço total, e parcelar com juros encarece, então some as parcelas e peça desconto à vista.",
+     "chave": "renda-fixa-variavel",
+     "ordem": 1,
+     "titulo": "Renda fixa x renda variável",
+     "conteudo": "## O que é investir\n**Investir** é colocar dinheiro pra trabalhar por você. Em vez de deixar R$ 1.000 parados, você aplica num lugar que devolve mais do que isso no futuro.\nAntes de investir, a regra é ter a **reserva de emergência** montada.\n\n## Renda fixa\nNa **renda fixa**, as regras do rendimento são combinadas **na hora em que você aplica**. Você sabe como o dinheiro vai render: uma taxa fixa (10% ao ano) ou atrelada a um índice (100% do CDI).\nExemplos: **Tesouro Direto**, **CDB**, LCI e LCA.\nNa renda fixa, você **empresta** dinheiro pro governo ou pra um banco, e eles te pagam juros.\n\n## Renda variável\nNa **renda variável**, o rendimento **não é combinado**: depende do mercado. O valor sobe e desce todo dia.\nExemplos: **ações**, fundos imobiliários (FIIs) e criptomoedas.\nNa ação, você vira **sócio** de um pedacinho de uma empresa. Se a empresa vai bem, a ação tende a subir; se vai mal, pode cair.\n\n## Qual rende mais?\nA renda variável **pode** render muito mais, mas também **pode dar prejuízo**. A renda fixa rende menos, mas é mais previsível.\nExemplo: R$ 1.000 num CDB a 10% ao ano viram cerca de R$ 1.100 em um ano. R$ 1.000 em ações podem virar R$ 1.300 ou R$ 800.\n\n## Proteção do FGC\nVários investimentos de renda fixa de banco, como o **CDB**, contam com o **FGC (Fundo Garantidor de Créditos)**: se o banco quebrar, ele devolve até **R$ 250 mil por pessoa** em cada instituição. Ações não têm essa garantia.\n\n## Resumo\nInvestir é pôr o dinheiro pra render, depois de montar a reserva de emergência. Na renda fixa as regras do rendimento são combinadas na aplicação, como no Tesouro e no CDB. Na renda variável, como em ações, o valor muda todo dia e pode dar lucro ou prejuízo. O FGC protege o CDB até R$ 250 mil, mas não protege ações.",
      "termos": [
       [
-       "Compra por impulso",
-       "Compra não planejada, feita no calor do momento.",
-       "Ver um fone em promoção e comprar sem precisar."
+       "Renda fixa",
+       "Investimento em que as regras do rendimento são combinadas na aplicação.",
+       "CDB que rende 10% ao ano."
       ],
       [
-       "Regra das 24 horas",
-       "Esperar um dia antes de uma compra não planejada.",
-       "Deixar o tênis no carrinho e decidir amanhã."
+       "Renda variável",
+       "Investimento cujo valor depende do mercado e muda todo dia.",
+       "Ações de uma empresa na bolsa."
       ],
       [
-       "Gatilho de escassez",
-       "Truque que faz parecer que o produto vai acabar.",
-       "\"Últimas 3 unidades!\""
+       "Ação",
+       "Um pedacinho de uma empresa. Quem compra vira sócio.",
+       "Comprar 10 ações da Petrobras."
       ],
       [
-       "Preço total do parcelado",
-       "Valor da parcela vezes o número de parcelas.",
-       "10 × R$ 39,90 = R$ 399."
+       "FGC",
+       "Fundo que devolve até R$ 250 mil por pessoa por banco se o banco quebrar.",
+       "Seu CDB de R$ 5.000 está protegido pelo FGC."
       ]
      ],
      "questoes": [
       [
-       "O que é uma compra por impulso?",
-       "Uma compra planejada há meses",
-       "Uma compra não planejada, feita no calor do momento",
-       "Uma compra de mercado do mês",
-       "Uma compra à vista com desconto",
-       "B"
-      ],
-      [
-       "\"Só hoje\" e \"últimas unidades\" são exemplos de:",
-       "Gatilhos pra apressar a compra",
-       "Informações obrigatórias por lei",
-       "Garantia de preço baixo",
-       "Avisos do Banco Central",
+       "O que caracteriza um investimento de renda fixa?",
+       "As regras do rendimento são combinadas na hora da aplicação",
+       "O valor muda todo dia conforme o mercado",
+       "Não tem nenhum risco em nenhuma hipótese",
+       "Só pode ser feito por empresas",
        "A"
       ],
       [
-       "Como funciona a regra das 24 horas?",
-       "Comprar tudo em até 24 horas",
-       "Devolver o produto em 24 horas",
-       "Esperar um dia antes de uma compra não planejada",
-       "Pagar a fatura em 24 horas",
+       "Qual destes é um exemplo de renda variável?",
+       "CDB",
+       "Tesouro Direto",
+       "Ações",
+       "LCI",
        "C"
       ],
       [
-       "Quanto custa no total uma compra de 10 × R$ 39,90?",
-       "R$ 39,90",
-       "R$ 99,90",
-       "R$ 299",
-       "R$ 399",
-       "D"
-      ],
-      [
-       "TV a R$ 1.000 à vista ou 12 × R$ 99. Quanto o parcelado sai mais caro?",
-       "R$ 188",
-       "R$ 99",
-       "R$ 12",
-       "Sai igual",
-       "A"
-      ],
-      [
-       "Ganhando R$ 10 por hora, um fone de R$ 200 custa quantas horas de trabalho?",
-       "2 horas",
-       "10 horas",
-       "20 horas",
-       "200 horas",
-       "C"
-      ],
-      [
-       "Por que o frete grátis acima de R$ 100 é um gatilho?",
-       "Porque o frete é sempre caro",
-       "Porque faz você pôr mais coisa no carrinho pra ganhar o frete",
-       "Porque é proibido",
-       "Porque o produto fica melhor",
+       "Quem compra uma ação passa a ser:",
+       "Credor do governo",
+       "Sócio de um pedaço da empresa",
+       "Funcionário da empresa",
+       "Cliente do banco",
        "B"
       ],
       [
-       "Três parcelas de R$ 40, R$ 60 e R$ 80 somam quanto por mês?",
-       "R$ 80",
-       "R$ 100",
-       "R$ 140",
-       "R$ 180",
+       "Na renda fixa, ao aplicar num CDB, você está:",
+       "Comprando um pedaço do banco",
+       "Apostando no preço do dólar",
+       "Emprestando dinheiro ao banco em troca de juros",
+       "Pagando uma taxa pra guardar dinheiro",
+       "C"
+      ],
+      [
+       "Qual afirmação sobre renda variável é verdadeira?",
+       "Sempre rende mais que a renda fixa",
+       "Tem rendimento garantido pelo FGC",
+       "Pode dar lucro ou prejuízo",
+       "Não muda de valor",
+       "C"
+      ],
+      [
+       "O que você deve ter montado antes de começar a investir?",
+       "Um carro quitado",
+       "A reserva de emergência",
+       "Uma empresa aberta",
+       "Um cartão de crédito com limite alto",
+       "B"
+      ],
+      [
+       "Até quanto o FGC devolve por pessoa em cada instituição?",
+       "R$ 25 mil",
+       "R$ 100 mil",
+       "R$ 250 mil",
+       "Não há limite",
+       "C"
+      ],
+      [
+       "Qual investimento NÃO tem a proteção do FGC?",
+       "Ações",
+       "CDB",
+       "LCI",
+       "LCA",
+       "A"
+      ],
+      [
+       "R$ 1.000 num CDB a 10% ao ano viram cerca de quanto em um ano?",
+       "R$ 1.010",
+       "R$ 1.100",
+       "R$ 1.500",
+       "R$ 2.000",
+       "B"
+      ],
+      [
+       "Por que a renda fixa é considerada mais previsível?",
+       "Porque o governo garante lucro em qualquer investimento",
+       "Porque o valor dela nunca muda",
+       "Porque ela é proibida de dar prejuízo por lei",
+       "Porque você sabe como o dinheiro vai render desde a aplicação",
        "D"
-      ],
-      [
-       "Quando parcelar pode fazer sentido?",
-       "Sem juros, algo necessário e com parcela que cabe no orçamento",
-       "Sempre que a parcela for pequena",
-       "Quando tiver juros altos",
-       "Pra comprar por impulso",
-       "A"
-      ],
-      [
-       "Antes de parcelar, o que vale perguntar na loja?",
-       "Se tem desconto à vista",
-       "Se pode parcelar em mais vezes",
-       "Se aceita cheque especial",
-       "Se tem frete pago",
-       "A"
       ]
      ]
     },
     {
+     "chave": "risco-prazo",
+     "ordem": 2,
+     "titulo": "Risco e prazo",
+     "conteudo": "## Todo investimento tem risco\n**Risco** é a chance de o investimento não sair como você esperava: render menos, oscilar ou até dar prejuízo. Não existe investimento com risco zero, mas uns têm muito mais risco que outros.\n\n## Risco e retorno andam juntos\nA regra de ouro: **quanto maior o retorno prometido, maior o risco**. Se alguém promete 10% ao **mês** garantido, desconfie: nem os investimentos mais arriscados garantem isso.\nExemplo: o Tesouro Selic rende pouco e varia pouco. Uma criptomoeda pode subir 50% num mês e cair 60% no outro.\n\n## O que é volatilidade\n**Volatilidade** é o quanto o preço sobe e desce. Ações e criptomoedas são **muito voláteis**. Renda fixa pós-fixada, como o Tesouro Selic, quase não oscila.\nVer o valor cair não quer dizer que você perdeu: a perda só se realiza se você **vender** naquele preço.\n\n## O prazo do seu objetivo\nEscolha o investimento pelo **prazo** em que você vai precisar do dinheiro:\n- **Curto prazo** (até 1 ano), como a reserva de emergência ou uma viagem em 6 meses: use **renda fixa com liquidez**.\n- **Longo prazo** (5 anos ou mais), como a aposentadoria: dá pra ter uma parte em **renda variável**, porque há tempo de esperar as quedas passarem.\nColocar o dinheiro da viagem do mês que vem em ações é arriscado: se cair, não dá tempo de recuperar.\n\n## Perfil de investidor\nO **perfil de investidor** diz quanto risco você aguenta: **conservador** (prefere segurança), **moderado** (aceita um pouco de risco) ou **arrojado** (aceita oscilação forte buscando mais retorno). No simulador do FinQuest tem um questionário pra descobrir o seu.\n\n## Resumo\nRisco é a chance de o investimento não render o esperado. Quanto maior o retorno prometido, maior o risco, e promessa de lucro alto garantido é sinal de alerta. Volatilidade é o sobe e desce do preço. Dinheiro de curto prazo vai pra renda fixa com liquidez, e só o de longo prazo aguenta renda variável.",
+     "termos": [
+      [
+       "Risco",
+       "Chance de o investimento render menos que o esperado ou dar prejuízo.",
+       "Comprar uma ação a R$ 20 e ela cair pra R$ 15."
+      ],
+      [
+       "Volatilidade",
+       "O quanto o preço de um investimento sobe e desce.",
+       "Uma cripto que sobe 30% numa semana e cai 25% na outra."
+      ],
+      [
+       "Prazo",
+       "Quanto tempo falta até você precisar do dinheiro.",
+       "Viagem em 6 meses é curto prazo; aposentadoria é longo prazo."
+      ],
+      [
+       "Perfil de investidor",
+       "Quanto risco a pessoa aceita: conservador, moderado ou arrojado.",
+       "Quem não dorme se o investimento cai 5% é conservador."
+      ]
+     ],
+     "questoes": [
+      [
+       "Qual é a relação entre risco e retorno?",
+       "Quanto maior o retorno prometido, menor o risco",
+       "Quanto maior o retorno prometido, maior o risco",
+       "Não existe relação",
+       "Só a renda fixa tem risco",
+       "B"
+      ],
+      [
+       "Alguém promete 10% ao mês garantido. O que fazer?",
+       "Investir tudo rápido",
+       "Pegar empréstimo pra investir mais",
+       "Desconfiar, porque nenhum investimento garante isso",
+       "Indicar pra família",
+       "C"
+      ],
+      [
+       "O que é volatilidade?",
+       "A taxa cobrada pelo banco",
+       "O quanto o preço sobe e desce",
+       "O prazo de um investimento",
+       "A garantia do FGC",
+       "B"
+      ],
+      [
+       "Qual destes costuma ser o MAIS volátil?",
+       "Tesouro Selic",
+       "CDB de liquidez diária",
+       "Poupança",
+       "Criptomoeda",
+       "D"
+      ],
+      [
+       "Sua ação caiu 10% mas você não vendeu. O que é verdade?",
+       "A perda só se realiza se você vender nesse preço",
+       "Você já perdeu o dinheiro de forma definitiva",
+       "O FGC devolve a diferença",
+       "O banco é obrigado a recomprar",
+       "A"
+      ],
+      [
+       "Onde guardar o dinheiro de uma viagem daqui a 6 meses?",
+       "Em ações de uma empresa nova",
+       "Em criptomoeda",
+       "Em renda fixa com liquidez",
+       "Num imóvel",
+       "C"
+      ],
+      [
+       "Pra qual objetivo faz mais sentido ter uma parte em renda variável?",
+       "Aposentadoria daqui a 20 anos",
+       "Conta de luz do mês que vem",
+       "Reserva de emergência",
+       "Aluguel do próximo mês",
+       "A"
+      ],
+      [
+       "Por que o longo prazo combina melhor com renda variável?",
+       "Porque o imposto é zero",
+       "Porque há tempo de esperar as quedas passarem",
+       "Porque a ação para de oscilar",
+       "Porque o banco garante o lucro",
+       "B"
+      ],
+      [
+       "Um investidor que prefere segurança e não aceita ver o dinheiro cair é:",
+       "Arrojado",
+       "Moderado",
+       "Especulador",
+       "Conservador",
+       "D"
+      ],
+      [
+       "Existe investimento com risco zero?",
+       "Sim, a ação de empresa grande",
+       "Sim, qualquer cripto",
+       "Não, mas alguns têm muito menos risco que outros",
+       "Sim, todo investimento de banco",
+       "C"
+      ]
+     ]
+    },
+    {
+     "chave": "diversificacao",
      "ordem": 3,
+     "titulo": "Diversificação",
+     "conteudo": "## Não coloque todos os ovos na mesma cesta\n**Diversificar** é dividir o dinheiro entre investimentos diferentes. Se você carrega todos os ovos numa cesta só e ela cai, quebram todos. Se estão em várias cestas, uma queda não estraga tudo.\n\n## Por que diversificar\nInvestimentos diferentes reagem de jeitos diferentes. Quando um cai, outro pode subir ou ficar parado. Assim o **risco total diminui** sem você abrir mão de todo o retorno.\nExemplo: Ana colocou R$ 1.000 numa única ação, que caiu 40%. Ficou com R$ 600. Bia dividiu: R$ 600 em renda fixa (rendeu 5%), R$ 200 na mesma ação (caiu 40%) e R$ 200 num fundo imobiliário (subiu 10%). Ficou com R$ 630 + R$ 120 + R$ 220 = **R$ 970**.\n\n## Formas de diversificar\n- **Entre tipos:** renda fixa e renda variável.\n- **Dentro da renda variável:** ações de **setores diferentes** (banco, energia, varejo), não cinco empresas do mesmo setor.\n- **Entre prazos:** parte com liquidez, parte de longo prazo.\nTer 5 ações de bancos parece diversificado, mas se o setor bancário vai mal, todas caem juntas.\n\n## Fundos e ETFs\nQuem tem pouco dinheiro pode diversificar com **fundos**. Um **ETF** (fundo de índice) compra de uma vez uma cesta de ações, como as do Ibovespa. Com uma cota de cerca de R$ 100 você tem um pedacinho de dezenas de empresas.\n\n## Diversificar não é bagunçar\nDiversificação não é comprar de tudo sem pensar. Cada parte tem que ter **motivo**: a reserva fica na renda fixa com liquidez, o longo prazo pode ter ações. E diversificar **reduz** o risco, mas não **elimina**.\n\n## Resumo\nDiversificar é dividir o dinheiro entre investimentos diferentes, pra uma queda não derrubar tudo. Dá pra diversificar entre renda fixa e variável, entre setores e entre prazos. ETFs compram uma cesta de ações de uma vez. Diversificar reduz o risco, mas não elimina.",
+     "termos": [
+      [
+       "Diversificação",
+       "Dividir o dinheiro entre investimentos diferentes pra reduzir o risco.",
+       "R$ 600 em renda fixa, R$ 200 em ações e R$ 200 em FII."
+      ],
+      [
+       "Setor",
+       "Grupo de empresas do mesmo ramo.",
+       "Bancos, energia, varejo, mineração."
+      ],
+      [
+       "ETF",
+       "Fundo de índice: uma cota que acompanha uma cesta de ativos.",
+       "Uma cota do BOVA11 acompanha as ações do Ibovespa."
+      ],
+      [
+       "Carteira de investimentos",
+       "O conjunto de tudo que você tem investido.",
+       "Tesouro Selic + CDB + duas ações + um ETF."
+      ]
+     ],
+     "questoes": [
+      [
+       "O que significa diversificar os investimentos?",
+       "Colocar tudo no investimento que mais rendeu no ano",
+       "Trocar de banco todo mês",
+       "Dividir o dinheiro entre investimentos diferentes",
+       "Investir só em renda fixa",
+       "C"
+      ],
+      [
+       "Qual é o principal objetivo da diversificação?",
+       "Garantir lucro em qualquer situação",
+       "Reduzir o risco total da carteira",
+       "Pagar menos imposto",
+       "Aumentar a volatilidade",
+       "B"
+      ],
+      [
+       "Ana pôs R$ 1.000 em uma só ação, que caiu 40%. Com quanto ficou?",
+       "R$ 600",
+       "R$ 960",
+       "R$ 400",
+       "R$ 1.040",
+       "A"
+      ],
+      [
+       "Qual carteira é MAIS diversificada?",
+       "Cinco ações de bancos",
+       "Tudo em uma criptomoeda",
+       "Tudo em uma única ação",
+       "Renda fixa, ações de setores diferentes e um FII",
+       "D"
+      ],
+      [
+       "Por que 5 ações de bancos não é uma boa diversificação?",
+       "Porque banco não tem ação",
+       "Porque se o setor bancário for mal, todas tendem a cair juntas",
+       "Porque é proibido",
+       "Porque ações de banco não pagam nada",
+       "B"
+      ],
+      [
+       "O que é um ETF?",
+       "Um empréstimo do governo",
+       "Um tipo de cartão de crédito",
+       "Um fundo que acompanha uma cesta de ativos",
+       "Uma conta poupança",
+       "C"
+      ],
+      [
+       "Diversificar elimina todo o risco?",
+       "Sim, sempre",
+       "Só se tiver mais de 10 ações",
+       "Sim, se for feito pelo banco",
+       "Não, reduz o risco mas não elimina",
+       "D"
+      ],
+      [
+       "Qual destas é uma forma de diversificar?",
+       "Ter parte com liquidez e parte de longo prazo",
+       "Colocar tudo na poupança",
+       "Comprar a mesma ação em dois bancos",
+       "Investir só no que um amigo indicou",
+       "A"
+      ],
+      [
+       "Quem tem pouco dinheiro pode diversificar como?",
+       "Não pode, diversificar é só pra rico",
+       "Comprando cotas de um ETF",
+       "Pedindo empréstimo",
+       "Comprando uma ação só",
+       "B"
+      ],
+      [
+       "Diversificar é o mesmo que comprar de tudo sem critério?",
+       "Sim, quanto mais coisa melhor",
+       "Sim, se for barato",
+       "Não, cada parte da carteira precisa ter um motivo",
+       "Sim, desde que seja na bolsa",
+       "C"
+      ]
+     ]
+    },
+    {
+     "chave": "futuro",
+     "ordem": 4,
      "titulo": "Planejar o futuro",
      "conteudo": "## O tempo é seu maior aliado\nLembra dos **juros compostos**? O rendimento de cada mês também rende. Quanto **mais cedo** você começa, mais tempo esse efeito tem pra trabalhar.\nExemplo: Léo guarda R$ 100 por mês dos 20 aos 30 anos e depois para. Rui começa aos 30 e guarda R$ 100 por mês até os 60. Com juros compostos de uns 6% ao ano, Léo pode terminar com quase o mesmo valor de Rui, tendo guardado **um terço** do dinheiro. Começar cedo pesa mais que guardar muito tarde.\n\n## Aposentadoria\nA **aposentadoria** é o período em que você para de trabalhar e vive do que construiu. O **INSS** paga um benefício a quem contribuiu, mas muitas vezes ele é menor que o salário da ativa. Por isso vale ter também um **investimento próprio de longo prazo**.\n\n## Inflação: o ladrão silencioso\n**Inflação** é o aumento geral dos preços. Se a inflação é de 5% ao ano, o que custa R$ 100 hoje vai custar cerca de R$ 105 daqui a um ano.\nDinheiro parado no colchão **perde poder de compra**. Pra não perder, o investimento precisa render **acima da inflação**.\n\n## Proteger quem depende de você\nPlanejar o futuro também é se proteger do inesperado:\n- **Reserva de emergência** pra imprevistos.\n- **Seguros**, como o de vida ou o do celular, quando fizerem sentido no orçamento.\n- **Evitar dívidas caras**, que comem o dinheiro que iria pro futuro.\n\n## Pequenos passos, todo mês\nPlanejar o futuro não exige ganhar muito. Exige **constância**: um valor fixo todo mês, mesmo pequeno, investido no longo prazo. Revise o plano uma vez por ano e aumente o valor quando a renda subir.\n\n## Resumo\nComeçar cedo é o maior aliado por causa dos juros compostos. A aposentadoria do INSS costuma ser menor que o salário, então vale ter um investimento próprio. Inflação é a alta dos preços e faz o dinheiro parado perder poder de compra. Constância, um valor fixo todo mês, vale mais que ganhar muito.",
      "termos": [

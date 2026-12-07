@@ -36,6 +36,10 @@ public class TrilhaService {
 
     public boolean trilhaLiberada(Long jogadorId, Nivel trilha) {
         if (trilha.getNumeroNivel() == null || trilha.getNumeroNivel() <= 1) return true;
+        // Quem já concluiu alguma lição desta trilha não fica trancado fora dela
+        // (as trilhas foram reorganizadas em 07/12 e lições mudaram de lugar).
+        if (licaoRepository.findByNivelId(trilha.getId()).stream().anyMatch(l ->
+                progressoRepository.existsByJogadorIdAndLicaoIdAndConcluidaTrue(jogadorId, l.getId()))) return true;
         return nivelRepository.findAll().stream()
                 .filter(n -> Objects.equals(n.getNumeroNivel(), trilha.getNumeroNivel() - 1))
                 .findFirst()

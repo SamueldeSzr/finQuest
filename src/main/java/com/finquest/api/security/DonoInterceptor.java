@@ -30,6 +30,8 @@ public class DonoInterceptor implements HandlerInterceptor {
             "GET /objetivos/listar",
             "POST /licoes", "DELETE /licoes/delete/*",
             "POST /questoes", "DELETE /questoes/delete/*",
+            // Responder pela rota antiga dava XP a cada acerto, quantas vezes quisesse: o quiz usa /questoes/{id}/conferir
+            "POST /questoes/*/responder",
             "POST /niveis", "DELETE /niveis/deletar/*",
             "POST /termos", "DELETE /termos/*",
             "POST /missoes", "DELETE /missoes/delete/*",

@@ -1,5 +1,6 @@
 package com.finquest.api.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 
 import jakarta.validation.constraints.NotBlank;
@@ -29,7 +30,9 @@ public class Questao {
 
     private String alternativaD;
 
+    // Gabarito: a API aceita no cadastro (admin), mas nunca devolve. Quem confere é o back, em POST /questoes/{id}/conferir.
     @NotBlank(message = "A resposta correta é obrigatória")
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     private String respostaCorreta; // "A", "B", "C" ou "D"
 
     @NotNull(message = "O ID da lição é obrigatório")

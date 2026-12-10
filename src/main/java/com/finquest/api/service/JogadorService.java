@@ -55,7 +55,7 @@ public class JogadorService {
     @Transactional
     public void deletar(Long id) {
         for (String tabela : List.of("transacoes", "carteiras", "progressos", "objetivos",
-                "conquistas", "posicoes", "progresso_missoes", "operacoes_investimento")) {
+                "conquistas", "posicoes", "progresso_missoes", "operacoes_investimento", "respostas_quiz")) {
             jdbc.update("DELETE FROM " + tabela + " WHERE jogador_id = ?", id);
         }
         jogadorRepository.deleteById(id);

@@ -3,7 +3,10 @@ package com.finquest.api.service;
 import com.finquest.api.model.Jogador;
 import com.finquest.api.model.Licao;
 import com.finquest.api.model.Progresso;
+import com.finquest.api.model.Questao;
+import com.finquest.api.model.RespostaQuiz;
 import com.finquest.api.repository.ProgressoRepository;
+import com.finquest.api.repository.RespostaQuizRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.ArrayList;
@@ -11,6 +14,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
+import java.util.stream.Collectors;
 
 @Service
 public class ProgressoService {
@@ -45,6 +50,9 @@ public class ProgressoService {
     @Autowired
     private MissaoService missaoService;
 
+    @Autowired
+    private RespostaQuizRepository respostaQuizRepository;
+
     // Registrar ou atualizar progresso de uma lição para um jogador
     public Progresso salvar(Progresso progresso) {
         return progressoRepository.save(progresso);
@@ -71,16 +79,28 @@ public class ProgressoService {
 
     /**
      * Conclusão completa de lição, usada por POST /progresso/concluir:
-     * 1. registra o progresso (e a ofensiva, dentro de concluirLicao);
-     * 2. na PRIMEIRA conclusão daquela lição, paga o XP e as moedas da lição.
+     * 1. confere que o jogador respondeu todas as questões da lição (por POST /questoes/{id}/conferir)
+     *    e conta os acertos AQUI, a partir dessas respostas: o número que o front manda é ignorado;
+     * 2. registra o progresso (e a ofensiva, dentro de concluirLicao);
+     * 3. na PRIMEIRA conclusão daquela lição, paga o XP e as moedas da lição.
      * Refazer uma lição já concluída não paga de novo (evita farmar moeda).
+     * As respostas da lição são apagadas no fim: concluir de novo exige responder tudo de novo.
      */
-    public Map<String, Object> concluirComRecompensa(Long jogadorId, Long licaoId, Integer pontuacao) {
+    public Map<String, Object> concluirComRecompensa(Long jogadorId, Long licaoId) {
         Licao licao = licaoService.buscarPorId(licaoId)
                 .orElseThrow(() -> new IllegalArgumentException("Lição não encontrada"));
         if (!trilhaService.licaoLiberada(jogadorId, licao)) {
             throw new IllegalStateException("Trilha bloqueada: conclua todas as lições da trilha anterior.");
         }
+        Set<Long> questoesDaLicao = questaoService.listarPorLicao(licaoId).stream()
+                .map(Questao::getId).collect(Collectors.toSet());
+        List<RespostaQuiz> respostas = respostaQuizRepository.findByJogadorIdAndLicaoId(jogadorId, licaoId).stream()
+                .filter(r -> questoesDaLicao.contains(r.getQuestaoId())).toList();
+        if (respostas.size() < questoesDaLicao.size()) {
+            throw new IllegalStateException("Responda todas as questões da lição antes de concluir.");
+        }
+        int totalQuestoes = questoesDaLicao.size();
+        int pontuacao = (int) respostas.stream().filter(RespostaQuiz::isCorreta).count();
         boolean primeiraVez = !isLicaoConcluida(jogadorId, licaoId);
 
         List<String> trofeusNovos = new ArrayList<>();
@@ -105,8 +125,7 @@ public class ProgressoService {
         }
 
         // Sem erros: pontuação = número de acertos; vale também ao refazer a lição
-        int totalQuestoes = questaoService.listarPorLicao(licaoId).size();
-        boolean semErros = pontuacao != null && totalQuestoes > 0 && pontuacao >= totalQuestoes;
+        boolean semErros = totalQuestoes > 0 && pontuacao >= totalQuestoes;
         if (semErros && trofeuService.conceder(jogadorId, "sem_erros")) {
             trofeusNovos.add("sem_erros");
         }
@@ -114,17 +133,22 @@ public class ProgressoService {
         // Missões: refazer lição também conta (é treino), e cada missão só paga 1 vez por período
         List<String> missoesCumpridas = new ArrayList<>();
         missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "CONCLUIR_LICAO", 1));
-        if (pontuacao != null) {
+        if (pontuacao > 0) {
             missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "ACERTAR_QUESTAO", pontuacao));
         }
         if (semErros) {
             missoesCumpridas.addAll(missaoService.registrarEvento(jogadorId, "LICAO_SEM_ERROS", 1));
         }
 
+        // Tentativa encerrada: a próxima conclusão desta lição exige responder tudo de novo
+        respostaQuizRepository.deleteAll(respostas);
+
         Jogador jogador = jogadorService.buscarPorId(jogadorId).orElseThrow();
         Map<String, Object> r = new HashMap<>();
         r.put("progresso", progresso);
         r.put("primeiraVez", primeiraVez);
+        r.put("acertos", pontuacao);
+        r.put("totalQuestoes", totalQuestoes);
         r.put("xpGanho", xp);
         r.put("moedasGanhas", moedas);
         r.put("xpPlayer", jogador.getXpPlayer());

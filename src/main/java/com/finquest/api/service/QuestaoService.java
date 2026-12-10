@@ -1,10 +1,13 @@
 package com.finquest.api.service;
 
 import com.finquest.api.model.Questao;
+import com.finquest.api.model.RespostaQuiz;
 import com.finquest.api.repository.QuestaoRepository;
+import com.finquest.api.repository.RespostaQuizRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDateTime;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -21,6 +24,9 @@ public class QuestaoService {
 
     @Autowired
     private VidaService vidaService;
+
+    @Autowired
+    private RespostaQuizRepository respostaQuizRepository;
 
     public Questao cadastrar(Questao questao) {
         return questaoRepository.save(questao);
@@ -71,10 +77,23 @@ public class QuestaoService {
 
         boolean correta = letra.equalsIgnoreCase(questao.getRespostaCorreta());
         Map<String, Object> r = new LinkedHashMap<>();
-        if (!correta) r.put("vidas", vidaService.estado(vidaService.perderVida(jogadorId)));
+        if (!correta) r.put("vidas", vidaService.estado(vidaService.perderVida(jogadorId))); // sem vidas: para aqui
+        registrarResposta(jogadorId, questao, correta);
         r.put("correta", correta);
         r.put("respostaCorreta", questao.getRespostaCorreta().toUpperCase());
         return r;
+    }
+
+    /** Guarda a resposta pra contar os acertos quando a lição for concluída (ver RespostaQuiz). */
+    private void registrarResposta(Long jogadorId, Questao questao, boolean correta) {
+        RespostaQuiz resposta = respostaQuizRepository.findByJogadorIdAndQuestaoId(jogadorId, questao.getId())
+                .orElseGet(RespostaQuiz::new);
+        resposta.setJogadorId(jogadorId);
+        resposta.setQuestaoId(questao.getId());
+        resposta.setLicaoId(questao.getLicaoId());
+        resposta.setCorreta(correta);
+        resposta.setRespondidaEm(LocalDateTime.now());
+        respostaQuizRepository.save(resposta);
     }
 
     public void deletar(Long id) {

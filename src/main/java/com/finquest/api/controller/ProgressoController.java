@@ -20,14 +20,14 @@ public class ProgressoController {
     // Endpoint para marcar lição como concluída
     @PostMapping("/concluir")
     public ResponseEntity<?> concluirLicao(@RequestBody Map<String, Object> payload) {
-        // Espera JSON com { "jogadorId": 1, "licaoId": 5, "pontuacao": 100 }
+        // Espera JSON com { "jogadorId": 1, "licaoId": 5 }. "pontuacao" ainda pode vir (front antigo), mas é ignorada:
+        // os acertos são contados no back, pelas respostas dadas em POST /questoes/{id}/conferir.
         Long jogadorId = Long.valueOf(payload.get("jogadorId").toString());
         Long licaoId = Long.valueOf(payload.get("licaoId").toString());
-        Integer pontuacao = payload.get("pontuacao") != null ? Integer.valueOf(payload.get("pontuacao").toString()) : null;
         try {
             // Devolve o progresso + o que o jogador ganhou (xpGanho, moedasGanhas, ofensivaAtual, moedas...)
             return ResponseEntity.status(HttpStatus.CREATED)
-                    .body(progressoService.concluirComRecompensa(jogadorId, licaoId, pontuacao));
+                    .body(progressoService.concluirComRecompensa(jogadorId, licaoId));
         } catch (IllegalArgumentException e) {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of("erro", e.getMessage()));
         } catch (IllegalStateException e) {

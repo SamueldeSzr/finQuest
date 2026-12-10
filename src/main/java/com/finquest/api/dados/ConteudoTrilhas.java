@@ -21,6 +21,8 @@ import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
 import java.util.HashSet;
 import java.util.Objects;
 import java.util.Set;
@@ -32,6 +34,7 @@ import java.util.Set;
  *    ordem sem trocar de id; trilha que sai do arquivo e fica vazia é apagada;
  *  - termos e questões são atualizados no lugar, na ordem do arquivo (mantém os ids, cria os que faltam,
  *    apaga os que sobram).
+ * Só grava o que mudou: se o arquivo é igual ao banco, a subida só faz as leituras iniciais.
  * Assim o banco local e o de produção ficam iguais sem ninguém mexer no banco na mão.
  * O progresso dos jogadores aponta pra lição, que nunca é apagada, então nada se perde.
  * Atenção: o que for editado pelas rotas de admin em lições que estão no arquivo é sobrescrito no próximo deploy.
@@ -56,12 +59,29 @@ public class ConteudoTrilhas implements CommandLineRunner {
         this.questaoRepository = questaoRepository;
     }
 
+    // Tudo lido de uma vez no começo; só vai pro banco o que mudou de verdade.
+    // Antes cada trilha/lição/termo/questão era regravado em toda subida (centenas de comandos),
+    // o que deixava a API lenta pra acordar no plano grátis do Render.
+    private List<Nivel> niveisAtuais;
+    private Map<Long, List<Termo>> termosAtuais;
+    private Map<Long, List<Questao>> questoesAtuais;
+    private int gravados;
+
     @Override
     public void run(String... args) throws Exception {
         JsonNode raiz;
         try (InputStream in = new ClassPathResource(ARQUIVO).getInputStream()) {
             raiz = new ObjectMapper().readTree(in);
         }
+        gravados = 0;
+        niveisAtuais = new ArrayList<>(nivelRepository.findAll());
+        termosAtuais = termoRepository.findAll().stream()
+                .filter(t -> t.getLicaoId() != null)
+                .collect(Collectors.groupingBy(Termo::getLicaoId));
+        questoesAtuais = questaoRepository.findAll().stream()
+                .filter(q -> q.getLicaoId() != null)
+                .collect(Collectors.groupingBy(Questao::getLicaoId));
+
         int licoes = 0;
         List<Licao> todas = licaoRepository.findAll();
         Set<Integer> numeros = new HashSet<>();
@@ -76,23 +96,36 @@ public class ConteudoTrilhas implements CommandLineRunner {
             }
         }
         // Trilha que saiu do arquivo e ficou sem lição nenhuma: apaga (senão aparece vazia no mapa)
-        for (Nivel n : nivelRepository.findAll()) {
-            if (!numeros.contains(n.getNumeroNivel()) && licaoRepository.findByNivelId(n.getId()).isEmpty()) {
+        Set<Long> trilhasComLicao = new HashSet<>();
+        todas.forEach(l -> trilhasComLicao.add(l.getNivelId()));
+        for (Nivel n : niveisAtuais) {
+            if (!numeros.contains(n.getNumeroNivel()) && !trilhasComLicao.contains(n.getId())) {
                 nivelRepository.delete(n);
+                gravados++;
             }
         }
-        log.info("Conteúdo das trilhas aplicado: {} trilhas, {} lições", raiz.get("niveis").size(), licoes);
+        log.info("Conteúdo das trilhas aplicado: {} trilhas, {} lições, {} registros alterados",
+                raiz.get("niveis").size(), licoes, gravados);
     }
 
     private Nivel salvarNivel(JsonNode n) {
         int numero = n.get("numeroNivel").asInt();
-        Nivel nivel = nivelRepository.findAll().stream()
+        Nivel nivel = niveisAtuais.stream()
                 .filter(x -> Objects.equals(x.getNumeroNivel(), numero))
-                .findFirst().orElseGet(Nivel::new);
+                .findFirst().orElse(null);
+        String titulo = n.get("titulo").asText(), descricao = n.get("descricao").asText();
+        if (nivel != null && Objects.equals(nivel.getTitulo(), titulo) && Objects.equals(nivel.getDescricao(), descricao)) {
+            return nivel;
+        }
+        if (nivel == null) nivel = new Nivel();
         nivel.setNumeroNivel(numero);
-        nivel.setTitulo(n.get("titulo").asText());
-        nivel.setDescricao(n.get("descricao").asText());
-        return nivelRepository.save(nivel);
+        nivel.setTitulo(titulo);
+        nivel.setDescricao(descricao);
+        gravados++;
+        Nivel salvo = nivelRepository.save(nivel);
+        niveisAtuais.removeIf(x -> Objects.equals(x.getId(), salvo.getId()));
+        niveisAtuais.add(salvo);
+        return salvo;
     }
 
     /** Acha a lição pela chave; se ela ainda não tem chave (banco antigo), pelo título. Senão cria. */
@@ -100,50 +133,79 @@ public class ConteudoTrilhas implements CommandLineRunner {
         int ordem = l.get("ordem").asInt();
         String chave = l.get("chave").asText();
         String titulo = l.get("titulo").asText();
+        String conteudo = l.get("conteudo").asText();
         Licao licao = todas.stream().filter(x -> chave.equals(x.getChave())).findFirst()
                 .or(() -> todas.stream().filter(x -> x.getChave() == null && titulo.equals(x.getTitulo())).findFirst())
-                .orElseGet(Licao::new);
+                .orElse(null);
+        if (licao != null && chave.equals(licao.getChave()) && Objects.equals(licao.getNivelId(), nivel.getId())
+                && Objects.equals(licao.getOrdemNoNivel(), ordem) && titulo.equals(licao.getTitulo())
+                && conteudo.equals(licao.getConteudo())) {
+            return licao;
+        }
+        boolean nova = licao == null;
+        if (nova) licao = new Licao();
         licao.setChave(chave);
         licao.setNivelId(nivel.getId());
         licao.setOrdemNoNivel(ordem);
-        licao.setTitulo(l.get("titulo").asText());
-        licao.setConteudo(l.get("conteudo").asText());
-        return licaoRepository.save(licao);
+        licao.setTitulo(titulo);
+        licao.setConteudo(conteudo);
+        gravados++;
+        Licao salva = licaoRepository.save(licao);
+        if (nova) todas.add(salva);
+        return salva;
     }
 
     /** termos: [nome, definicao, exemplo] */
     private void salvarTermos(Long licaoId, JsonNode termos) {
-        List<Termo> atuais = new ArrayList<>(termoRepository.findByLicaoIdOrderByOrdem(licaoId));
+        List<Termo> atuais = new ArrayList<>(termosAtuais.getOrDefault(licaoId, List.of()));
         atuais.sort(Comparator.comparing(Termo::getOrdem, Comparator.nullsFirst(Integer::compare)).thenComparing(Termo::getId));
         for (int i = 0; i < termos.size(); i++) {
             JsonNode t = termos.get(i);
+            String nome = t.get(0).asText(), definicao = t.get(1).asText(), exemplo = t.get(2).asText();
             Termo termo = i < atuais.size() ? atuais.get(i) : new Termo();
+            if (termo.getId() != null && Objects.equals(termo.getOrdem(), i + 1) && nome.equals(termo.getNome())
+                    && definicao.equals(termo.getDefinicao()) && exemplo.equals(termo.getExemplo())) continue;
             termo.setLicaoId(licaoId);
             termo.setOrdem(i + 1);
-            termo.setNome(t.get(0).asText());
-            termo.setDefinicao(t.get(1).asText());
-            termo.setExemplo(t.get(2).asText());
+            termo.setNome(nome);
+            termo.setDefinicao(definicao);
+            termo.setExemplo(exemplo);
             termoRepository.save(termo);
+            gravados++;
         }
-        if (atuais.size() > termos.size()) termoRepository.deleteAll(atuais.subList(termos.size(), atuais.size()));
+        if (atuais.size() > termos.size()) {
+            List<Termo> sobra = atuais.subList(termos.size(), atuais.size());
+            gravados += sobra.size();
+            termoRepository.deleteAll(sobra);
+        }
     }
 
     /** questoes: [enunciado, A, B, C, D, letraCerta] */
     private void salvarQuestoes(Long licaoId, JsonNode questoes) {
-        List<Questao> atuais = new ArrayList<>(questaoRepository.findByLicaoId(licaoId));
+        List<Questao> atuais = new ArrayList<>(questoesAtuais.getOrDefault(licaoId, List.of()));
         atuais.sort(Comparator.comparing(Questao::getId));
         for (int i = 0; i < questoes.size(); i++) {
             JsonNode q = questoes.get(i);
+            String[] v = new String[6];
+            for (int k = 0; k < 6; k++) v[k] = q.get(k).asText();
             Questao questao = i < atuais.size() ? atuais.get(i) : new Questao();
+            if (questao.getId() != null && v[0].equals(questao.getEnunciado()) && v[1].equals(questao.getAlternativaA())
+                    && v[2].equals(questao.getAlternativaB()) && v[3].equals(questao.getAlternativaC())
+                    && v[4].equals(questao.getAlternativaD()) && v[5].equals(questao.getRespostaCorreta())) continue;
             questao.setLicaoId(licaoId);
-            questao.setEnunciado(q.get(0).asText());
-            questao.setAlternativaA(q.get(1).asText());
-            questao.setAlternativaB(q.get(2).asText());
-            questao.setAlternativaC(q.get(3).asText());
-            questao.setAlternativaD(q.get(4).asText());
-            questao.setRespostaCorreta(q.get(5).asText());
+            questao.setEnunciado(v[0]);
+            questao.setAlternativaA(v[1]);
+            questao.setAlternativaB(v[2]);
+            questao.setAlternativaC(v[3]);
+            questao.setAlternativaD(v[4]);
+            questao.setRespostaCorreta(v[5]);
             questaoRepository.save(questao);
+            gravados++;
         }
-        if (atuais.size() > questoes.size()) questaoRepository.deleteAll(atuais.subList(questoes.size(), atuais.size()));
+        if (atuais.size() > questoes.size()) {
+            List<Questao> sobra = atuais.subList(questoes.size(), atuais.size());
+            gravados += sobra.size();
+            questaoRepository.deleteAll(sobra);
+        }
     }
 }

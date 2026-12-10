@@ -27,6 +27,12 @@ public class NivelController {
         return ResponseEntity.ok(trilhaService.trilhasDoJogador(jogadorId));
     }
 
+    // Mapa completo numa chamada só: trilhas + lições (com concluida, termos e questões)
+    @GetMapping("/mapa/{jogadorId}")
+    public ResponseEntity<?> mapa(@PathVariable Long jogadorId) {
+        return ResponseEntity.ok(trilhaService.mapa(jogadorId));
+    }
+
     @PostMapping
     public ResponseEntity<Nivel> cadastrar(@RequestBody @Valid Nivel nivel) {
         Nivel novo = nivelService.cadastrar(nivel);

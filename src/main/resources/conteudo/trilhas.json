@@ -41,18 +41,30 @@
       [
        "O que é uma dívida?",
        "Dinheiro que você usou e ainda precisa devolver",
-       "Dinheiro guardado no banco",
+       "Dinheiro que você guardou no banco pra usar depois",
        "O salário que vai cair no mês",
        "Um investimento de risco",
-       "A"
+       "A",
+       [
+        "Isso: dívida é o dinheiro que você já usou e ainda tem que devolver, como fatura, empréstimo ou carnê.",
+        "Dinheiro guardado é poupança, o contrário de dívida: ele é seu e não precisa ser devolvido.",
+        "O salário é renda, dinheiro que entra. Dívida é dinheiro que você ainda tem que pagar.",
+        "Investimento é aplicar o seu dinheiro pra render. Dívida é dever dinheiro a alguém."
+       ]
       ],
       [
        "Por que uma dívida parece crescer sozinha?",
        "Porque o banco erra a conta",
-       "Porque os juros entram todo mês, e há juros sobre juros",
-       "Porque a inflação zera a dívida",
+       "Por causa dos juros sobre juros todo mês",
+       "Porque a inflação aumenta o valor de toda dívida no mesmo tanto",
        "Porque o CPF fica sujo",
-       "B"
+       "B",
+       [
+        "O banco não erra a conta: a dívida cresce pelos juros combinados no contrato.",
+        "Isso: os juros entram todo mês sobre o que falta pagar, inclusive sobre os juros do mês anterior.",
+        "Não é a inflação: o que faz a dívida crescer são os juros que entram todo mês sobre o saldo.",
+        "O nome sujo é consequência do atraso, mas não é ele que faz o valor da dívida subir."
+       ]
       ],
       [
        "Dívida de R$ 1.000 com juros de 10% ao mês. Quanto ela vale depois de 2 meses sem pagar?",
@@ -60,7 +72,13 @@
        "R$ 1.100",
        "R$ 1.200",
        "R$ 1.210",
-       "D"
+       "D",
+       [
+        "R$ 1.020 seria só 1% ao mês. Com 10%, só o primeiro mês já soma R$ 100.",
+        "R$ 1.100 é o valor depois de 1 mês. No 2º mês entram mais 10%, agora sobre R$ 1.100.",
+        "R$ 1.200 seria juros simples. Na dívida os juros entram sobre os juros: 1.100 + 110.",
+        "Isso: 1.000 + 10% = 1.100, e 1.100 + 10% = 1.210. É o juros sobre juros."
+       ]
       ],
       [
        "Qual destas costuma ser uma das dívidas MAIS caras?",
@@ -68,15 +86,27 @@
        "Empréstimo pessoal",
        "Rotativo do cartão",
        "Financiamento imobiliário",
-       "C"
+       "C",
+       [
+        "O consignado é um dos créditos mais baratos, porque a parcela sai direto do salário.",
+        "O empréstimo pessoal costuma ter juros menores que o rotativo e o cheque especial.",
+        "Isso: o rotativo do cartão tem uma das taxas mais altas do país.",
+        "O financiamento imobiliário tem juros baixos, porque o imóvel fica de garantia."
+       ]
       ],
       [
        "Quando você entra no rotativo do cartão?",
        "Quando paga a fatura inteira",
        "Quando paga só uma parte da fatura",
-       "Quando compra à vista",
+       "Quando compra à vista no cartão de crédito",
        "Quando usa o débito",
-       "B"
+       "B",
+       [
+        "Pagando a fatura inteira você não deve nada ao cartão, então não existe rotativo.",
+        "Isso: o que fica sem pagar da fatura vira dívida no rotativo, com juros altíssimos.",
+        "Compra à vista no crédito só entra na fatura. O rotativo começa quando a fatura não é paga inteira.",
+        "No débito o dinheiro sai na hora da sua conta: não tem fatura nem rotativo."
+       ]
       ],
       [
        "Qual é o limite de juros do cheque especial definido por lei?",
@@ -84,23 +114,41 @@
        "1% ao ano",
        "50% ao mês",
        "Não existe limite",
-       "A"
+       "A",
+       [
+        "Isso: a regra limita o cheque especial a 8% ao mês, o que ainda é caríssimo.",
+        "1% ao ano seria baratíssimo. O limite do cheque especial é 8% ao mês.",
+        "50% ao mês não é o limite: a regra trava o cheque especial em 8% ao mês.",
+        "Existe limite, sim: 8% ao mês."
+       ]
       ],
       [
        "Por que o consignado costuma ter juros mais baixos?",
-       "Porque é dado pelo governo de graça",
+       "Porque o governo paga parte dos juros pra quem é aposentado ou servidor",
        "Porque não tem juros",
        "Porque só jovem pode pegar",
        "Porque a parcela sai direto do salário e o banco tem garantia de receber",
-       "D"
+       "D",
+       [
+        "O governo não paga os juros do consignado. Ele é barato porque o banco tem garantia de receber.",
+        "O consignado tem juros, sim, só que mais baixos que os de outros empréstimos.",
+        "Não é questão de idade: o consignado é pra quem tem salário ou benefício pra descontar a parcela.",
+        "Isso: a parcela é descontada antes do dinheiro cair, então o risco do banco é menor e os juros também."
+       ]
       ],
       [
        "O que significa ter o nome sujo?",
        "Ter muito dinheiro no banco",
-       "Ter o CPF registrado no Serasa ou SPC por conta atrasada",
-       "Ter o cartão bloqueado por senha errada",
+       "Ter o CPF negativado por conta atrasada",
+       "Ter o cartão bloqueado depois de errar a senha três vezes",
        "Ter recebido um PIX errado",
-       "B"
+       "B",
+       [
+        "Ter dinheiro no banco não tem nada a ver com nome sujo.",
+        "Isso: conta atrasada pode levar o CPF pro Serasa ou SPC, e aí fica difícil conseguir crédito.",
+        "Cartão bloqueado por senha é só segurança do banco. Nome sujo é CPF registrado por dívida atrasada.",
+        "PIX errado se resolve com o banco. Nome sujo vem de conta atrasada registrada no Serasa ou SPC."
+       ]
       ],
       [
        "Qual é o primeiro passo pra sair das dívidas?",
@@ -108,15 +156,27 @@
        "Usar o cheque especial pra respirar",
        "Parar de fazer dívida nova",
        "Esperar a dívida sumir",
-       "C"
+       "C",
+       [
+        "Empréstimo novo pra gastar aumenta o buraco. Primeiro é parar de fazer dívida nova.",
+        "O cheque especial é uma das dívidas mais caras: usar ele pra respirar afunda ainda mais.",
+        "Isso: quem está num buraco precisa primeiro parar de cavar.",
+        "A dívida não some: os juros fazem ela crescer todo mês enquanto você espera."
+       ]
       ],
       [
        "Desde 2024, qual é o limite dos juros e encargos do rotativo do cartão?",
-       "10% da dívida",
+       "No máximo 10% do valor da dívida",
        "100% do valor da dívida",
        "Não existe limite",
        "1% ao mês",
-       "B"
+       "B",
+       [
+        "10% seria pouco. A regra de 2024 limita juros e encargos a 100% do valor da dívida.",
+        "Isso: juros e encargos não podem passar do valor da dívida, mas ela ainda pode dobrar.",
+        "Desde 2024 existe limite: juros e encargos do rotativo não passam de 100% da dívida.",
+        "1% ao mês seria baratíssimo. O limite é 100% do valor da dívida."
+       ]
       ]
      ]
     },
@@ -158,16 +218,28 @@
        "Só o nome do banco",
        "Credor, valor que falta, juros e parcela",
        "Só a data de vencimento",
-       "Só o valor total junto",
-       "B"
+       "Só o valor total de todas as dívidas somadas",
+       "B",
+       [
+        "Só o banco não basta: sem valor e juros você não sabe qual dívida pesa mais.",
+        "Isso: com credor, saldo, juros e parcela dá pra comparar e decidir qual atacar primeiro.",
+        "A data ajuda, mas sem os juros você não sabe qual dívida cresce mais rápido.",
+        "O total assusta, mas não decide nada: é preciso ver cada dívida e os juros de cada uma."
+       ]
       ],
       [
        "Pra que serve o Registrato do Banco Central?",
        "Pra mostrar de graça as dívidas com bancos no seu CPF",
        "Pra pagar boletos",
        "Pra investir no Tesouro",
-       "Pra limpar o nome automaticamente",
-       "A"
+       "Pra limpar o nome automaticamente depois de 5 anos",
+       "A",
+       [
+        "Isso: o Registrato é do Banco Central, é gratuito e lista empréstimos e dívidas no seu CPF.",
+        "O Registrato só mostra informações, não paga boleto.",
+        "Ele não é pra investir: mostra as dívidas e contas que você tem nos bancos.",
+        "Nenhum site limpa o nome sozinho. O Registrato só mostra suas dívidas com bancos."
+       ]
       ],
       [
        "Renda de R$ 2.000 e gastos essenciais de R$ 1.600. Quanto sobra por mês pras dívidas?",
@@ -175,23 +247,41 @@
        "R$ 2.000",
        "R$ 3.600",
        "R$ 400",
-       "D"
+       "D",
+       [
+        "R$ 1.600 é o que vai pros gastos essenciais, não o que sobra.",
+        "R$ 2.000 é a renda inteira. Os gastos essenciais saem antes.",
+        "Não é pra somar: a sobra é a renda menos os gastos (2.000 − 1.600).",
+        "Isso: 2.000 − 1.600 = R$ 400 por mês pra atacar as dívidas."
+       ]
       ],
       [
        "O que vem ANTES de pagar o cartão atrasado?",
-       "Uma compra parcelada nova",
-       "As contas essenciais, como aluguel, luz e comida",
+       "Uma compra parcelada nova pra aproveitar a promoção",
+       "Aluguel, luz e comida",
        "O streaming",
        "Um presente",
-       "B"
+       "B",
+       [
+        "Compra nova é o contrário de sair da dívida. Primeiro vem o essencial.",
+        "Isso: casa, luz e comida vêm primeiro. Sem eles a vida para, e a dívida piora.",
+        "Streaming é desejo, dá pra cortar. O essencial é casa, luz e comida.",
+        "Presente pode esperar. Antes da dívida vêm as contas essenciais."
+       ]
       ],
       [
        "Depois do essencial, qual dívida atacar primeiro com o dinheiro extra?",
-       "A de menor valor sempre",
+       "A de menor valor, sempre, pra ver resultado rápido",
        "A que vence por último",
        "A com os juros mais altos",
        "A do parente",
-       "C"
+       "C",
+       [
+        "Quitar a menor dá ânimo, mas a de juros mais altos é a que mais cresce e mais custa.",
+        "A data de vencimento não diz qual cresce mais rápido. Olhe os juros.",
+        "Isso: a dívida de juros mais altos é a que mais cresce, então é a que mais vale atacar.",
+        "Dívida com parente costuma não ter juros. A prioridade é a mais cara."
+       ]
       ],
       [
        "R$ 1.000 no rotativo a 12% ao mês custa quanto de juros em um mês?",
@@ -199,7 +289,13 @@
        "R$ 30",
        "R$ 1.012",
        "R$ 120",
-       "D"
+       "D",
+       [
+        "R$ 12 seria 1,2%. 12% de R$ 1.000 são R$ 120.",
+        "R$ 30 seria 3%. Com 12% ao mês, os juros são R$ 120.",
+        "R$ 1.012 seria a dívida inteira com 1,2% de juros, e a pergunta é só sobre os juros.",
+        "Isso: 12% de R$ 1.000 = R$ 120 de juros em um mês."
+       ]
       ],
       [
        "Rotativo a 12% e empréstimo a 3% ao mês, R$ 1.000 cada. Quitar o rotativo primeiro economiza quanto por mês?",
@@ -207,7 +303,13 @@
        "R$ 30",
        "R$ 9",
        "R$ 150",
-       "A"
+       "A",
+       [
+        "Isso: o rotativo custa R$ 120 e o empréstimo R$ 30 por mês. A diferença é R$ 90.",
+        "R$ 30 é o juros do empréstimo. A economia é 120 − 30 = R$ 90.",
+        "Rotativo custa R$ 120 e empréstimo R$ 30 por mês: a economia é de R$ 90, não R$ 9.",
+        "R$ 150 seria somar os dois juros. A economia é a diferença: R$ 90."
+       ]
       ],
       [
        "O que é o método avalanche?",
@@ -215,7 +317,13 @@
        "Parar de pagar tudo",
        "Pagar o mínimo de todas e pôr o extra na de juros mais altos",
        "Pegar um empréstimo por mês",
-       "C"
+       "C",
+       [
+        "Dividir igual não põe o extra onde ele mais economiza: na dívida mais cara.",
+        "Parar de pagar faz todas crescerem e suja o nome.",
+        "Isso: você mantém todas em dia e concentra o extra onde os juros são maiores.",
+        "Pegar empréstimo todo mês só aumenta a dívida."
+       ]
       ],
       [
        "Quando a troca de dívida cara por barata funciona?",
@@ -223,7 +331,13 @@
        "Quando você não volta a usar o cartão enquanto paga",
        "Só se o empréstimo for mais caro",
        "Nunca funciona",
-       "B"
+       "B",
+       [
+        "Se continuar usando o cartão, a dívida cara volta e agora você tem duas.",
+        "Isso: a troca só funciona se a dívida cara não voltar.",
+        "Trocar por dívida mais cara só piora. A ideia é trocar a cara pela barata.",
+        "Funciona, sim, se os juros novos forem menores e o cartão ficar guardado."
+       ]
       ],
       [
        "Onde você vê se seu CPF está negativado?",
@@ -231,7 +345,13 @@
        "No extrato do mercado",
        "Na conta de luz",
        "No aplicativo de streaming",
-       "A"
+       "A",
+       [
+        "Isso: no site ou app do Serasa dá pra consultar o CPF de graça.",
+        "Extrato do mercado mostra compras, não dívidas registradas.",
+        "A conta de luz não mostra se o CPF está negativado.",
+        "Streaming não tem nada a ver com cadastro de dívidas."
+       ]
       ]
      ]
     },
@@ -270,27 +390,45 @@
      "questoes": [
       [
        "Por que o credor costuma aceitar desconto na negociação?",
-       "Porque prefere receber menos do que não receber nada",
-       "Porque é obrigado a perdoar toda dívida",
+       "Porque prefere receber menos a não receber nada",
+       "Porque a lei obriga o banco a perdoar parte de toda dívida",
        "Porque a dívida some sozinha",
        "Porque o banco não tem lucro",
-       "A"
+       "A",
+       [
+        "Isso: pra empresa, receber parte da dívida é melhor do que ficar sem nada.",
+        "Nenhuma lei obriga a perdoar a dívida. O desconto é uma escolha do credor.",
+        "A dívida não some sozinha. Os juros continuam correndo.",
+        "O banco tem lucro, sim. Ele dá desconto pra recuperar pelo menos parte do dinheiro."
+       ]
       ],
       [
        "O que saber antes de negociar uma dívida?",
-       "Quanto o vizinho deve",
+       "Quanto os seus vizinhos e parentes estão devendo",
        "A cor do boleto",
        "Quanto você consegue pagar por mês sem faltar o essencial",
        "O nome do gerente",
-       "C"
+       "C",
+       [
+        "A dívida dos outros não ajuda: o acordo tem que caber no SEU orçamento.",
+        "A cor do boleto não importa. O que importa é quanto você consegue pagar.",
+        "Isso: sabendo quanto sobra por mês, você não aceita parcela que não cabe.",
+        "O nome do gerente não muda nada. Leve a conta de quanto você pode pagar."
+       ]
       ],
       [
        "Por que nunca aceitar uma parcela que não cabe no orçamento?",
        "Porque o banco não deixa",
        "Porque o acordo quebrado faz a dívida voltar",
        "Porque parcela alta tem desconto maior",
-       "Porque o nome fica limpo do mesmo jeito",
-       "B"
+       "Porque o nome fica limpo do mesmo jeito, pagando ou não",
+       "B",
+       [
+        "O banco deixa, sim. O problema é você não conseguir pagar.",
+        "Isso: se o acordo quebrar, a dívida volta, às vezes sem o desconto.",
+        "Parcela alta não garante desconto, e se não couber o acordo quebra.",
+        "Se você parar de pagar, o acordo quebra e o nome pode sujar de novo."
+       ]
       ],
       [
        "Dívida de R$ 3.000: à vista por R$ 900 ou 10 × R$ 150. Quanto o à vista economiza?",
@@ -298,23 +436,41 @@
        "R$ 900",
        "R$ 1.500",
        "R$ 600",
-       "D"
+       "D",
+       [
+        "R$ 150 é o valor de uma parcela, não a economia.",
+        "R$ 900 é o preço à vista. A economia é 1.500 − 900.",
+        "R$ 1.500 é o total parcelado (10 × 150). A economia é 1.500 − 900 = R$ 600.",
+        "Isso: parcelado sai 10 × 150 = R$ 1.500. À vista, R$ 900. Economia de R$ 600."
+       ]
       ],
       [
        "Uma empresa pede uma taxa adiantada pra limpar seu nome. Isso é:",
        "Normal em todo acordo",
        "Golpe, ninguém precisa pagar antes pra negociar",
-       "Exigência do Serasa",
+       "Exigência do Serasa pra tirar o CPF da lista",
        "Obrigatório por lei",
-       "B"
+       "B",
+       [
+        "Acordo de verdade não cobra taxa adiantada pra negociar.",
+        "Isso: cobrar antes pra limpar o nome é golpe clássico. Negocie direto com o credor ou no Serasa.",
+        "O Serasa não cobra taxa pra você negociar. Quem pede isso é golpista.",
+        "Nenhuma lei obriga a pagar taxa antes de negociar."
+       ]
       ],
       [
        "Antes de pagar o boleto de um acordo, o que conferir?",
-       "Se o beneficiário é a empresa credora ou o Serasa",
+       "Se o beneficiário é o credor ou o Serasa",
        "Se o boleto é colorido",
-       "Se chegou por WhatsApp",
+       "Se chegou pelo WhatsApp oficial com o logo da empresa",
        "Se o valor é redondo",
-       "A"
+       "A",
+       [
+        "Isso: o nome de quem recebe tem que ser a empresa da dívida ou o Serasa.",
+        "A cor não diz nada. Golpista também faz boleto bonito.",
+        "Logo e WhatsApp são fáceis de copiar. O que vale é o beneficiário do boleto.",
+        "Valor redondo não prova nada. Confira quem vai receber."
+       ]
       ],
       [
        "Como saber se um programa do governo de renegociação é verdadeiro?",
@@ -322,7 +478,13 @@
        "Se promete limpar o nome em 24 horas sem pagar",
        "Se pede taxa antecipada",
        "Se está num site oficial terminado em gov.br",
-       "D"
+       "D",
+       [
+        "Link de WhatsApp é a isca mais comum de golpe.",
+        "Promessa milagrosa é sinal de golpe. Ninguém limpa o nome sem pagar.",
+        "Programa oficial não pede taxa antecipada.",
+        "Isso: programa oficial fica em site do governo, terminado em gov.br."
+       ]
       ],
       [
        "Quem não consegue pagar nem o básico pode pedir ajuda a quem?",
@@ -330,15 +492,27 @@
        "Ao Procon ou à Defensoria Pública",
        "A uma empresa que limpa nome sem pagar",
        "A ninguém",
-       "B"
+       "B",
+       [
+        "Agiota cobra juros altíssimos e ameaça. É trocar um problema por outro pior.",
+        "Isso: Procon e Defensoria orientam de graça e ajudam a negociar.",
+        "Empresa que promete limpar nome sem pagar é golpe.",
+        "Há ajuda gratuita, sim: Procon e Defensoria Pública."
+       ]
       ],
       [
        "Depois de pagar o acordo, em quanto tempo a empresa deve tirar seu nome do cadastro de inadimplentes?",
        "Até 5 dias úteis",
        "Até 5 anos",
-       "Na hora, sempre",
+       "Na hora, assim que o boleto é gerado",
        "Nunca tira",
-       "A"
+       "A",
+       [
+        "Isso: pago o acordo, a empresa tem até 5 dias úteis pra tirar o nome do cadastro.",
+        "5 anos é o tempo máximo que uma dívida fica registrada, não o prazo depois de pagar.",
+        "Gerar o boleto não basta: o nome sai depois do pagamento, em até 5 dias úteis.",
+        "Tira, sim: é obrigação da empresa, em até 5 dias úteis."
+       ]
       ],
       [
        "Depois de quitar as dívidas, qual é o passo mais importante?",
@@ -346,7 +520,13 @@
        "Comemorar parcelando uma viagem",
        "Não voltar a se endividar",
        "Usar o cheque especial",
-       "C"
+       "C",
+       [
+        "Limite alto é tentação. O mais importante é não voltar a se endividar.",
+        "Parcelar uma viagem é começar dívida nova logo depois de sair.",
+        "Isso: o próximo passo é manter o controle e não voltar pro buraco.",
+        "Cheque especial é das dívidas mais caras. É assim que se volta pro buraco."
+       ]
       ]
      ]
     }
@@ -392,51 +572,87 @@
      "questoes": [
       [
        "Qual é a principal função do dinheiro?",
-       "Ser guardado no cofre",
-       "Facilitar a troca de bens e serviços",
+       "Ser guardado no cofre pra não perder o valor",
+       "Facilitar trocas",
        "Pagar impostos",
        "Ser impresso pelo governo",
-       "B"
+       "B",
+       [
+        "Guardar é uma das funções (reserva de valor), mas a principal é facilitar as trocas.",
+        "Isso: o dinheiro existe pra trocar por bens e serviços sem precisar de escambo.",
+        "Imposto se paga com dinheiro, mas essa não é a função principal dele.",
+        "Ser impresso é como ele nasce, não pra que ele serve."
+       ]
       ],
       [
        "O PIX é um exemplo de qual tipo de dinheiro?",
-       "Moeda física",
+       "Moeda física guardada no banco",
        "Ouro",
        "Dinheiro digital",
        "Cheque",
-       "C"
+       "C",
+       [
+        "Moeda física é nota e moeda na mão. O PIX acontece todo no digital.",
+        "Ouro já foi usado como dinheiro, mas o PIX é uma transferência digital.",
+        "Isso: o PIX move dinheiro digital entre contas, na hora.",
+        "Cheque é papel. O PIX é digital."
+       ]
       ],
       [
        "O que é moeda física?",
        "Transferência bancária",
        "Saldo no aplicativo",
-       "Criptomoeda",
-       "Notas e moedas em espécie",
-       "D"
+       "Criptomoeda guardada num pendrive",
+       "Notas e moedas",
+       "D",
+       [
+        "Transferência bancária é dinheiro digital, não física.",
+        "Saldo no aplicativo é digital: você não pega nele com a mão.",
+        "Criptomoeda é digital, mesmo guardada num pendrive.",
+        "Isso: moeda física é o dinheiro em espécie, as notas e moedas que você pega na mão."
+       ]
       ],
       [
        "Por que o dinheiro tem valor?",
-       "Porque a sociedade aceita e confia nele como meio de troca",
-       "Porque o governo imprime em quantidade limitada",
+       "Porque as pessoas aceitam e confiam nele",
+       "Porque o governo guarda ouro no mesmo valor de todas as notas",
        "Porque é feito de papel especial",
        "Porque bancos garantem seu valor",
-       "A"
+       "A",
+       [
+        "Isso: o dinheiro vale porque todo mundo aceita ele em troca de coisas.",
+        "Hoje as notas não são lastreadas em ouro. O valor vem da confiança das pessoas.",
+        "O papel especial dificulta a falsificação, mas não é o que dá valor.",
+        "Bancos guardam dinheiro, mas o valor vem da confiança de quem usa."
+       ]
       ],
       [
        "Qual alternativa representa uma forma de dinheiro eletrônico?",
-       "Nota de 50 reais",
+       "Nota de 50 reais guardada na carteira",
        "Pagamento com cartão de débito",
        "Moeda de 1 real",
        "Cheque em papel",
-       "B"
+       "B",
+       [
+        "Nota de 50 é dinheiro físico, mesmo guardada na carteira.",
+        "Isso: no débito o dinheiro sai da sua conta eletronicamente.",
+        "Moeda de 1 real é dinheiro físico.",
+        "Cheque é uma ordem de pagamento em papel."
+       ]
       ],
       [
        "O que aconteceu antes do dinheiro existir?",
        "As pessoas viviam sem trocar nada",
-       "Os governos distribuíam produtos",
-       "As pessoas usavam escambo: trocavam bens diretamente",
+       "Os governos distribuíam os produtos de cada família",
+       "Escambo: troca direta de bens",
        "Existia somente ouro",
-       "C"
+       "C",
+       [
+        "As pessoas trocavam, sim: só não tinham dinheiro pra facilitar.",
+        "Não havia uma distribuição pelo governo. As pessoas trocavam entre si.",
+        "Isso: no escambo se trocava, por exemplo, peixe por farinha, direto.",
+        "O ouro veio depois, como uma das primeiras formas de dinheiro."
+       ]
       ],
       [
        "Qual das opções abaixo NÃO é uma função do dinheiro?",
@@ -444,31 +660,55 @@
        "Reserva de valor",
        "Unidade de medida de valor",
        "Garantia de felicidade",
-       "D"
+       "D",
+       [
+        "Meio de troca é a função principal do dinheiro.",
+        "Reserva de valor é função: dá pra guardar dinheiro pra usar depois.",
+        "Unidade de medida é função: dá pra comparar preços em reais.",
+        "Isso: dinheiro ajuda, mas não garante felicidade. Não é função dele."
+       ]
       ],
       [
        "O saldo na sua conta bancária é um exemplo de:",
        "Dinheiro digital",
-       "Moeda física",
+       "Moeda física guardada pelo banco",
        "Investimento",
        "Crédito",
-       "A"
+       "A",
+       [
+        "Isso: o saldo é dinheiro digital, registrado no sistema do banco.",
+        "O banco não guarda suas notas separadas: o saldo é um registro digital.",
+        "Saldo parado na conta não é investimento, a não ser que esteja aplicado.",
+        "Crédito é dinheiro emprestado. Saldo é dinheiro seu."
+       ]
       ],
       [
        "Por que é importante entender o que é dinheiro?",
-       "Para saber quantas notas existem no Brasil",
-       "Para tomar decisões financeiras conscientes",
+       "Para saber quantas notas e moedas circulam no Brasil",
+       "Para decidir melhor",
        "Para trabalhar no banco central",
        "Para evitar pagar impostos",
-       "B"
+       "B",
+       [
+        "Saber a quantidade de notas é curiosidade, não muda suas escolhas.",
+        "Isso: entender o dinheiro ajuda a decidir com consciência como ganhar, gastar e guardar.",
+        "Ninguém precisa trabalhar no Banco Central pra entender dinheiro.",
+        "Entender dinheiro não serve pra fugir de imposto."
+       ]
       ],
       [
        "Qual instituição é responsável por emitir o dinheiro no Brasil?",
-       "Banco do Brasil",
+       "Banco do Brasil, por ser do governo",
        "Receita Federal",
        "Banco Central do Brasil",
        "Tesouro Direto",
-       "C"
+       "C",
+       [
+        "O Banco do Brasil é um banco comercial, mesmo sendo do governo.",
+        "A Receita Federal cuida dos impostos.",
+        "Isso: o Banco Central do Brasil é quem emite o real.",
+        "Tesouro Direto é um investimento em títulos do governo."
+       ]
       ]
      ]
     },
@@ -509,9 +749,15 @@
        "O que é renda?",
        "Tudo que você gasta por mês",
        "O valor das suas dívidas",
-       "Tudo que entra no seu bolso",
+       "Tudo que entra",
        "O saldo devedor do cartão",
-       "C"
+       "C",
+       [
+        "Isso é despesa: o que sai.",
+        "Dívida é o que você deve, não o que ganha.",
+        "Isso: renda é todo dinheiro que entra, como salário, freela ou aluguel recebido.",
+        "Saldo devedor do cartão é dívida."
+       ]
       ],
       [
        "Quando a renda é menor que as despesas, chamamos de:",
@@ -519,15 +765,27 @@
        "Lucro",
        "Reserva",
        "Déficit",
-       "D"
+       "D",
+       [
+        "Superávit é o contrário: sobra dinheiro.",
+        "Lucro é ganho de empresa. Renda menor que despesa é falta.",
+        "Reserva é dinheiro guardado pra imprevistos.",
+        "Isso: déficit é quando sai mais do que entra."
+       ]
       ],
       [
        "Um freela que você fez no fim de semana é um exemplo de:",
        "Renda variável",
-       "Despesa fixa",
+       "Despesa fixa do fim de semana",
        "Dívida",
        "Investimento",
-       "A"
+       "A",
+       [
+        "Isso: é renda que entra, mas o valor muda (ou nem vem) de um mês pro outro.",
+        "Freela é dinheiro que entra, não que sai.",
+        "Freela é ganho, não dívida.",
+        "Freela é trabalho que gera renda, não aplicação."
+       ]
       ],
       [
        "Qual das opções abaixo é uma despesa fixa?",
@@ -535,7 +793,13 @@
        "Aluguel mensal",
        "Presente de aniversário",
        "Conta de luz variável",
-       "B"
+       "B",
+       [
+        "Jantar fora de vez em quando é despesa variável.",
+        "Isso: o aluguel tem o mesmo valor todo mês.",
+        "Presente aparece de vez em quando: é variável.",
+        "Se a conta varia, é despesa variável."
+       ]
       ],
       [
        "O que significa ter superávit?",
@@ -543,39 +807,69 @@
        "Ter dívidas no cartão",
        "Ganhar mais do que gasta",
        "Ter saldo negativo",
-       "C"
+       "C",
+       [
+        "Isso é déficit.",
+        "Dívida no cartão não define superávit.",
+        "Isso: superávit é quando entra mais do que sai.",
+        "Saldo negativo é o oposto de superávit."
+       ]
       ],
       [
        "Salário, aluguel recebido e freelas são exemplos de:",
        "Despesas",
        "Dívidas",
        "Investimentos obrigatórios",
-       "Fontes de renda",
-       "D"
+       "Renda",
+       "D",
+       [
+        "Despesa é o que sai. Salário e freela entram.",
+        "Dívida é o que você deve. Esses são ganhos.",
+        "Não são investimentos: são dinheiro que entra.",
+        "Isso: todos são dinheiro que entra, então são fontes de renda."
+       ]
       ],
       [
        "Uma despesa variável é aquela que:",
-       "Muda de valor conforme o uso ou escolha",
-       "Tem o mesmo valor todo mês",
+       "Muda conforme o uso",
+       "Tem sempre o mesmo valor, mês após mês",
        "Nunca pode ser cortada",
        "É cobrada anualmente",
-       "A"
+       "A",
+       [
+        "Isso: luz, mercado e lazer mudam conforme o quanto você usa ou escolhe.",
+        "Mesmo valor todo mês é despesa fixa.",
+        "Despesa variável costuma ser a mais fácil de cortar.",
+        "Cobrança anual não define se é variável."
+       ]
       ],
       [
        "Qual é o primeiro passo para controlar as finanças pessoais?",
        "Pedir um empréstimo",
-       "Saber quanto entra e quanto sai todo mês",
-       "Investir na bolsa de valores",
+       "Saber quanto entra e sai",
+       "Investir na bolsa de valores logo no primeiro mês",
        "Cancelar todos os cartões",
-       "B"
+       "B",
+       [
+        "Empréstimo sem controle aumenta o problema.",
+        "Isso: sem saber quanto entra e quanto sai, não dá pra planejar nada.",
+        "Investir vem depois de controlar o dinheiro e ter reserva.",
+        "Cartão pode ser útil. O primeiro passo é saber pra onde o dinheiro vai."
+       ]
       ],
       [
        "Conta de água, luz e internet são exemplos de:",
-       "Rendas fixas",
+       "Rendas fixas de quem tem casa própria",
        "Investimentos",
        "Despesas variáveis ou fixas do dia a dia",
        "Crédito rotativo",
-       "C"
+       "C",
+       [
+        "São contas que você paga, não dinheiro que entra.",
+        "Conta de luz não rende nada: é gasto.",
+        "Isso: são despesas, e o valor pode variar com o uso.",
+        "Crédito rotativo é dívida do cartão."
+       ]
       ],
       [
        "O que pode acontecer se você tiver déficit por vários meses seguidos?",
@@ -583,7 +877,13 @@
        "O banco cobre a diferença",
        "Seus gastos diminuem sozinhos",
        "Você acumula dívidas",
-       "D"
+       "D",
+       [
+        "O salário não sobe por causa do déficit.",
+        "O banco não cobre de graça: o que ele oferece é crédito, com juros.",
+        "Os gastos não caem sozinhos. É preciso cortar.",
+        "Isso: faltando dinheiro todo mês, a diferença vira dívida."
+       ]
       ]
      ]
     },
@@ -617,27 +917,45 @@
      "questoes": [
       [
        "O que são necessidades financeiras?",
-       "Gastos com lazer e entretenimento",
+       "Gastos com lazer, passeios e entretenimento da família",
        "Qualquer gasto feito no mês",
        "Compras parceladas no cartão",
        "Gastos essenciais para viver, como moradia e alimentação",
-       "D"
+       "D",
+       [
+        "Lazer é importante, mas é desejo, não necessidade.",
+        "Nem todo gasto é necessário: muitos são desejos.",
+        "Parcelar no cartão é forma de pagamento, não tipo de gasto.",
+        "Isso: necessidade é o que você precisa pra viver, como casa, comida e saúde."
+       ]
       ],
       [
        "Qual das opções abaixo é um desejo, e não uma necessidade?",
-       "Novo celular de última geração",
+       "Celular de última geração",
        "Medicamentos",
        "Alimentação básica",
        "Aluguel da moradia",
-       "A"
+       "A",
+       [
+        "Isso: um celular simples pode ser necessário, mas o último modelo é desejo.",
+        "Remédio é necessidade de saúde.",
+        "Comida é necessidade básica.",
+        "Moradia é necessidade básica."
+       ]
       ],
       [
        "Por que é importante diferenciar necessidades de desejos?",
        "Para gastar mais em lazer",
        "Para priorizar o que é essencial e evitar dívidas",
-       "Para nunca comprar nada por prazer",
+       "Para nunca mais comprar nada só por prazer",
        "Para pagar menos impostos",
-       "B"
+       "B",
+       [
+        "A ideia não é gastar mais em lazer, é priorizar o essencial.",
+        "Isso: primeiro o essencial, depois os desejos que cabem. Assim se evita dívida.",
+        "Desejo não é proibido. Ele só vem depois do essencial.",
+        "Separar necessidades e desejos não muda o imposto."
+       ]
       ],
       [
        "Assinatura de streaming de filmes é um exemplo de:",
@@ -645,7 +963,13 @@
        "Investimento",
        "Desejo ou conforto",
        "Despesa obrigatória por lei",
-       "C"
+       "C",
+       [
+        "Streaming é bom, mas dá pra viver sem: não é necessidade básica.",
+        "Streaming não rende dinheiro, então não é investimento.",
+        "Isso: é conforto, um desejo que entra no orçamento se sobrar.",
+        "Nenhuma lei obriga a ter streaming."
+       ]
       ],
       [
        "Transporte para ir ao trabalho é considerado:",
@@ -653,47 +977,83 @@
        "Luxo",
        "Investimento",
        "Necessidade",
-       "D"
+       "D",
+       [
+        "Ir ao trabalho não é capricho: sem transporte você não chega.",
+        "Luxo seria carro caro. Transporte pro trabalho é necessário.",
+        "Transporte não rende dinheiro: é gasto necessário.",
+        "Isso: sem transporte não dá pra trabalhar, então é necessidade."
+       ]
       ],
       [
        "O que pode acontecer quando priorizamos desejos antes das necessidades?",
-       "Falta dinheiro para o essencial",
+       "Falta dinheiro pro essencial",
        "A vida financeira melhora",
        "Os desejos se tornam necessidades",
        "O salário aumenta",
-       "A"
+       "A",
+       [
+        "Isso: o dinheiro vai pros desejos e falta pra casa, comida e contas.",
+        "Gastar primeiro com desejo costuma piorar a vida financeira.",
+        "Desejo continua sendo desejo, mesmo pago primeiro.",
+        "O salário não muda por causa disso."
+       ]
       ],
       [
        "Qual das opções abaixo é uma necessidade básica?",
        "Viagem internacional",
        "Acesso à saúde",
-       "Roupa de grife",
+       "Roupa de grife para ir a festas",
        "Console de videogame",
-       "B"
+       "B",
+       [
+        "Viagem internacional é desejo.",
+        "Isso: saúde é necessidade básica.",
+        "Roupa é necessidade; roupa de grife é desejo.",
+        "Videogame é lazer: desejo."
+       ]
       ],
       [
        "Comer fora em restaurante todo dia é considerado:",
-       "Necessidade alimentar",
+       "Necessidade alimentar de todo dia",
        "Investimento em saúde",
-       "Desejo ou hábito de consumo",
+       "Desejo ou hábito",
        "Despesa obrigatória",
-       "C"
+       "C",
+       [
+        "Comer é necessário; restaurante todo dia é escolha, e mais cara.",
+        "Restaurante todo dia não é investimento em saúde.",
+        "Isso: dá pra comer gastando menos. Restaurante todo dia é hábito de consumo.",
+        "Ninguém é obrigado a comer fora."
+       ]
       ],
       [
        "Qual é o efeito de identificar e reduzir desejos desnecessários?",
        "O banco oferece crédito extra",
        "A renda aumenta automaticamente",
        "As contas ficam mais caras",
-       "Sobra mais dinheiro para poupar",
-       "D"
+       "Sobra mais pra poupar",
+       "D",
+       [
+        "Cortar desejos não faz o banco dar crédito.",
+        "A renda continua a mesma: o que muda é o gasto.",
+        "As contas não encarecem por você cortar desejos.",
+        "Isso: gastando menos com o que não precisa, sobra dinheiro pra guardar."
+       ]
       ],
       [
        "Uma pessoa que confunde desejos com necessidades tende a:",
        "Gastar mais do que deveria",
        "Investir melhor",
        "Economizar mais",
-       "Ter melhor controle financeiro",
-       "A"
+       "Ter um controle financeiro melhor que a média das pessoas",
+       "A",
+       [
+        "Isso: tratando desejo como necessidade, a pessoa gasta mais do que devia.",
+        "Confundir as duas coisas tira dinheiro do investimento.",
+        "Quem confunde costuma economizar menos.",
+        "Confundir desejos com necessidades atrapalha o controle."
+       ]
       ]
      ]
     },
@@ -727,11 +1087,17 @@
      "questoes": [
       [
        "O que é um orçamento pessoal?",
-       "Uma lista de desejos de compra",
+       "Uma lista de desejos de compra para o ano inteiro",
        "O extrato bancário do mês",
-       "O planejamento de receitas e gastos em um período",
+       "O plano de entradas e gastos do mês",
        "Um tipo de investimento",
-       "C"
+       "C",
+       [
+        "Lista de desejos não é orçamento: falta o que entra e o que é essencial.",
+        "O extrato mostra o que já aconteceu. O orçamento planeja.",
+        "Isso: orçamento é planejar quanto entra e pra onde vai cada real.",
+        "Orçamento não é investimento, é planejamento."
+       ]
       ],
       [
        "No método 50-30-20, quanto deve ir para necessidades?",
@@ -739,7 +1105,13 @@
        "30%",
        "70%",
        "50%",
-       "D"
+       "D",
+       [
+        "20% é a parte de poupar ou investir.",
+        "30% é a parte dos desejos.",
+        "70% não aparece no método 50-30-20.",
+        "Isso: 50% da renda vai pras necessidades."
+       ]
       ],
       [
        "No método 50-30-20, qual percentual é destinado a desejos?",
@@ -747,7 +1119,13 @@
        "50%",
        "20%",
        "10%",
-       "A"
+       "A",
+       [
+        "Isso: 30% pros desejos.",
+        "50% é das necessidades.",
+        "20% é pra poupar ou investir.",
+        "10% não faz parte do método."
+       ]
       ],
       [
        "No método 50-30-20, quanto deve ser poupado ou investido?",
@@ -755,23 +1133,41 @@
        "20%",
        "30%",
        "5%",
-       "B"
+       "B",
+       [
+        "50% é pras necessidades.",
+        "Isso: 20% pra poupar ou investir.",
+        "30% é dos desejos.",
+        "5% é pouco: o método sugere 20%."
+       ]
       ],
       [
        "Qual é o benefício de seguir um orçamento?",
        "Eliminar todos os gastos com lazer",
-       "Aumentar automaticamente a renda",
-       "Ter controle sobre para onde o dinheiro vai",
+       "Aumentar a renda do mês sem precisar trabalhar mais",
+       "Saber pra onde o dinheiro vai",
        "Evitar pagar impostos",
-       "C"
+       "C",
+       [
+        "Orçamento não elimina lazer: ele reserva espaço pra ele.",
+        "Orçamento não aumenta renda, organiza.",
+        "Isso: com orçamento você decide pra onde cada real vai, antes de gastar.",
+        "Orçamento não muda imposto."
+       ]
       ],
       [
        "O que fazer se os gastos com necessidades ultrapassam 50% da renda?",
        "Ignorar o orçamento",
-       "Cortar a poupança para compensar",
+       "Cortar a poupança para compensar o que passou",
        "Pegar crédito extra",
-       "Rever e buscar formas de reduzir custos fixos",
-       "D"
+       "Rever e cortar custos fixos",
+       "D",
+       [
+        "Ignorar não resolve: o dinheiro continua faltando.",
+        "Cortar a poupança deixa você sem proteção. Melhor reduzir os custos.",
+        "Crédito extra vira dívida.",
+        "Isso: dá pra renegociar aluguel, trocar de plano, reduzir contas fixas."
+       ]
       ],
       [
        "Com qual frequência é recomendado revisar o orçamento?",
@@ -779,31 +1175,55 @@
        "Apenas quando tiver dívidas",
        "A cada 5 anos",
        "Só em janeiro",
-       "A"
+       "A",
+       [
+        "Isso: todo mês, porque gastos e renda mudam.",
+        "Esperar ter dívida é tarde demais.",
+        "Em 5 anos muita coisa muda: revise todo mês.",
+        "Uma vez por ano é pouco: revise todo mês."
+       ]
       ],
       [
        "Anotar todos os gastos do mês ajuda a:",
-       "Gastar mais conscientemente",
-       "Identificar onde o dinheiro está sendo desperdiçado",
+       "Gastar mais conscientemente e sem culpa",
+       "Achar desperdícios",
        "Pagar menos impostos",
        "Ter mais crédito no banco",
-       "B"
+       "B",
+       [
+        "Anotar não é pra gastar mais. É pra ver pra onde o dinheiro vai.",
+        "Isso: anotando, você vê pequenos gastos que somam muito no mês.",
+        "Anotar gastos não muda o imposto.",
+        "Anotar gastos não aumenta seu crédito."
+       ]
       ],
       [
        "Qual ferramenta pode ajudar a controlar o orçamento?",
        "Redes sociais",
        "Extrato de cartão de crédito apenas",
-       "Planilha ou aplicativo de finanças pessoais",
+       "Planilha ou app de finanças",
        "Notícias do mercado financeiro",
-       "C"
+       "C",
+       [
+        "Redes sociais costumam dar vontade de gastar, não controle.",
+        "O extrato do cartão mostra só uma parte dos gastos.",
+        "Isso: planilha ou aplicativo juntam tudo que entra e sai num lugar só.",
+        "Notícias do mercado não organizam seus gastos."
+       ]
       ],
       [
        "Uma pessoa que não tem orçamento tende a:",
        "Poupar mais naturalmente",
-       "Ter mais reserva de emergência",
+       "Ter mais reserva de emergência que os outros",
        "Investir melhor",
        "Perder o controle dos gastos e ter surpresas negativas",
-       "D"
+       "D",
+       [
+        "Sem orçamento, poupar costuma ficar pro que sobra, e quase nunca sobra.",
+        "Sem planejar, é difícil montar reserva.",
+        "Investir bem começa por saber quanto dá pra investir.",
+        "Isso: sem orçamento o dinheiro some e as contas pegam de surpresa."
+       ]
       ]
      ]
     },
@@ -839,25 +1259,43 @@
        "O que é uma reserva de emergência?",
        "Dinheiro guardado para viagens",
        "Valor reservado para cobrir imprevistos financeiros",
-       "Investimento de longo prazo na bolsa",
+       "Investimento de longo prazo na bolsa de valores",
        "Limite do cheque especial",
-       "B"
+       "B",
+       [
+        "Viagem é objetivo planejado, não emergência.",
+        "Isso: a reserva cobre o que você não esperava, como desemprego ou doença.",
+        "Bolsa sobe e desce, e a reserva precisa estar disponível na hora.",
+        "Cheque especial é dívida cara, não reserva."
+       ]
       ],
       [
        "Qual o valor ideal de uma reserva de emergência?",
        "1 semana de gastos",
        "1 mês de gastos",
        "Entre 3 e 6 meses de gastos mensais",
-       "1 ano de salário",
-       "C"
+       "1 ano inteiro do seu salário bruto",
+       "C",
+       [
+        "1 semana não segura nem um mês sem renda.",
+        "1 mês ajuda, mas o ideal é de 3 a 6 meses.",
+        "Isso: de 3 a 6 meses dos seus gastos mensais.",
+        "A conta é pelos gastos, não pelo salário. De 3 a 6 meses costuma bastar."
+       ]
       ],
       [
        "Onde é mais indicado guardar a reserva de emergência?",
-       "Na bolsa de valores",
+       "Na bolsa de valores, que rende mais no longo prazo",
        "Embaixo do colchão",
        "Em imóveis",
        "Em aplicação segura e de fácil acesso, como CDB liquidez diária",
-       "D"
+       "D",
+       [
+        "A bolsa pode estar em queda bem na hora que você precisa do dinheiro.",
+        "No colchão o dinheiro perde pra inflação e pode ser roubado.",
+        "Imóvel demora pra virar dinheiro.",
+        "Isso: segura e com resgate no mesmo dia, como um CDB de liquidez diária."
+       ]
       ],
       [
        "Qual dos exemplos abaixo justifica usar a reserva de emergência?",
@@ -865,15 +1303,27 @@
        "Comprar um celular novo em promoção",
        "Viagem de férias planejada",
        "Trocar de carro por um mais novo",
-       "A"
+       "A",
+       [
+        "Isso: perder o emprego é o exemplo clássico de imprevisto.",
+        "Promoção não é emergência.",
+        "Viagem planejada não é imprevisto: junte dinheiro pra ela à parte.",
+        "Trocar de carro é desejo, não emergência."
+       ]
       ],
       [
        "Por que a reserva de emergência deve ter liquidez diária?",
-       "Para render mais juros",
-       "Para estar disponível imediatamente quando precisar",
+       "Para render mais juros que a poupança todo mês",
+       "Pra estar disponível na hora",
        "Para pagar menos imposto",
        "Para diversificar investimentos",
-       "B"
+       "B",
+       [
+        "Liquidez não tem a ver com render mais.",
+        "Isso: na emergência você precisa do dinheiro no mesmo dia.",
+        "Liquidez não muda imposto.",
+        "Diversificar é outro assunto. A reserva precisa de acesso rápido."
+       ]
       ],
       [
        "Sem reserva de emergência, o que tende a acontecer em um imprevisto?",
@@ -881,39 +1331,69 @@
        "O empregador paga uma ajuda",
        "A pessoa recorre a dívidas com juros altos",
        "Os bancos oferecem crédito gratuito",
-       "C"
+       "C",
+       [
+        "O governo não cobre imprevisto de ninguém.",
+        "O empregador não tem obrigação de ajudar.",
+        "Isso: sem reserva, sobra o cartão, o cheque especial ou o empréstimo, todos com juros.",
+        "Crédito de banco sempre tem juros."
+       ]
       ],
       [
        "Qual é o primeiro objetivo financeiro que toda pessoa deveria ter?",
        "Comprar um imóvel",
        "Investir na bolsa",
        "Abrir uma empresa",
-       "Construir a reserva de emergência",
-       "D"
+       "Montar a reserva",
+       "D",
+       [
+        "Imóvel vem depois: sem reserva, um imprevisto vira dívida.",
+        "Investir na bolsa sem reserva é arriscado.",
+        "Abrir empresa sem reserva é arriscado.",
+        "Isso: a reserva vem primeiro, porque protege todos os outros planos."
+       ]
       ],
       [
        "Usar a reserva de emergência para comprar algo que não é urgente é:",
-       "Um erro que compromete a segurança financeira",
+       "Um erro",
        "Recomendado por especialistas",
        "Uma boa decisão financeira",
-       "Permitido se o valor for pequeno",
-       "A"
+       "Permitido se o valor for pequeno e der pra repor",
+       "A",
+       [
+        "Isso: a reserva é só pra emergência. Usar à toa deixa você sem proteção.",
+        "Especialistas recomendam o contrário: reserva só pra emergência.",
+        "Comprar algo não urgente com a reserva é má decisão.",
+        "Mesmo pequeno, o gasto tira proteção. Pra desejo, junte à parte."
+       ]
       ],
       [
        "Após usar parte da reserva de emergência, o ideal é:",
        "Esperar o próximo imprevisto",
-       "Recompor o valor o mais rápido possível",
-       "Cancelar a conta onde estava guardada",
+       "Repor o quanto antes",
+       "Cancelar a conta onde a reserva estava guardada",
        "Pedir empréstimo para cobrir",
-       "B"
+       "B",
+       [
+        "Esperar deixa você sem proteção.",
+        "Isso: depois de usar, volte a guardar até completar de novo.",
+        "Cancelar a conta não ajuda. O certo é repor o dinheiro.",
+        "Pegar empréstimo pra repor a reserva é trocar proteção por dívida."
+       ]
       ],
       [
        "Qual sentimento a reserva de emergência proporciona?",
        "Ansiedade sobre o futuro",
        "Vontade de gastar mais",
-       "Tranquilidade e segurança financeira",
-       "Sensação de dinheiro parado",
-       "C"
+       "Tranquilidade",
+       "Sensação de dinheiro parado sem render nada",
+       "C",
+       [
+        "É o contrário: a reserva diminui a ansiedade.",
+        "Reserva não é pra gastar mais.",
+        "Isso: com reserva, um imprevisto não vira desespero.",
+        "A reserva rende, sim, se estiver aplicada com liquidez diária."
+       ]
       ]
      ]
     }
@@ -960,42 +1440,72 @@
       [
        "O que é crédito?",
        "Dinheiro que você já ganhou",
-       "A possibilidade de usar dinheiro que ainda não é seu",
-       "Um desconto dado pelo banco",
+       "Usar hoje um dinheiro que não é seu",
+       "Um desconto que o banco dá pra quem é cliente antigo",
        "O saldo da sua poupança",
-       "B"
+       "B",
+       [
+        "Dinheiro que você já ganhou é renda, não crédito.",
+        "Isso: crédito é dinheiro emprestado, que você usa agora e devolve depois, quase sempre com juros.",
+        "Desconto não precisa ser devolvido. Crédito precisa.",
+        "Poupança é dinheiro seu guardado."
+       ]
       ],
       [
        "Qual dos itens abaixo é uma forma de crédito?",
        "Salário mensal",
-       "Rendimento da poupança",
+       "Rendimento da poupança no fim do mês",
        "Cartão de crédito",
        "PIX recebido",
-       "C"
+       "C",
+       [
+        "Salário é renda, dinheiro seu.",
+        "Rendimento é o que seu dinheiro ganha, não empréstimo.",
+        "Isso: no cartão de crédito você compra agora e paga depois.",
+        "PIX recebido é dinheiro que entrou, não crédito."
+       ]
       ],
       [
        "O cheque especial é considerado:",
        "Um investimento seguro",
-       "Um benefício gratuito do banco",
+       "Um benefício gratuito que o banco dá aos melhores clientes",
        "Uma conta poupança",
-       "Uma linha de crédito com juros geralmente altos",
-       "D"
+       "Crédito com juros altos",
+       "D",
+       [
+        "Cheque especial é dívida, não investimento.",
+        "Não é de graça: os juros são dos mais altos do mercado.",
+        "Poupança guarda dinheiro seu. O cheque especial empresta.",
+        "Isso: é um limite emprestado pelo banco, e os juros são altíssimos."
+       ]
       ],
       [
        "Usar o crédito de forma consciente significa:",
-       "Usar apenas quando necessário e com capacidade de pagamento",
-       "Parcelar tudo em muitas vezes",
+       "Usar só quando dá pra pagar",
+       "Parcelar tudo em muitas vezes pra parcela ficar pequena",
        "Usar o limite máximo todo mês",
        "Ignorar os juros cobrados",
-       "A"
+       "A",
+       [
+        "Isso: crédito consciente é usar quando precisa e sabendo que a parcela cabe.",
+        "Parcela pequena em muitas vezes soma e aperta o orçamento.",
+        "Usar o limite todo mês é sinal de aperto.",
+        "Ignorar os juros é o caminho pra dívida crescer."
+       ]
       ],
       [
        "O que pode acontecer se você pagar apenas o mínimo da fatura do cartão?",
        "A dívida desaparece em 1 mês",
        "O saldo restante vira dívida com juros compostos altíssimos",
        "O banco perdoa o restante",
-       "O limite aumenta automaticamente",
-       "B"
+       "O limite do cartão aumenta automaticamente no mês seguinte",
+       "B",
+       [
+        "A dívida não some: o que falta pagar vai pro rotativo.",
+        "Isso: o que não foi pago entra no rotativo, com juros altíssimos.",
+        "O banco não perdoa: cobra juros sobre o restante.",
+        "O limite não aumenta. O que aumenta é a dívida."
+       ]
       ],
       [
        "Qual é a melhor forma de usar o cartão de crédito?",
@@ -1003,39 +1513,69 @@
        "Usar o rotativo sempre que precisar",
        "Pagar a fatura total todo mês",
        "Ignorar a data de vencimento",
-       "C"
+       "C",
+       [
+        "Parcelar tudo acumula parcelas e aperta os próximos meses.",
+        "O rotativo tem uma das taxas mais altas do país.",
+        "Isso: pagando a fatura inteira você usa o cartão sem pagar juros.",
+        "Atrasar gera multa e juros."
+       ]
       ],
       [
        "O que é o crédito rotativo?",
        "Um tipo de investimento",
-       "Uma linha de crédito com juros zero",
+       "Uma linha de crédito com juros zero pra quem paga em dia",
        "Um benefício de cashback",
-       "O saldo não pago da fatura que entra em juros compostos",
-       "D"
+       "O saldo da fatura não pago",
+       "D",
+       [
+        "Rotativo é dívida, não investimento.",
+        "O rotativo tem juros altíssimos, não zero.",
+        "Cashback devolve dinheiro. O rotativo cobra.",
+        "Isso: o que fica sem pagar da fatura vira rotativo e cresce com juros."
+       ]
       ],
       [
        "Qual dos hábitos abaixo indica uso consciente do crédito?",
-       "Planejar compras parceladas dentro do orçamento mensal",
+       "Parcelar dentro do orçamento",
        "Usar empréstimo pessoal para pagar dívidas de cartão",
        "Ter vários cartões com limites altos e usar todos",
        "Usar cheque especial como reserva de emergência",
-       "A"
+       "A",
+       [
+        "Isso: compra parcelada planejada, que cabe no orçamento, é uso consciente.",
+        "Trocar dívida cara por barata pode ajudar, mas é saída de emergência, não hábito.",
+        "Vários cartões usados no limite é sinal de aperto.",
+        "Cheque especial é caro demais pra ser reserva."
+       ]
       ],
       [
        "Por que o crédito pode ser útil quando bem usado?",
-       "Permite gastar mais do que ganha indefinidamente",
-       "Possibilita compras planejadas sem comprometer o caixa imediato",
+       "Permite gastar mais do que ganha, sem prazo pra acabar",
+       "Ajuda em compras planejadas",
        "Elimina a necessidade de poupar",
        "Aumenta a renda mensal",
-       "B"
+       "B",
+       [
+        "Gastar mais do que ganha por muito tempo vira bola de neve de dívidas.",
+        "Isso: bem usado, o crédito ajuda a comprar algo planejado e pagar aos poucos, sem juros altos.",
+        "Crédito não substitui poupar.",
+        "Crédito não aumenta renda: é dinheiro que você vai ter que devolver."
+       ]
       ],
       [
        "Qual sinal indica que o uso do crédito está fora de controle?",
        "Pagar a fatura total todo mês",
-       "Usar crédito apenas para emergências",
+       "Usar crédito apenas para emergências de verdade",
        "Comprometer mais de 30% da renda com parcelas de dívidas",
        "Ter um cartão de crédito ativo",
-       "C"
+       "C",
+       [
+        "Pagar a fatura toda é sinal de controle.",
+        "Usar só em emergência é cuidado, não descontrole.",
+        "Isso: quando as parcelas passam de 30% da renda, sobra pouco pro resto.",
+        "Ter cartão não é problema. O problema é o uso."
+       ]
       ]
      ]
     },
@@ -1070,26 +1610,44 @@
       [
        "O que é uma compra por impulso?",
        "Uma compra planejada há meses",
-       "Uma compra não planejada, feita no calor do momento",
+       "Uma compra não planejada",
        "Uma compra de mercado do mês",
-       "Uma compra à vista com desconto",
-       "B"
+       "Uma compra à vista com desconto que você já esperava",
+       "B",
+       [
+        "Compra planejada é o contrário de impulso.",
+        "Isso: compra por impulso é a que você decide na hora, sem ter planejado.",
+        "O mercado do mês é planejado.",
+        "Pagar à vista com desconto pode ser ótimo, se a compra foi planejada."
+       ]
       ],
       [
        "\"Só hoje\" e \"últimas unidades\" são exemplos de:",
        "Gatilhos pra apressar a compra",
-       "Informações obrigatórias por lei",
+       "Informações que a loja é obrigada a mostrar por lei",
        "Garantia de preço baixo",
        "Avisos do Banco Central",
-       "A"
+       "A",
+       [
+        "Isso: frases de pressa existem pra você comprar sem pensar.",
+        "Nenhuma lei obriga a loja a dizer isso. É técnica de venda.",
+        "Pressa não garante preço baixo.",
+        "O Banco Central não manda aviso de loja."
+       ]
       ],
       [
        "Como funciona a regra das 24 horas?",
        "Comprar tudo em até 24 horas",
-       "Devolver o produto em 24 horas",
-       "Esperar um dia antes de uma compra não planejada",
+       "Devolver o produto em até 24 horas se arrepender",
+       "Esperar um dia antes de comprar",
        "Pagar a fatura em 24 horas",
-       "C"
+       "C",
+       [
+        "É o contrário: a regra pede pra esperar, não pra correr.",
+        "Devolver é outro assunto. A regra é esperar antes de comprar.",
+        "Isso: esperando um dia, a vontade passa ou você confirma que precisa mesmo.",
+        "Não tem a ver com fatura."
+       ]
       ],
       [
        "Quanto custa no total uma compra de 10 × R$ 39,90?",
@@ -1097,7 +1655,13 @@
        "R$ 99,90",
        "R$ 299",
        "R$ 399",
-       "D"
+       "D",
+       [
+        "R$ 39,90 é uma parcela só.",
+        "R$ 99,90 não bate: são 10 parcelas de R$ 39,90.",
+        "R$ 299 é pouco: 10 × 39,90 = 399.",
+        "Isso: 10 × R$ 39,90 = R$ 399."
+       ]
       ],
       [
        "TV a R$ 1.000 à vista ou 12 × R$ 99. Quanto o parcelado sai mais caro?",
@@ -1105,7 +1669,13 @@
        "R$ 99",
        "R$ 12",
        "Sai igual",
-       "A"
+       "A",
+       [
+        "Isso: 12 × 99 = R$ 1.188. São R$ 188 a mais que à vista.",
+        "R$ 99 é uma parcela, não a diferença.",
+        "R$ 12 é o número de parcelas.",
+        "Não sai igual: 12 × 99 = 1.188."
+       ]
       ],
       [
        "Ganhando R$ 10 por hora, um fone de R$ 200 custa quantas horas de trabalho?",
@@ -1113,15 +1683,27 @@
        "10 horas",
        "20 horas",
        "200 horas",
-       "C"
+       "C",
+       [
+        "2 horas dariam R$ 20.",
+        "10 horas dariam R$ 100.",
+        "Isso: R$ 200 ÷ R$ 10 = 20 horas de trabalho.",
+        "200 horas dariam R$ 2.000."
+       ]
       ],
       [
        "Por que o frete grátis acima de R$ 100 é um gatilho?",
        "Porque o frete é sempre caro",
-       "Porque faz você pôr mais coisa no carrinho pra ganhar o frete",
-       "Porque é proibido",
+       "Faz você encher o carrinho",
+       "Porque frete grátis é proibido pelo Código do Consumidor",
        "Porque o produto fica melhor",
-       "B"
+       "B",
+       [
+        "Frete nem sempre é caro. O truque é outro.",
+        "Isso: pra não pagar frete, você coloca mais coisa e gasta mais do que ia.",
+        "Frete grátis não é proibido.",
+        "O produto continua o mesmo."
+       ]
       ],
       [
        "Três parcelas de R$ 40, R$ 60 e R$ 80 somam quanto por mês?",
@@ -1129,23 +1711,41 @@
        "R$ 100",
        "R$ 140",
        "R$ 180",
-       "D"
+       "D",
+       [
+        "R$ 80 é só a maior parcela.",
+        "R$ 100 é só a soma de duas.",
+        "R$ 140 também é a soma de só duas parcelas (60 + 80).",
+        "Isso: 40 + 60 + 80 = R$ 180 por mês."
+       ]
       ],
       [
        "Quando parcelar pode fazer sentido?",
        "Sem juros, algo necessário e com parcela que cabe no orçamento",
-       "Sempre que a parcela for pequena",
+       "Sempre que a parcela for pequena e couber no mês",
        "Quando tiver juros altos",
        "Pra comprar por impulso",
-       "A"
+       "A",
+       [
+        "Isso: sem juros, necessário e com parcela que cabe, parcelar pode ajudar.",
+        "Parcela pequena hoje soma com as outras amanhã. Precisa ser necessário e sem juros.",
+        "Com juros altos, você paga bem mais caro.",
+        "Parcelar impulso é dívida pra algo que você nem precisava."
+       ]
       ],
       [
        "Antes de parcelar, o que vale perguntar na loja?",
        "Se tem desconto à vista",
-       "Se pode parcelar em mais vezes",
+       "Se dá pra parcelar em mais vezes sem juros no cartão",
        "Se aceita cheque especial",
        "Se tem frete pago",
-       "A"
+       "A",
+       [
+        "Isso: muita loja dá desconto pra pagar à vista.",
+        "Mais parcelas não deixam a compra mais barata.",
+        "Cheque especial é crédito caro.",
+        "Frete pago só aumenta o custo."
+       ]
       ]
      ]
     },
@@ -1181,73 +1781,127 @@
        "Qual é o primeiro sinal do golpe do falso parente?",
        "Uma ligação do número antigo do parente",
        "Uma visita em casa",
-       "Uma mensagem de número novo dizendo ser alguém conhecido",
+       "Mensagem de número novo dizendo ser parente",
        "Um e-mail do banco",
-       "C"
+       "C",
+       [
+        "Ligação do número antigo é como você confirma que é mesmo o parente.",
+        "Visita em casa não é como esse golpe começa.",
+        "Isso: o golpe começa com \"troquei de número\" e uma foto do parente.",
+        "Esse golpe acontece por mensagem, não e-mail do banco."
+       ]
       ],
       [
        "Por que o golpista sempre diz que é urgente?",
        "Pra você não ter tempo de conferir",
-       "Porque o PIX só funciona rápido",
+       "Porque o PIX só funciona rápido e depois expira",
        "Porque o banco exige",
        "Pra pagar menos taxa",
-       "A"
+       "A",
+       [
+        "Isso: com pressa, você não liga pra confirmar.",
+        "O PIX não expira. A pressa é só pra você não pensar.",
+        "Banco não exige pressa.",
+        "PIX pra pessoa física não tem taxa."
+       ]
       ],
       [
        "Antes de fazer o PIX pedido por um número novo, o que fazer?",
        "Transferir metade do valor",
-       "Ligar para o número antigo ou fazer chamada de vídeo",
-       "Pedir o CPF da pessoa",
+       "Ligar pro número antigo",
+       "Pedir o CPF da pessoa pra conferir no banco",
        "Mandar um áudio",
-       "B"
+       "B",
+       [
+        "Metade do valor ainda vai pro golpista.",
+        "Isso: ligando pro número antigo ou por vídeo você confirma quem é.",
+        "O golpista pode inventar um CPF. Ligue pro número antigo.",
+        "Áudio não confirma quem está do outro lado."
+       ]
       ],
       [
        "O \"parente\" pede PIX pra conta de outra pessoa. Isso é:",
-       "Normal, pode ser de um amigo",
+       "Normal, pode ser a conta de um amigo que vai ajudar",
        "Exigência do banco",
        "Mais seguro",
        "Um sinal de alerta",
-       "D"
+       "D",
+       [
+        "Pode parecer normal, mas é uma desculpa clássica do golpista.",
+        "O banco não exige isso.",
+        "Conta de outra pessoa é menos seguro, não mais.",
+        "Isso: pedir PIX pra conta de terceiro é sinal de golpe."
+       ]
       ],
       [
        "Alguém liga dizendo ser do banco e pede um PIX de teste. O que fazer?",
        "Fazer um PIX pequeno pra testar",
        "Passar a senha pra ele mesmo fazer",
-       "Desligar, porque banco nunca pede PIX de teste",
+       "Desligar",
        "Fazer o PIX e pedir o comprovante",
-       "C"
+       "C",
+       [
+        "Mesmo pequeno, o PIX vai pro golpista.",
+        "Nunca passe a senha.",
+        "Isso: banco nunca pede PIX de teste. Desligue e ligue você pro número oficial.",
+        "Comprovante não te protege: o dinheiro já foi."
+       ]
       ],
       [
        "O que é engenharia social?",
        "Truque que usa emoção, pressa ou confiança pra enganar",
        "Curso de engenharia",
-       "Um tipo de investimento",
+       "Um tipo de investimento em empresas de engenharia",
        "Um aplicativo de banco",
-       "A"
+       "A",
+       [
+        "Isso: o golpista mexe com medo, pressa ou carinho pra você não pensar.",
+        "Não é curso: é o nome do truque de enganar pessoas.",
+        "Não é investimento: é técnica de golpe.",
+        "Não é aplicativo."
+       ]
       ],
       [
        "Caiu no golpe. Qual é a primeira coisa a fazer?",
-       "Esperar uma semana pra ver se devolvem",
+       "Esperar uma semana pra ver se o golpista devolve o dinheiro",
        "Apagar a conversa",
        "Mandar mensagem xingando o golpista",
-       "Avisar o banco na hora e pedir o MED",
-       "D"
+       "Avisar o banco e pedir o MED",
+       "D",
+       [
+        "Quanto mais demora, menor a chance de recuperar.",
+        "A conversa é prova: guarde.",
+        "Xingar não devolve o dinheiro. Avise o banco.",
+        "Isso: avisando rápido, o banco pode bloquear o dinheiro na conta do golpista pelo MED."
+       ]
       ],
       [
        "Pra que serve o MED?",
        "Pra aumentar o limite do PIX",
-       "Pra tentar bloquear e devolver o dinheiro do golpe",
+       "Tentar recuperar o dinheiro",
        "Pra mudar a senha do banco",
-       "Pra cancelar o celular",
-       "B"
+       "Pra cancelar o chip do celular depois do golpe",
+       "B",
+       [
+        "O MED não mexe em limite.",
+        "Isso: o MED é o mecanismo que tenta bloquear e devolver o PIX do golpe.",
+        "Trocar a senha é outra medida.",
+        "O MED não cancela celular."
+       ]
       ],
       [
        "O golpista diz que não pode atender ligação, só mensagem. Isso indica:",
        "Que ele está ocupado de verdade",
-       "Que o celular dele é novo",
-       "Um possível golpe, porque evita a confirmação",
+       "Que o celular dele é novo e ainda não tem ligação",
+       "Possível golpe",
        "Que é seguro transferir",
-       "C"
+       "C",
+       [
+        "Pode até parecer, mas é desculpa pra evitar que você ouça a voz.",
+        "Celular novo também faz ligação.",
+        "Isso: evitar ligação é fugir da confirmação.",
+        "Não dá pra saber se é seguro sem confirmar."
+       ]
       ],
       [
        "Recebeu print de um PIX \"agendado\" e um pedido de troco. O que fazer?",
@@ -1255,7 +1909,13 @@
        "Devolver o troco na hora",
        "Confiar no print",
        "Fazer outro PIX pra testar",
-       "A"
+       "A",
+       [
+        "Isso: print se falsifica fácil. Só o extrato do seu banco vale.",
+        "Antes de devolver troco, confirme se o dinheiro caiu.",
+        "Print não é prova: se faz em segundos.",
+        "Outro PIX só aumenta o prejuízo."
+       ]
       ]
      ]
     },
@@ -1291,81 +1951,141 @@
        "O que é phishing?",
        "Um tipo de investimento",
        "Página ou mensagem falsa que imita uma empresa pra roubar dados",
-       "Um aplicativo de banco",
+       "Um aplicativo de banco que pede seus dados",
        "Uma promoção de loja",
-       "B"
+       "B",
+       [
+        "Phishing não é investimento.",
+        "Isso: phishing imita banco ou loja pra roubar senha e dados.",
+        "Aplicativo de banco oficial não é phishing. O falso, sim.",
+        "Promoção de loja não é phishing (a não ser que seja falsa)."
+       ]
       ],
       [
        "Recebeu SMS: \"conta bloqueada, clique aqui\". O que fazer?",
        "Clicar e conferir",
        "Responder com seu CPF",
-       "Não clicar e abrir o aplicativo oficial do banco",
-       "Encaminhar pros amigos",
-       "C"
+       "Abrir o app oficial do banco",
+       "Encaminhar pros amigos pra eles conferirem também",
+       "C",
+       [
+        "Clicar pode levar pra página falsa.",
+        "Nunca mande CPF ou dados por SMS.",
+        "Isso: abra o app ou o site oficial digitando você mesmo.",
+        "Encaminhar espalha o golpe."
+       ]
       ],
       [
        "Qual destes é sinal de link falso?",
-       "Endereço com nome estranho, como banco-seguro.net",
+       "Nome estranho, como banco-seguro.net",
        "Link que você mesmo digitou",
-       "Site aberto pelo aplicativo oficial",
+       "Site aberto pelo aplicativo oficial do próprio banco",
        "Página sem nenhum pedido de dados",
-       "A"
+       "A",
+       [
+        "Isso: endereço parecido mas diferente do oficial é sinal de link falso.",
+        "Link que você digitou é o mais seguro.",
+        "Abrir pelo app oficial é seguro.",
+        "Página sem pedido de dados é menos arriscada."
+       ]
       ],
       [
        "Um tênis de R$ 600 sai por R$ 99 numa loja desconhecida. O mais provável é:",
        "Uma promoção comum",
        "Erro do sistema a seu favor",
        "Liquidação oficial da marca",
-       "Um golpe",
-       "D"
+       "Um golpe pra pegar seu dinheiro",
+       "D",
+       [
+        "Promoção comum não dá 85% de desconto.",
+        "Erro a favor é a isca: o golpista quer que você corra.",
+        "Liquidação oficial é no site oficial.",
+        "Isso: preço bom demais em loja desconhecida é sinal de golpe."
+       ]
       ],
       [
        "Como funciona o golpe do boleto falso?",
-       "O golpista troca os números e o dinheiro vai pra ele",
+       "O golpista troca os números do boleto",
        "O banco cobra duas vezes",
-       "O boleto vence mais cedo",
+       "O boleto vence mais cedo e você paga multa sem saber",
        "A empresa aumenta o valor",
-       "A"
+       "A",
+       [
+        "Isso: os números mudam e o dinheiro vai pra conta do golpista.",
+        "Cobrança dupla é outro problema.",
+        "A data não muda: muda quem recebe.",
+        "Não é a empresa: é o golpista."
+       ]
       ],
       [
        "Antes de pagar um boleto, o que conferir no aplicativo do banco?",
        "A cor do boleto",
-       "O nome do beneficiário e o valor",
+       "Quem recebe e o valor",
        "Só a data de vencimento",
-       "O tamanho do código de barras",
-       "B"
+       "O tamanho e a cor do código de barras",
+       "B",
+       [
+        "Cor não diz nada.",
+        "Isso: confira se quem recebe é a empresa certa e se o valor bate.",
+        "A data não mostra se o boleto é falso.",
+        "O código pode ter tamanho certo e ser falso."
+       ]
       ],
       [
        "Onde é mais seguro tirar a segunda via de um boleto?",
        "Em link recebido por WhatsApp",
        "Num site achado em anúncio",
-       "Com um desconhecido que ofereceu ajuda",
-       "No site ou aplicativo oficial da empresa",
-       "D"
+       "Com um desconhecido que ofereceu ajuda no WhatsApp",
+       "No site ou app oficial",
+       "D",
+       [
+        "Link no WhatsApp é como chega o boleto falso.",
+        "Anúncio pode levar a site falso.",
+        "Desconhecido oferecendo ajuda é golpe comum.",
+        "Isso: tire a segunda via no site ou app oficial, digitando você mesmo."
+       ]
       ],
       [
        "O que é o beneficiário de um pagamento?",
        "Quem paga a conta",
        "O banco de quem paga",
-       "Quem recebe o dinheiro",
+       "Quem recebe",
        "O governo",
-       "C"
+       "C",
+       [
+        "Quem paga é o pagador.",
+        "O banco de quem paga só faz a transferência.",
+        "Isso: beneficiário é quem recebe o dinheiro.",
+        "Nem sempre é o governo."
+       ]
       ],
       [
        "Antes de confirmar um PIX por QR Code, o que fazer?",
-       "Ler o nome de quem vai receber",
+       "Ler o nome de quem recebe",
        "Aumentar o valor",
        "Tirar print do QR Code",
-       "Nada, QR Code é sempre seguro",
-       "A"
+       "Nada, QR Code do caixa é sempre seguro",
+       "A",
+       [
+        "Isso: o app mostra quem vai receber. Confira antes de confirmar.",
+        "Aumentar o valor não faz sentido.",
+        "Print não protege.",
+        "QR Code pode ser trocado por um falso."
+       ]
       ],
       [
        "Mensagens de golpe costumam usar:",
        "Linguagem calma e sem prazo",
        "Ameaça, prêmio ou prazo curto",
        "Só o site oficial",
-       "Contato pelo gerente que você conhece",
-       "B"
+       "Contato pelo gerente que você já conhece de nome",
+       "B",
+       [
+        "Golpe quer pressa, não calma.",
+        "Isso: ameaça, prêmio ou prazo curto são iscas pra você agir sem pensar.",
+        "Golpe usa site falso, não o oficial.",
+        "Golpista pode usar o nome do gerente, mas o normal é ameaça e prazo curto."
+       ]
       ]
      ]
     },
@@ -1408,71 +2128,125 @@
        "Sua data de nascimento",
        "O nome do seu cachorro",
        "MeuGato-Come3Racoes!",
-       "D"
+       "D",
+       [
+        "123456 é das primeiras que um golpista testa.",
+        "Data de nascimento é fácil de achar nas redes.",
+        "Nome do pet aparece em fotos e posts.",
+        "Isso: frase longa com letras, número e símbolo é forte e fácil de lembrar."
+       ]
       ],
       [
        "Por que usar uma senha diferente pra cada serviço?",
        "Porque se uma vazar, as outras contas continuam protegidas",
        "Porque o banco cobra taxa",
-       "Porque é mais fácil de lembrar",
+       "Porque é mais fácil de lembrar uma senha pra cada site",
        "Porque senha repetida expira",
-       "A"
+       "A",
+       [
+        "Isso: com senhas diferentes, um vazamento não abre as outras contas.",
+        "Banco não cobra taxa por senha.",
+        "Diferentes são mais difíceis de lembrar, por isso existe o gerenciador.",
+        "Senha não expira por ser repetida."
+       ]
       ],
       [
        "O que a verificação em duas etapas faz?",
-       "Troca sua senha todo dia",
-       "Pede um código além da senha pra entrar",
+       "Troca a sua senha automaticamente todo dia",
+       "Pede um código além da senha",
        "Bloqueia o celular",
        "Aumenta o limite do cartão",
-       "B"
+       "B",
+       [
+        "Ela não troca a senha.",
+        "Isso: além da senha, pede um código, então só a senha não basta pro golpista.",
+        "Ela não bloqueia o celular.",
+        "Não tem a ver com limite."
+       ]
       ],
       [
        "Alguém pede o código de 6 dígitos que chegou por SMS. O que fazer?",
        "Passar, se a pessoa for educada",
-       "Passar só metade",
+       "Passar só metade do código",
        "Nunca passar pra ninguém",
        "Passar se disser que é do banco",
-       "C"
+       "C",
+       [
+        "Educação não é prova de nada.",
+        "Metade do código já ajuda o golpista.",
+        "Isso: esse código é a chave da conta. Não passe pra ninguém.",
+        "Banco nunca pede esse código."
+       ]
       ],
       [
        "Por que a senha do e-mail é tão importante?",
        "Porque o e-mail guarda fotos",
        "Porque o e-mail é pago",
-       "Porque o banco usa o e-mail pra investir",
-       "Porque com ela dá pra trocar a senha de outros serviços",
-       "D"
+       "Porque o banco usa o e-mail pra investir o seu dinheiro",
+       "Com ela dá pra trocar outras senhas",
+       "D",
+       [
+        "Fotos importam, mas o risco maior é outro.",
+        "A maioria dos e-mails é grátis.",
+        "Banco não investe pelo e-mail.",
+        "Isso: com o seu e-mail, alguém pode pedir \"esqueci a senha\" em todos os outros serviços."
+       ]
       ],
       [
        "Banco pede sua senha por telefone. Isso é:",
        "Golpe, banco nunca pede senha",
-       "Normal, pra atualizar o cadastro",
+       "Normal, pra atualizar o cadastro do cliente",
        "Obrigatório uma vez por ano",
        "Seguro, se a ligação for gravada",
-       "A"
+       "A",
+       [
+        "Isso: banco nunca pede senha. Desligue.",
+        "Atualizar cadastro não precisa de senha.",
+        "Não existe obrigação anual de passar senha.",
+        "Gravar a ligação não protege sua senha."
+       ]
       ],
       [
        "O que pode acontecer se você postar a foto do seu documento?",
        "Nada, documento é público",
        "Abrirem contas ou pegarem empréstimo no seu nome",
-       "Seu CPF ficar mais forte",
+       "Seu CPF ficar mais forte e confiável",
        "O documento ser renovado",
-       "B"
+       "B",
+       [
+        "Documento tem dados que golpistas usam.",
+        "Isso: com a foto do documento, golpistas tentam abrir contas e pegar crédito no seu nome.",
+        "Não existe CPF mais forte.",
+        "Postar não renova documento."
+       ]
       ],
       [
        "Qual é o risco de entrar no banco pelo Wi-Fi do shopping?",
-       "A bateria acaba mais rápido",
+       "A bateria acaba mais rápido no Wi-Fi público",
        "O banco bloqueia a conta",
-       "A rede pode ser usada pra espionar seus dados",
+       "Espionarem seus dados",
        "Nenhum risco",
-       "C"
+       "C",
+       [
+        "Bateria não é o problema.",
+        "O banco não bloqueia por isso.",
+        "Isso: em rede aberta alguém pode tentar ver o que passa nela.",
+        "Tem risco, sim. Prefira os dados móveis."
+       ]
       ],
       [
        "A verificação em duas etapas no WhatsApp protege contra:",
        "Mensagens de spam",
        "Falta de internet",
        "Mensagens apagadas",
-       "Clonagem da conta",
-       "D"
+       "Clonagem",
+       "D",
+       [
+        "Spam continua chegando.",
+        "Não tem a ver com internet.",
+        "Não recupera mensagens apagadas.",
+        "Isso: com o PIN, o golpista não consegue ativar seu WhatsApp em outro celular."
+       ]
       ],
       [
        "Pra que serve um gerenciador de senhas?",
@@ -1480,7 +2254,13 @@
        "Pra compartilhar senhas com amigos",
        "Pra deixar todas as senhas iguais",
        "Pra desativar a verificação em duas etapas",
-       "A"
+       "A",
+       [
+        "Isso: o gerenciador guarda senhas fortes e diferentes, e você só lembra uma.",
+        "Não é pra compartilhar.",
+        "É o contrário: pra cada serviço ter a sua.",
+        "Ele não desativa a verificação."
+       ]
       ]
      ]
     }
@@ -1521,11 +2301,17 @@
      "questoes": [
       [
        "O que significa poupar dinheiro?",
-       "Reservar parte da renda antes de gastar",
+       "Guardar parte da renda antes de gastar",
        "Gastar tudo no final do mês",
        "Pedir empréstimo no banco",
-       "Investir na bolsa de valores",
-       "A"
+       "Investir tudo na bolsa de valores assim que o salário cai",
+       "A",
+       [
+        "Isso: poupar é separar uma parte da renda pra você mesmo antes de gastar o resto.",
+        "Gastar tudo é o contrário de poupar.",
+        "Empréstimo é dívida, não poupança.",
+        "Investir pode vir depois, mas poupar é primeiro guardar uma parte."
+       ]
       ],
       [
        "Segundo a regra sugerida na lição, qual percentual mínimo da renda deve ser poupado?",
@@ -1533,7 +2319,13 @@
        "10%",
        "5%",
        "50%",
-       "B"
+       "B",
+       [
+        "1% é muito pouco pra fazer diferença.",
+        "Isso: a lição sugere guardar pelo menos 10% da renda.",
+        "5% é um bom começo, mas o mínimo sugerido é 10%.",
+        "50% seria ótimo, mas não é o mínimo sugerido."
+       ]
       ],
       [
        "Qual é o momento ideal para separar o dinheiro da poupança?",
@@ -1541,63 +2333,111 @@
        "Apenas quando tiver uma promoção no trabalho",
        "Assim que receber a renda",
        "Depois de pagar todas as contas de lazer",
-       "C"
+       "C",
+       [
+        "Esperar sobrar quase nunca dá certo: o dinheiro acaba antes.",
+        "Esperar promoção adia o hábito.",
+        "Isso: separe assim que receber, antes de gastar com o resto.",
+        "Lazer vem depois de você se pagar primeiro."
+       ]
       ],
       [
        "Para que serve a poupança?",
-       "Para gastar em viagens luxuosas",
+       "Para gastar em viagens luxuosas sem precisar parcelar",
        "Evitar pagar impostos",
        "Pagar dívidas do cartão de crédito",
-       "Criar reserva para emergências e futuros investimentos",
-       "D"
+       "Reserva e investimentos futuros",
+       "D",
+       [
+        "Pode até financiar uma viagem planejada, mas a base é segurança.",
+        "Poupar não serve pra fugir de imposto.",
+        "Pagar dívida é importante, mas a poupança é pra criar reserva e futuro.",
+        "Isso: poupar cria a reserva de emergência e o dinheiro pra investir."
+       ]
       ],
       [
        "Por que poupar é difícil para muitas pessoas?",
-       "Porque os desejos imediatos competem com objetivos futuros",
+       "Desejos de hoje competem com o futuro",
        "Porque a renda nunca é suficiente",
-       "Porque os bancos cobram taxa para poupar",
+       "Porque os bancos cobram taxa de quem quer guardar dinheiro",
        "Porque poupar não traz nenhum benefício",
-       "A"
+       "A",
+       [
+        "Isso: a vontade de gastar agora disputa com o que você quer lá na frente.",
+        "Mesmo com pouco dá pra guardar um pouco. O desafio maior é o hábito.",
+        "Guardar dinheiro não tem taxa na maioria das contas.",
+        "Poupar traz segurança e liberdade."
+       ]
       ],
       [
        "Qual hábito ajuda mais a poupar consistentemente?",
        "Esperar sobrar dinheiro no fim do mês",
-       "Automatizar a transferência para a poupança ao receber",
+       "Transferir automático ao receber",
        "Cortar todos os gastos com alimentação",
        "Trabalhar mais horas extras",
-       "B"
+       "B",
+       [
+        "Esperar sobrar quase nunca funciona.",
+        "Isso: com a transferência automática, você não precisa lembrar nem decidir todo mês.",
+        "Cortar comida é cortar necessidade: não é o caminho.",
+        "Mais renda ajuda, mas sem hábito ela também é gasta."
+       ]
       ],
       [
        "O que a poupança permite no futuro?",
        "Evitar trabalhar",
-       "Gastar mais no presente",
-       "Fazer investimentos e realizar objetivos financeiros",
+       "Gastar mais no presente sem se preocupar com o depois",
+       "Investir e realizar objetivos",
        "Ter acesso a mais crédito",
-       "C"
+       "C",
+       [
+        "Poupar não substitui o trabalho, mas dá liberdade.",
+        "Poupar é gastar menos agora pra ter depois.",
+        "Isso: com dinheiro guardado você investe e realiza seus objetivos.",
+        "Poupar não é pra pegar mais crédito."
+       ]
       ],
       [
        "Guardar dinheiro sem objetivo definido é:",
        "Inútil",
        "Proibido pelo Banco Central",
-       "Suficiente para qualquer situação",
+       "Suficiente para qualquer situação que aparecer",
        "Melhor que nada, mas metas ajudam a manter o hábito",
-       "D"
+       "D",
+       [
+        "Não é inútil: qualquer dinheiro guardado protege.",
+        "Nenhuma regra proíbe guardar dinheiro.",
+        "Sem meta, é fácil gastar o que foi guardado.",
+        "Isso: guardar sem meta já ajuda, mas com objetivo fica mais fácil manter."
+       ]
       ],
       [
        "Qual é o principal inimigo da poupança?",
-       "O consumo impulsivo e sem planejamento",
+       "O consumo por impulso",
        "A inflação",
        "Os impostos",
-       "O salário baixo",
-       "A"
+       "O salário baixo que não deixa sobrar nada no fim do mês",
+       "A",
+       [
+        "Isso: compra sem planejamento é o que mais tira dinheiro da poupança.",
+        "A inflação atrapalha, mas o maior inimigo é gastar sem pensar.",
+        "Impostos pesam, mas não são o maior inimigo.",
+        "Mesmo com salário baixo dá pra guardar um pouco. O impulso atrapalha mais."
+       ]
       ],
       [
        "Pessoas que poupam regularmente tendem a:",
        "Ficar ricas instantaneamente",
-       "Ter mais segurança financeira ao longo do tempo",
-       "Nunca conseguir comprar o que querem",
+       "Ter mais segurança com o tempo",
+       "Nunca conseguir comprar o que querem por guardar demais",
        "Perder dinheiro para a inflação",
-       "B"
+       "B",
+       [
+        "Poupar não deixa rico do dia pra noite.",
+        "Isso: quem poupa sempre fica mais protegido de imprevistos.",
+        "Poupar ajuda a comprar o que quer, com planejamento.",
+        "Aplicando bem, o dinheiro rende mais que a inflação."
+       ]
       ]
      ]
     },
@@ -1635,39 +2475,69 @@
        "O valor da inflação anual",
        "Uma taxa cobrada pelo governo",
        "O custo do dinheiro no tempo",
-       "D"
+       "D",
+       [
+        "Juros não são desconto, são custo.",
+        "A inflação é outra coisa: é o aumento dos preços.",
+        "Juros vêm de quem empresta, não do governo.",
+        "Isso: juros são o preço de usar dinheiro por um tempo."
+       ]
       ],
       [
        "Quando você guarda dinheiro em uma aplicação financeira, os juros representam:",
-       "Uma remuneração pelo dinheiro emprestado ao banco",
-       "Uma taxa que você paga ao banco",
+       "O pagamento que o banco te faz",
+       "Uma taxa que você paga ao banco por guardar o dinheiro lá",
        "Uma multa por não gastar",
        "O custo do seguro do dinheiro",
-       "A"
+       "A",
+       [
+        "Isso: aplicando, você empresta ao banco, e ele te paga juros por isso.",
+        "Aplicando, é você quem recebe os juros.",
+        "Não existe multa por guardar dinheiro.",
+        "Não é seguro: é o pagamento pelo seu dinheiro emprestado."
+       ]
       ],
       [
        "Quando você pede dinheiro emprestado, os juros representam:",
        "Um presente do banco",
-       "O custo que você paga pelo uso do dinheiro alheio",
-       "Uma recompensa por ser bom pagador",
+       "O custo de usar dinheiro alheio",
+       "Uma recompensa que o banco paga por você ser bom pagador",
        "Um imposto federal",
-       "B"
+       "B",
+       [
+        "Banco não dá presente: empréstimo custa.",
+        "Isso: os juros são o preço que você paga por usar o dinheiro do banco.",
+        "Recompensa seria receber. No empréstimo você paga.",
+        "Juros não são imposto."
+       ]
       ],
       [
        "Como a taxa de juros é normalmente expressa?",
        "Em quilos",
        "Em anos de prazo",
-       "Em porcentagem ao mês ou ao ano",
-       "Em unidades de moeda",
-       "C"
+       "Em % ao mês ou ao ano",
+       "Em reais por cada mil emprestados",
+       "C",
+       [
+        "Juros não se medem em peso.",
+        "Prazo é outra informação do contrato.",
+        "Isso: a taxa aparece em porcentagem, por mês ou por ano.",
+        "Juros aparecem como porcentagem do valor."
+       ]
       ],
       [
        "Uma taxa de 2% ao mês significa que:",
        "Você paga 2 reais fixos por mês",
        "Você ganha 2% de desconto",
-       "O banco desconta 2% do seu salário",
-       "A cada mês, 2% do valor devido é cobrado como juros",
-       "D"
+       "O banco desconta 2% do seu salário todo mês",
+       "Cobra 2% do saldo por mês",
+       "D",
+       [
+        "Não é valor fixo em reais: é porcentagem do que se deve.",
+        "Juros não são desconto.",
+        "Não sai do salário: entra sobre a dívida.",
+        "Isso: todo mês, 2% do que você deve entram como juros."
+       ]
       ],
       [
        "Qual dos casos abaixo envolve pagamento de juros?",
@@ -1675,31 +2545,55 @@
        "Fazer um saque no caixa eletrônico",
        "Comprar à vista no supermercado",
        "Receber o salário",
-       "A"
+       "A",
+       [
+        "Isso: o acréscimo no parcelamento são os juros.",
+        "Sacar seu dinheiro não tem juros.",
+        "À vista não tem juros.",
+        "Salário é renda, sem juros."
+       ]
       ],
       [
        "Qual dos casos abaixo envolve recebimento de juros?",
-       "Pagar a fatura do cartão atrasada",
-       "Ter dinheiro rendendo no Tesouro Selic",
+       "Pagar a fatura do cartão atrasada com multa",
+       "Dinheiro no Tesouro Selic",
        "Usar o cheque especial",
        "Parcelar uma dívida",
-       "B"
+       "B",
+       [
+        "Atrasado, você paga juros.",
+        "Isso: no Tesouro Selic você empresta ao governo e recebe juros.",
+        "No cheque especial você paga juros.",
+        "Parcelar dívida é pagar juros."
+       ]
       ],
       [
        "Juros altos em uma dívida significam:",
-       "Que você vai pagar menos no total",
+       "Que você vai pagar menos no total no fim",
        "Que o banco está te ajudando",
-       "Que o valor da dívida cresce mais rapidamente",
+       "A dívida cresce mais rápido",
        "Que o prazo é menor",
-       "C"
+       "C",
+       [
+        "Juros altos fazem você pagar mais.",
+        "Juros altos não ajudam quem deve.",
+        "Isso: quanto maior a taxa, mais rápido a dívida aumenta.",
+        "Juros altos não encurtam prazo."
+       ]
       ],
       [
        "Por que entender juros é importante?",
-       "Para trabalhar em banco",
+       "Para conseguir trabalhar num banco ou numa corretora",
        "Para negociar o salário",
        "Para calcular o IR",
-       "Para tomar decisões melhores sobre empréstimos e investimentos",
-       "D"
+       "Pra decidir melhor",
+       "D",
+       [
+        "Não precisa trabalhar em banco: juros afetam a vida de todo mundo.",
+        "Negociar salário é outro assunto.",
+        "Imposto de renda é outro assunto.",
+        "Isso: entendendo juros, você escolhe melhor quando pegar crédito e onde investir."
+       ]
       ],
       [
        "Taxa de juros de 12% ao ano equivale aproximadamente a quanto ao mês?",
@@ -1707,7 +2601,13 @@
        "6%",
        "12%",
        "0,1%",
-       "A"
+       "A",
+       [
+        "Isso: 12% ao ano dá mais ou menos 1% ao mês.",
+        "6% ao mês daria mais de 100% ao ano.",
+        "12% ao mês é o valor do ano todo num mês só.",
+        "0,1% ao mês daria pouco mais de 1% ao ano."
+       ]
       ]
      ]
     },
@@ -1741,43 +2641,73 @@
      "questoes": [
       [
        "Nos juros simples, os juros incidem sobre:",
-       "Sempre o valor inicial da dívida ou investimento",
-       "O valor acumulado com juros anteriores",
+       "O valor inicial",
+       "O valor acumulado, contando os juros dos meses anteriores",
        "O valor final do contrato",
        "A inflação do período",
-       "A"
+       "A",
+       [
+        "Isso: no juros simples a base é sempre o valor inicial.",
+        "Somar os juros anteriores é o juros composto.",
+        "O valor final não é a base.",
+        "Inflação é outra coisa."
+       ]
       ],
       [
        "Nos juros compostos, os juros incidem sobre:",
        "Sempre o valor inicial",
-       "O valor acumulado, incluindo juros anteriores",
-       "Apenas a primeira parcela",
+       "O valor acumulado",
+       "Apenas a primeira parcela, e depois param de contar",
        "O salário mínimo",
-       "B"
+       "B",
+       [
+        "Sempre o inicial é juros simples.",
+        "Isso: no composto, os juros de antes entram na base e também rendem.",
+        "Os juros continuam em todos os meses.",
+        "Salário mínimo não tem nada a ver."
+       ]
       ],
       [
        "O que significa \"juros sobre juros\"?",
        "Pagar duas taxas diferentes ao mesmo tempo",
        "Um benefício concedido pelo banco",
-       "Os juros de um período se somam ao principal e geram novos juros",
+       "Juros que geram novos juros",
        "Uma forma de reduzir a dívida",
-       "C"
+       "C",
+       [
+        "Não são duas taxas: é a mesma taxa sobre um valor maior.",
+        "Pode ser bom (investindo) ou ruim (devendo). Não é benefício do banco.",
+        "Isso: os juros entram no saldo e no mês seguinte também rendem juros.",
+        "Na dívida, juros sobre juros fazem crescer, não diminuir."
+       ]
       ],
       [
        "Qual tipo de juros faz uma dívida crescer mais rapidamente?",
        "Juros simples",
-       "Juros negativos",
+       "Juros negativos que o banco cobra de quem tem muito dinheiro",
        "Juros fixos",
        "Juros compostos",
-       "D"
+       "D",
+       [
+        "Simples cresce em linha reta, mais devagar.",
+        "Juros negativos não fazem a dívida crescer.",
+        "Fixo diz que a taxa não muda, não como ela é calculada.",
+        "Isso: juros compostos aceleram o crescimento da dívida."
+       ]
       ],
       [
        "Qual tipo de juros é mais comum no mercado financeiro brasileiro?",
        "Juros compostos",
-       "Juros simples",
+       "Juros simples, que são mais fáceis de calcular",
        "Juros zero",
        "Juros anuais fixos",
-       "A"
+       "A",
+       [
+        "Isso: no Brasil quase tudo usa juros compostos.",
+        "Mais fácil de calcular não quer dizer mais usado.",
+        "Juros zero é exceção.",
+        "Anual fixo não é tipo de cálculo."
+       ]
       ],
       [
        "Se você investe R$1.000 a juros compostos de 1% ao mês, após 2 meses você terá aproximadamente:",
@@ -1785,23 +2715,41 @@
        "R$1.020,10",
        "R$1.020",
        "R$1.100",
-       "B"
+       "B",
+       [
+        "R$ 1.010 seria só 1 mês.",
+        "Isso: 1.000 × 1,01 = 1.010, e 1.010 × 1,01 = 1.020,10.",
+        "R$ 1.020 seria juros simples.",
+        "R$ 1.100 seria 10% no total."
+       ]
       ],
       [
        "Por que dívidas com juros compostos são perigosas?",
        "Porque o banco pode cancelá-las",
        "Porque têm prazo muito curto",
        "Porque crescem exponencialmente e ficam difíceis de pagar",
-       "Porque reduzem o score de crédito",
-       "C"
+       "Porque reduzem o score de crédito na mesma hora",
+       "C",
+       [
+        "O perigo não é o cancelamento.",
+        "O prazo não é o problema.",
+        "Isso: a dívida acelera, e quanto mais demora, mais difícil fica.",
+        "O score cai com atraso, mas o perigo é a dívida crescer."
+       ]
       ],
       [
        "Os juros compostos a favor do investidor são:",
        "Prejudiciais sempre",
-       "Iguais aos juros simples",
+       "Iguais aos juros simples quando o prazo é longo",
        "Ilegais no Brasil",
-       "Benéficos, pois fazem o dinheiro crescer mais rápido",
-       "D"
+       "Benéficos",
+       "D",
+       [
+        "Pra quem investe, os juros compostos ajudam.",
+        "No longo prazo a diferença pro simples fica enorme.",
+        "São legais e usados em todo o mercado.",
+        "Isso: o dinheiro rende sobre o que já rendeu."
+       ]
       ],
       [
        "Qual é a fórmula dos juros compostos?",
@@ -1809,15 +2757,27 @@
        "M = P + (P x i x t)",
        "M = P / (1 + i)",
        "M = P x i / t",
-       "A"
+       "A",
+       [
+        "Isso: montante = principal × (1 + taxa) elevado ao tempo.",
+        "Essa é a fórmula dos juros simples.",
+        "Isso seria descontar um período, não juntar juros.",
+        "Essa fórmula não existe nos juros."
+       ]
       ],
       [
        "Por que os juros compostos favorecem quem começa a investir cedo?",
        "Porque o banco dá bônus pra quem é jovem",
-       "Porque o rendimento de cada mês também passa a render, e o tempo multiplica esse efeito",
+       "Porque o tempo faz o rendimento render",
        "Porque juros compostos só valem pra quem tem menos de 30 anos",
        "Porque quem começa cedo não paga imposto",
-       "B"
+       "B",
+       [
+        "Banco não dá bônus por idade.",
+        "Isso: quanto mais tempo, mais os juros rendem sobre juros.",
+        "Valem pra qualquer idade. Começar cedo dá mais tempo.",
+        "Imposto não depende de idade."
+       ]
       ]
      ]
     },
@@ -1851,27 +2811,45 @@
      "questoes": [
       [
        "Qual destas é uma meta bem definida?",
-       "Quero ter mais dinheiro",
+       "Quero ter mais dinheiro guardado no futuro",
        "Juntar R$ 1.200 até dezembro pra uma bicicleta",
        "Um dia vou viajar",
        "Quero gastar menos",
-       "B"
+       "B",
+       [
+        "Sem valor e prazo, não dá pra saber se você chegou lá.",
+        "Isso: tem valor, prazo e motivo.",
+        "\"Um dia\" não tem prazo.",
+        "\"Gastar menos\" não diz quanto nem quando."
+       ]
       ],
       [
        "Na meta SMART, o que significa o \"M\" de mensurável?",
        "Que a meta tem um número que dá pra medir",
-       "Que a meta é mensal",
+       "Que a meta é mensal, renovada todo mês",
        "Que a meta é muito grande",
        "Que a meta é de outra pessoa",
-       "A"
+       "A",
+       [
+        "Isso: mensurável é ter um número pra saber se chegou lá.",
+        "Mensurável não é mensal.",
+        "Grande ou pequena, precisa ter número.",
+        "A meta é sua."
+       ]
       ],
       [
        "Na meta SMART, o que significa o \"T\" de temporal?",
        "Que a meta é difícil",
        "Que a meta é em grupo",
-       "Que a meta tem prazo",
-       "Que a meta é pra sempre",
-       "C"
+       "Que a meta tem um prazo",
+       "Que a meta é pra sempre e nunca termina",
+       "C",
+       [
+        "Temporal não é difícil.",
+        "Temporal não é em grupo.",
+        "Isso: temporal é ter data pra terminar.",
+        "Meta sem fim não é temporal."
+       ]
       ],
       [
        "Quanto guardar por mês pra juntar R$ 1.200 em 10 meses?",
@@ -1879,7 +2857,13 @@
        "R$ 1.200",
        "R$ 200",
        "R$ 120",
-       "D"
+       "D",
+       [
+        "R$ 12 por mês daria só R$ 120.",
+        "R$ 1.200 é o total.",
+        "R$ 200 por mês daria R$ 2.000.",
+        "Isso: 1.200 ÷ 10 = R$ 120 por mês."
+       ]
       ],
       [
        "Ganhando R$ 1.500 por mês, qual meta NÃO é alcançável?",
@@ -1887,15 +2871,27 @@
        "R$ 1.200 em 12 meses",
        "R$ 50.000 em 2 meses",
        "R$ 300 em 3 meses",
-       "C"
+       "C",
+       [
+        "R$ 100 por mês: dá.",
+        "R$ 100 por mês: dá.",
+        "Isso: R$ 25 mil por mês, muito mais que a renda.",
+        "R$ 100 por mês: dá."
+       ]
       ],
       [
        "Se o valor mensal da meta não cabe no orçamento, o que fazer?",
        "Pegar empréstimo",
-       "Aumentar o prazo ou reduzir o valor da meta",
+       "Mais prazo ou meta menor",
        "Desistir de vez",
-       "Usar a reserva de emergência",
-       "B"
+       "Usar a reserva de emergência para completar a meta",
+       "B",
+       [
+        "Empréstimo pra meta vira dívida.",
+        "Isso: ajuste o prazo ou o valor até caber.",
+        "Não precisa desistir: ajuste.",
+        "A reserva é pra emergência."
+       ]
       ],
       [
        "Juntar pra uma casa daqui a 15 anos é uma meta de:",
@@ -1903,31 +2899,55 @@
        "Médio prazo",
        "Prazo nenhum",
        "Longo prazo",
-       "D"
+       "D",
+       [
+        "Curto prazo é até 1 ano.",
+        "Médio prazo é de 1 a 5 anos.",
+        "Tem prazo, sim: 15 anos.",
+        "Isso: mais de 5 anos é longo prazo."
+       ]
       ],
       [
        "Qual deveria ser a primeira meta financeira de todo mundo?",
        "A reserva de emergência",
-       "Um carro novo",
+       "Um carro novo pra ir trabalhar com mais conforto",
        "Uma viagem internacional",
        "Investir em cripto",
-       "A"
+       "A",
+       [
+        "Isso: a reserva protege todas as outras metas.",
+        "Carro pode esperar. Reserva primeiro.",
+        "Viagem é desejo: depois da reserva.",
+        "Cripto é arriscado. Reserva primeiro."
+       ]
       ],
       [
        "Por que ter uma meta ajuda a economizar?",
        "Porque o banco dá desconto",
        "Porque dá direção e ajuda a dizer não pra compra por impulso",
        "Porque a renda aumenta",
-       "Porque elimina as contas fixas",
-       "B"
+       "Porque elimina as contas fixas do mês",
+       "B",
+       [
+        "Banco não dá desconto por meta.",
+        "Isso: com objetivo claro, é mais fácil dizer não pra compra por impulso.",
+        "A renda não muda.",
+        "Contas fixas continuam."
+       ]
       ],
       [
        "Você atrasou um mês na meta. O que fazer?",
        "Desistir da meta",
        "Apagar a meta do app",
-       "Ajustar o plano e continuar",
-       "Pegar o dinheiro emprestado",
-       "C"
+       "Ajustar e continuar",
+       "Pegar o dinheiro emprestado para recuperar o mês",
+       "C",
+       [
+        "Um atraso não é motivo pra desistir.",
+        "Apagar não resolve nada.",
+        "Isso: reveja o plano e siga em frente.",
+        "Empréstimo vira dívida com juros."
+       ]
       ]
      ]
     }
@@ -1968,43 +2988,73 @@
      "questoes": [
       [
        "O que caracteriza um investimento de renda fixa?",
-       "As regras do rendimento são combinadas na hora da aplicação",
+       "As regras do rendimento são combinadas no início",
        "O valor muda todo dia conforme o mercado",
        "Não tem nenhum risco em nenhuma hipótese",
        "Só pode ser feito por empresas",
-       "A"
+       "A",
+       [
+        "Isso: na renda fixa você sabe desde o começo como o dinheiro vai render.",
+        "Valor que muda todo dia conforme o mercado é renda variável.",
+        "Renda fixa tem menos risco, mas não é risco zero.",
+        "Qualquer pessoa pode investir em renda fixa."
+       ]
       ],
       [
        "Qual destes é um exemplo de renda variável?",
        "CDB",
-       "Tesouro Direto",
+       "Tesouro Direto prefixado",
        "Ações",
        "LCI",
-       "C"
+       "C",
+       [
+        "CDB é renda fixa: você empresta ao banco.",
+        "Tesouro Direto é renda fixa: você empresta ao governo.",
+        "Isso: o preço da ação sobe e desce todo dia.",
+        "LCI é renda fixa."
+       ]
       ],
       [
        "Quem compra uma ação passa a ser:",
        "Credor do governo",
-       "Sócio de um pedaço da empresa",
+       "Sócio da empresa",
        "Funcionário da empresa",
-       "Cliente do banco",
-       "B"
+       "Cliente do banco onde abriu a conta da corretora",
+       "B",
+       [
+        "Credor do governo é quem compra Tesouro.",
+        "Isso: cada ação é um pedacinho da empresa.",
+        "Comprar ação não te dá emprego lá.",
+        "Ser cliente da corretora não é o que define a ação."
+       ]
       ],
       [
        "Na renda fixa, ao aplicar num CDB, você está:",
        "Comprando um pedaço do banco",
        "Apostando no preço do dólar",
-       "Emprestando dinheiro ao banco em troca de juros",
-       "Pagando uma taxa pra guardar dinheiro",
-       "C"
+       "Emprestando ao banco",
+       "Pagando uma taxa ao banco pra guardar o seu dinheiro",
+       "C",
+       [
+        "Pedaço do banco seria comprar ação do banco.",
+        "CDB não tem a ver com dólar.",
+        "Isso: no CDB você empresta ao banco e ele te paga juros.",
+        "No CDB o banco paga você, não o contrário."
+       ]
       ],
       [
        "Qual afirmação sobre renda variável é verdadeira?",
-       "Sempre rende mais que a renda fixa",
+       "Sempre rende mais que a renda fixa no fim do ano",
        "Tem rendimento garantido pelo FGC",
        "Pode dar lucro ou prejuízo",
        "Não muda de valor",
-       "C"
+       "C",
+       [
+        "Nem sempre: tem ano que perde pra renda fixa.",
+        "O FGC não cobre renda variável.",
+        "Isso: o valor sobe e desce, então pode ganhar ou perder.",
+        "Muda, sim, e todo dia."
+       ]
       ],
       [
        "O que você deve ter montado antes de começar a investir?",
@@ -2012,7 +3062,13 @@
        "A reserva de emergência",
        "Uma empresa aberta",
        "Um cartão de crédito com limite alto",
-       "B"
+       "B",
+       [
+        "Carro quitado não é pré-requisito pra investir.",
+        "Isso: primeiro a reserva, depois investir com calma.",
+        "Não precisa ter empresa.",
+        "Cartão com limite alto não é proteção."
+       ]
       ],
       [
        "Até quanto o FGC devolve por pessoa em cada instituição?",
@@ -2020,15 +3076,27 @@
        "R$ 100 mil",
        "R$ 250 mil",
        "Não há limite",
-       "C"
+       "C",
+       [
+        "R$ 25 mil é bem menos que o limite, que hoje é R$ 250 mil.",
+        "R$ 100 mil é menos que o limite atual.",
+        "Isso: até R$ 250 mil por pessoa em cada instituição.",
+        "Há limite: R$ 250 mil."
+       ]
       ],
       [
        "Qual investimento NÃO tem a proteção do FGC?",
        "Ações",
-       "CDB",
+       "CDB de banco pequeno",
        "LCI",
        "LCA",
-       "A"
+       "A",
+       [
+        "Isso: ações são renda variável e não têm FGC.",
+        "CDB tem FGC, mesmo de banco pequeno.",
+        "LCI tem FGC.",
+        "LCA tem FGC."
+       ]
       ],
       [
        "R$ 1.000 num CDB a 10% ao ano viram cerca de quanto em um ano?",
@@ -2036,15 +3104,27 @@
        "R$ 1.100",
        "R$ 1.500",
        "R$ 2.000",
-       "B"
+       "B",
+       [
+        "R$ 1.010 seria só 1% ao ano.",
+        "Isso: 10% de R$ 1.000 = R$ 100, então R$ 1.100.",
+        "R$ 1.500 seria 50%.",
+        "R$ 2.000 seria dobrar."
+       ]
       ],
       [
        "Por que a renda fixa é considerada mais previsível?",
        "Porque o governo garante lucro em qualquer investimento",
        "Porque o valor dela nunca muda",
        "Porque ela é proibida de dar prejuízo por lei",
-       "Porque você sabe como o dinheiro vai render desde a aplicação",
-       "D"
+       "Você sabe as regras desde o início",
+       "D",
+       [
+        "O governo não garante lucro em todo investimento.",
+        "O valor da renda fixa pode variar se você vender antes.",
+        "Nenhuma lei proíbe prejuízo.",
+        "Isso: as regras do rendimento são combinadas na aplicação."
+       ]
       ]
      ]
     },
@@ -2079,66 +3159,114 @@
       [
        "Qual é a relação entre risco e retorno?",
        "Quanto maior o retorno prometido, menor o risco",
-       "Quanto maior o retorno prometido, maior o risco",
+       "Mais retorno, mais risco",
        "Não existe relação",
        "Só a renda fixa tem risco",
-       "B"
+       "B",
+       [
+        "É o contrário: retorno alto costuma vir com mais risco.",
+        "Isso: quem promete mais costuma oferecer mais risco.",
+        "Existe relação, sim: mais retorno, mais risco.",
+        "Renda variável tem mais risco que renda fixa."
+       ]
       ],
       [
        "Alguém promete 10% ao mês garantido. O que fazer?",
        "Investir tudo rápido",
-       "Pegar empréstimo pra investir mais",
-       "Desconfiar, porque nenhum investimento garante isso",
+       "Pegar empréstimo pra investir mais e aproveitar",
+       "Desconfiar",
        "Indicar pra família",
-       "C"
+       "C",
+       [
+        "Correr é o que o golpista quer.",
+        "Empréstimo em promessa de pirâmide dobra o prejuízo.",
+        "Isso: 10% ao mês garantido não existe. É sinal de pirâmide.",
+        "Indicar espalha o golpe pra família."
+       ]
       ],
       [
        "O que é volatilidade?",
        "A taxa cobrada pelo banco",
-       "O quanto o preço sobe e desce",
+       "O sobe e desce do preço",
        "O prazo de um investimento",
-       "A garantia do FGC",
-       "B"
+       "A garantia do FGC sobre o dinheiro aplicado",
+       "B",
+       [
+        "Taxa do banco é custo.",
+        "Isso: volatilidade é o quanto o preço balança.",
+        "Prazo é outra coisa.",
+        "FGC é garantia, não volatilidade."
+       ]
       ],
       [
        "Qual destes costuma ser o MAIS volátil?",
        "Tesouro Selic",
-       "CDB de liquidez diária",
+       "CDB de liquidez diária de banco médio",
        "Poupança",
        "Criptomoeda",
-       "D"
+       "D",
+       [
+        "Tesouro Selic quase não oscila.",
+        "CDB de liquidez diária quase não oscila.",
+        "Poupança não oscila.",
+        "Isso: cripto pode subir ou cair muito no mesmo dia."
+       ]
       ],
       [
        "Sua ação caiu 10% mas você não vendeu. O que é verdade?",
-       "A perda só se realiza se você vender nesse preço",
-       "Você já perdeu o dinheiro de forma definitiva",
+       "Só perde se vender a esse preço",
+       "Você já perdeu o dinheiro de forma definitiva, sem volta",
        "O FGC devolve a diferença",
        "O banco é obrigado a recomprar",
-       "A"
+       "A",
+       [
+        "Isso: enquanto não vende, a perda é só no papel e o preço pode voltar.",
+        "Não é definitivo: o preço pode voltar a subir.",
+        "FGC não cobre ações.",
+        "Ninguém é obrigado a recomprar."
+       ]
       ],
       [
        "Onde guardar o dinheiro de uma viagem daqui a 6 meses?",
-       "Em ações de uma empresa nova",
+       "Em ações de uma empresa nova que está crescendo",
        "Em criptomoeda",
        "Em renda fixa com liquidez",
        "Num imóvel",
-       "C"
+       "C",
+       [
+        "Ação nova pode cair bem quando você precisar.",
+        "Cripto oscila demais pra prazo curto.",
+        "Isso: prazo curto pede renda fixa que dá pra resgatar.",
+        "Imóvel demora pra vender."
+       ]
       ],
       [
        "Pra qual objetivo faz mais sentido ter uma parte em renda variável?",
        "Aposentadoria daqui a 20 anos",
-       "Conta de luz do mês que vem",
+       "Conta de luz do mês que vem, que já está programada",
        "Reserva de emergência",
        "Aluguel do próximo mês",
-       "A"
+       "A",
+       [
+        "Isso: com 20 anos, dá tempo de esperar as quedas.",
+        "Dinheiro do mês que vem não pode oscilar.",
+        "Reserva precisa estar disponível, sem oscilar.",
+        "Aluguel do mês que vem não pode oscilar."
+       ]
       ],
       [
        "Por que o longo prazo combina melhor com renda variável?",
        "Porque o imposto é zero",
-       "Porque há tempo de esperar as quedas passarem",
+       "Dá tempo de esperar as quedas",
        "Porque a ação para de oscilar",
-       "Porque o banco garante o lucro",
-       "B"
+       "Porque o banco garante o lucro no longo prazo",
+       "B",
+       [
+        "Imposto existe no longo prazo também.",
+        "Isso: com tempo, você não precisa vender numa queda.",
+        "A ação continua oscilando.",
+        "Ninguém garante lucro em renda variável."
+       ]
       ],
       [
        "Um investidor que prefere segurança e não aceita ver o dinheiro cair é:",
@@ -2146,15 +3274,27 @@
        "Moderado",
        "Especulador",
        "Conservador",
-       "D"
+       "D",
+       [
+        "Arrojado aceita mais risco.",
+        "Moderado aceita um pouco de risco.",
+        "Especulador busca ganho rápido com risco alto.",
+        "Isso: conservador prefere segurança."
+       ]
       ],
       [
        "Existe investimento com risco zero?",
        "Sim, a ação de empresa grande",
        "Sim, qualquer cripto",
-       "Não, mas alguns têm muito menos risco que outros",
-       "Sim, todo investimento de banco",
-       "C"
+       "Não, mas tem uns menos arriscados",
+       "Sim, todo investimento de banco grande é garantido",
+       "C",
+       [
+        "Ação de empresa grande também cai.",
+        "Cripto tem risco alto.",
+        "Isso: risco zero não existe, mas Tesouro Selic, por exemplo, tem risco bem baixo.",
+        "Nem todo investimento de banco tem garantia."
+       ]
       ]
      ]
     },
@@ -2190,17 +3330,29 @@
        "O que significa diversificar os investimentos?",
        "Colocar tudo no investimento que mais rendeu no ano",
        "Trocar de banco todo mês",
-       "Dividir o dinheiro entre investimentos diferentes",
+       "Dividir entre investimentos diferentes",
        "Investir só em renda fixa",
-       "C"
+       "C",
+       [
+        "Pôr tudo num só é o contrário de diversificar.",
+        "Trocar de banco não é diversificar.",
+        "Isso: dividir em vários tipos diminui o tombo se um for mal.",
+        "Só renda fixa é um tipo só."
+       ]
       ],
       [
        "Qual é o principal objetivo da diversificação?",
-       "Garantir lucro em qualquer situação",
-       "Reduzir o risco total da carteira",
+       "Garantir lucro em qualquer situação do mercado",
+       "Reduzir o risco",
        "Pagar menos imposto",
        "Aumentar a volatilidade",
-       "B"
+       "B",
+       [
+        "Nada garante lucro.",
+        "Isso: com dinheiro em vários lugares, um tombo pesa menos.",
+        "Diversificar não reduz imposto.",
+        "É o contrário: reduz o sobe e desce."
+       ]
       ],
       [
        "Ana pôs R$ 1.000 em uma só ação, que caiu 40%. Com quanto ficou?",
@@ -2208,63 +3360,111 @@
        "R$ 960",
        "R$ 400",
        "R$ 1.040",
-       "A"
+       "A",
+       [
+        "Isso: 40% de 1.000 = 400. Sobram R$ 600.",
+        "R$ 960 seria uma queda de 4%.",
+        "R$ 400 é o que ela perdeu, não o que sobrou.",
+        "Ela perdeu, não ganhou."
+       ]
       ],
       [
        "Qual carteira é MAIS diversificada?",
-       "Cinco ações de bancos",
+       "Cinco ações de bancos grandes e diferentes",
        "Tudo em uma criptomoeda",
        "Tudo em uma única ação",
        "Renda fixa, ações de setores diferentes e um FII",
-       "D"
+       "D",
+       [
+        "Mesmo diferentes, todos os bancos são do mesmo setor.",
+        "Uma cripto só é concentrar tudo.",
+        "Uma ação só é concentrar tudo.",
+        "Isso: mistura tipos e setores diferentes."
+       ]
       ],
       [
        "Por que 5 ações de bancos não é uma boa diversificação?",
        "Porque banco não tem ação",
        "Porque se o setor bancário for mal, todas tendem a cair juntas",
        "Porque é proibido",
-       "Porque ações de banco não pagam nada",
-       "B"
+       "Porque ações de banco não pagam nenhum dividendo",
+       "B",
+       [
+        "Banco tem ação na bolsa, sim.",
+        "Isso: se o setor bancário for mal, todas tendem a cair juntas.",
+        "Não é proibido, só é arriscado.",
+        "Bancos costumam pagar dividendos."
+       ]
       ],
       [
        "O que é um ETF?",
-       "Um empréstimo do governo",
+       "Um empréstimo do governo com juros baixos",
        "Um tipo de cartão de crédito",
        "Um fundo que acompanha uma cesta de ativos",
        "Uma conta poupança",
-       "C"
+       "C",
+       [
+        "ETF não é empréstimo.",
+        "ETF não é cartão.",
+        "Isso: com uma cota de ETF você tem um pedaço de várias empresas.",
+        "ETF não é poupança."
+       ]
       ],
       [
        "Diversificar elimina todo o risco?",
        "Sim, sempre",
        "Só se tiver mais de 10 ações",
-       "Sim, se for feito pelo banco",
-       "Não, reduz o risco mas não elimina",
-       "D"
+       "Sim, se for feito pelo banco ou pela corretora",
+       "Não, só reduz",
+       "D",
+       [
+        "Não: o risco diminui, mas não some.",
+        "Ter mais ações reduz o risco, não zera.",
+        "Quem faz não importa: o risco não some.",
+        "Isso: diversificar diminui o risco, mas não acaba com ele."
+       ]
       ],
       [
        "Qual destas é uma forma de diversificar?",
-       "Ter parte com liquidez e parte de longo prazo",
+       "Parte com liquidez, parte no longo prazo",
        "Colocar tudo na poupança",
-       "Comprar a mesma ação em dois bancos",
+       "Comprar a mesma ação em dois bancos diferentes",
        "Investir só no que um amigo indicou",
-       "A"
+       "A",
+       [
+        "Isso: misturar prazos também é diversificar.",
+        "Tudo num lugar só não é diversificar.",
+        "A mesma ação é o mesmo risco, em qualquer banco.",
+        "Indicação de amigo não é critério."
+       ]
       ],
       [
        "Quem tem pouco dinheiro pode diversificar como?",
-       "Não pode, diversificar é só pra rico",
+       "Não pode, diversificar é só pra quem já é rico",
        "Comprando cotas de um ETF",
        "Pedindo empréstimo",
        "Comprando uma ação só",
-       "B"
+       "B",
+       [
+        "Pode, sim: dá pra começar com pouco.",
+        "Isso: uma cota de ETF já traz várias empresas.",
+        "Empréstimo pra investir é arriscado.",
+        "Uma ação só é concentrar."
+       ]
       ],
       [
        "Diversificar é o mesmo que comprar de tudo sem critério?",
-       "Sim, quanto mais coisa melhor",
+       "Sim, quanto mais coisa diferente melhor",
        "Sim, se for barato",
        "Não, cada parte da carteira precisa ter um motivo",
        "Sim, desde que seja na bolsa",
-       "C"
+       "C",
+       [
+        "Mais coisa sem critério não é diversificar bem.",
+        "Barato não é critério.",
+        "Isso: cada investimento entra com um objetivo.",
+        "Na bolsa ou fora, precisa de critério."
+       ]
       ]
      ]
     },
@@ -2306,80 +3506,140 @@
        "Porque jovem paga menos imposto",
        "Porque os juros compostos têm mais tempo pra trabalhar",
        "Porque o banco dá bônus",
-       "Porque depois dos 30 não pode investir",
-       "B"
+       "Porque depois dos 30 anos não dá mais pra investir",
+       "B",
+       [
+        "Imposto não depende da idade.",
+        "Isso: com mais tempo, os juros rendem sobre juros por mais anos.",
+        "Banco não dá bônus por idade.",
+        "Dá pra investir em qualquer idade."
+       ]
       ],
       [
        "O que é inflação?",
-       "O aumento geral dos preços com o tempo",
-       "O rendimento da poupança",
+       "A alta geral dos preços",
+       "O rendimento da poupança corrigido todo ano",
        "A taxa do cartão",
        "O salário mínimo",
-       "A"
+       "A",
+       [
+        "Isso: inflação é os preços subindo com o tempo.",
+        "Poupança é outra coisa.",
+        "Taxa de cartão é juros.",
+        "Salário mínimo é outra coisa."
+       ]
       ],
       [
        "Com inflação de 5% ao ano, quanto custará daqui a um ano algo de R$ 100?",
        "R$ 95",
        "R$ 100",
        "R$ 150",
-       "Cerca de R$ 105",
-       "D"
+       "R$ 105",
+       "D",
+       [
+        "Com inflação os preços sobem, não caem.",
+        "Com 5% de inflação, o preço sobe.",
+        "R$ 150 seria 50% de inflação.",
+        "Isso: 100 + 5% = R$ 105."
+       ]
       ],
       [
        "O que acontece com dinheiro guardado no colchão durante anos?",
        "Rende juros compostos",
-       "Fica protegido pelo FGC",
+       "Fica protegido pelo FGC, como no banco",
        "Perde poder de compra por causa da inflação",
        "Dobra de valor",
-       "C"
+       "C",
+       [
+        "Dinheiro parado não rende nada.",
+        "FGC só cobre aplicações em banco.",
+        "Isso: os preços sobem e o mesmo dinheiro compra menos.",
+        "Não dobra: perde valor."
+       ]
       ],
       [
        "Pra não perder poder de compra, o investimento precisa:",
        "Render acima da inflação",
-       "Render qualquer valor",
+       "Render qualquer valor, desde que seja positivo",
        "Ficar parado",
        "Ser só em dinheiro vivo",
-       "A"
+       "A",
+       [
+        "Isso: abaixo da inflação, você perde poder de compra.",
+        "Se render menos que a inflação, você perde.",
+        "Parado perde pra inflação.",
+        "Dinheiro vivo perde pra inflação."
+       ]
       ],
       [
        "Por que vale ter um investimento próprio além do INSS?",
        "Porque o INSS não existe mais",
-       "Porque o benefício do INSS muitas vezes é menor que o salário da ativa",
-       "Porque o INSS é investimento de risco",
+       "O INSS costuma pagar menos",
+       "Porque o INSS é um investimento de risco como ações",
        "Porque é obrigatório por lei",
-       "B"
+       "B",
+       [
+        "O INSS existe, sim.",
+        "Isso: o benefício costuma ser menor que o salário da ativa.",
+        "INSS não é ação.",
+        "Investir por conta própria não é obrigatório."
+       ]
       ],
       [
        "O que é aposentadoria?",
        "Um tipo de empréstimo",
        "Um seguro de celular",
-       "Um investimento em ações",
+       "Um investimento em ações que a empresa faz por você",
        "O período em que a pessoa para de trabalhar e vive do que construiu",
-       "D"
+       "D",
+       [
+        "Não é empréstimo.",
+        "Não é seguro.",
+        "Aposentadoria é uma fase da vida, não um investimento.",
+        "Isso: é quando você para de trabalhar e vive do que construiu."
+       ]
       ],
       [
        "Qual hábito mais ajuda a planejar o futuro?",
-       "Esperar ganhar muito pra começar",
+       "Esperar ganhar muito pra começar a investir",
        "Investir só quando sobrar",
        "Guardar um valor fixo todo mês, mesmo pequeno",
        "Mudar de plano todo mês",
-       "C"
+       "C",
+       [
+        "Esperar faz perder o tempo, que é o maior aliado.",
+        "Quase nunca sobra.",
+        "Isso: constância vale mais que valor alto.",
+        "Mudar todo mês atrapalha o hábito."
+       ]
       ],
       [
        "Como as dívidas caras atrapalham o futuro?",
-       "Comem o dinheiro que iria pros investimentos",
-       "Aumentam a aposentadoria",
+       "Comem o dinheiro do investimento",
+       "Aumentam a aposentadoria de quem paga em dia",
        "Reduzem a inflação",
        "Não atrapalham",
-       "A"
+       "A",
+       [
+        "Isso: o que vai pra juros não vai pro seu futuro.",
+        "Dívida não aumenta aposentadoria.",
+        "Dívida não muda inflação.",
+        "Atrapalham, sim."
+       ]
       ],
       [
        "De quanto em quanto tempo vale revisar o plano de longo prazo?",
        "Nunca",
        "Uma vez por ano, aumentando o valor quando a renda subir",
        "Todo dia",
-       "Só na aposentadoria",
-       "B"
+       "Só quando chegar perto da aposentadoria",
+       "B",
+       [
+        "Sem revisar, o plano fica velho.",
+        "Isso: uma vez por ano, aumentando o valor quando a renda sobe.",
+        "Todo dia é ansiedade.",
+        "Aí é tarde pra ajustar."
+       ]
       ]
      ]
     }

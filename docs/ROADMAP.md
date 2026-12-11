@@ -103,6 +103,6 @@ Ideias para deixar as lições mais divertidas, dar recompensa ao acerto e conse
 
 1. [x] Explicação por alternativa + questão errada volta no fim (dez/2026)
 2. [x] Corrigir o viés da resposta mais longa (dez/2026: a certa é a mais longa em 42 de 210, antes 137)
-3. [ ] Tipos "golpe ou não?", "ordenar" e "calcular"
+3. [x] Tipos "golpe ou não?", "ordenar" e "calcular" (dez/2026: 3 golpe, 2 ordenar, 6 calcular nas trilhas 1 a 4)
 4. [ ] Combo, lição perfeita e baú
 5. [ ] PWA → teste fechado na Play Store

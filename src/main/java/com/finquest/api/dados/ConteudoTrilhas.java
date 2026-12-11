@@ -180,34 +180,39 @@ public class ConteudoTrilhas implements CommandLineRunner {
         }
     }
 
-    /** questoes: [enunciado, A, B, C, D, letraCerta, [explicacaoA, explicacaoB, explicacaoC, explicacaoD]] (explicações opcionais) */
+    /**
+     * questoes: cada uma num destes formatos.
+     *  - múltipla escolha (o de sempre): [enunciado, A, B, C, D, letraCerta, [explicacaoA, explicacaoB, explicacaoC, explicacaoD]]
+     *    (explicações opcionais);
+     *  - os outros tipos, como objeto:
+     *    {"tipo": "golpe", "enunciado": "...", "itens": [mensagens], "gabarito": "GSSG", "explicacoes": [uma por mensagem]}
+     *    {"tipo": "ordenar", "enunciado": "...", "itens": [itens], "gabarito": "CADB", "explicacoes": [uma por item],
+     *     "dados": {"topo": "Mais cara", "base": "Mais barata"}}
+     *    {"tipo": "calcular", "enunciado": "...", "gabarito": "1210", "explicacoes": ["a conta resolvida"],
+     *     "dados": {"prefixo": "R$", "tolerancia": 1}}
+     * Questão mal escrita (gabarito que não bate com os itens, item longo demais) faz a API não subir, com a mensagem do erro:
+     * melhor descobrir no teste do que um jogador travar numa questão sem resposta certa.
+     */
     private void salvarQuestoes(Long licaoId, JsonNode questoes) {
         List<Questao> atuais = new ArrayList<>(questoesAtuais.getOrDefault(licaoId, List.of()));
         atuais.sort(Comparator.comparing(Questao::getId));
         for (int i = 0; i < questoes.size(); i++) {
-            JsonNode q = questoes.get(i);
-            String[] v = new String[6];
-            for (int k = 0; k < 6; k++) v[k] = q.get(k).asText();
-            String[] e = new String[4];
-            JsonNode exps = q.get(6);
-            for (int k = 0; k < 4; k++) e[k] = exps != null && exps.has(k) ? exps.get(k).asText() : null;
+            Questao lida = lerQuestao(questoes.get(i));
             Questao questao = i < atuais.size() ? atuais.get(i) : new Questao();
-            if (questao.getId() != null && v[0].equals(questao.getEnunciado()) && v[1].equals(questao.getAlternativaA())
-                    && v[2].equals(questao.getAlternativaB()) && v[3].equals(questao.getAlternativaC())
-                    && v[4].equals(questao.getAlternativaD()) && v[5].equals(questao.getRespostaCorreta())
-                    && Objects.equals(e[0], questao.getExplicacaoA()) && Objects.equals(e[1], questao.getExplicacaoB())
-                    && Objects.equals(e[2], questao.getExplicacaoC()) && Objects.equals(e[3], questao.getExplicacaoD())) continue;
+            if (questao.getId() != null && mesmaQuestao(questao, lida)) continue;
             questao.setLicaoId(licaoId);
-            questao.setEnunciado(v[0]);
-            questao.setAlternativaA(v[1]);
-            questao.setAlternativaB(v[2]);
-            questao.setAlternativaC(v[3]);
-            questao.setAlternativaD(v[4]);
-            questao.setRespostaCorreta(v[5]);
-            questao.setExplicacaoA(e[0]);
-            questao.setExplicacaoB(e[1]);
-            questao.setExplicacaoC(e[2]);
-            questao.setExplicacaoD(e[3]);
+            questao.setTipo(lida.getTipo());
+            questao.setDados(lida.getDados());
+            questao.setEnunciado(lida.getEnunciado());
+            questao.setAlternativaA(lida.getAlternativaA());
+            questao.setAlternativaB(lida.getAlternativaB());
+            questao.setAlternativaC(lida.getAlternativaC());
+            questao.setAlternativaD(lida.getAlternativaD());
+            questao.setRespostaCorreta(lida.getRespostaCorreta());
+            questao.setExplicacaoA(lida.getExplicacaoA());
+            questao.setExplicacaoB(lida.getExplicacaoB());
+            questao.setExplicacaoC(lida.getExplicacaoC());
+            questao.setExplicacaoD(lida.getExplicacaoD());
             questaoRepository.save(questao);
             gravados++;
         }
@@ -216,5 +221,73 @@ public class ConteudoTrilhas implements CommandLineRunner {
             gravados += sobra.size();
             questaoRepository.deleteAll(sobra);
         }
+    }
+
+    private static boolean mesmaQuestao(Questao a, Questao b) {
+        return Objects.equals(a.getTipo(), b.getTipo()) && Objects.equals(a.getDados(), b.getDados())
+                && Objects.equals(a.getEnunciado(), b.getEnunciado())
+                && Objects.equals(a.getAlternativaA(), b.getAlternativaA()) && Objects.equals(a.getAlternativaB(), b.getAlternativaB())
+                && Objects.equals(a.getAlternativaC(), b.getAlternativaC()) && Objects.equals(a.getAlternativaD(), b.getAlternativaD())
+                && Objects.equals(a.getRespostaCorreta(), b.getRespostaCorreta())
+                && Objects.equals(a.getExplicacaoA(), b.getExplicacaoA()) && Objects.equals(a.getExplicacaoB(), b.getExplicacaoB())
+                && Objects.equals(a.getExplicacaoC(), b.getExplicacaoC()) && Objects.equals(a.getExplicacaoD(), b.getExplicacaoD());
+    }
+
+    /** Lê uma questão do arquivo (lista = múltipla escolha; objeto = os outros tipos). Público pro teste do conteúdo. */
+    public static Questao lerQuestao(JsonNode q) {
+        Questao questao = new Questao();
+        String[] itens = new String[4];
+        String[] e = new String[4];
+        if (q.isArray()) {
+            questao.setTipo(Questao.ESCOLHA);
+            questao.setEnunciado(q.get(0).asText());
+            for (int k = 0; k < 4; k++) itens[k] = q.get(k + 1).asText();
+            questao.setRespostaCorreta(q.get(5).asText());
+            JsonNode exps = q.get(6);
+            for (int k = 0; k < 4; k++) e[k] = exps != null && exps.has(k) ? exps.get(k).asText() : null;
+        } else {
+            String tipo = q.path("tipo").asText();
+            if (!List.of(Questao.GOLPE, Questao.ORDENAR, Questao.CALCULAR).contains(tipo)) {
+                throw new IllegalStateException("Tipo de questão desconhecido: \"" + tipo + "\"");
+            }
+            questao.setTipo(tipo);
+            questao.setEnunciado(q.path("enunciado").asText());
+            JsonNode lista = q.path("itens");
+            if (lista.size() > 4) throw new IllegalStateException("Até 4 itens por questão: " + questao.getEnunciado());
+            for (int k = 0; k < lista.size(); k++) itens[k] = lista.get(k).asText();
+            questao.setRespostaCorreta(q.path("gabarito").asText().trim().toUpperCase());
+            JsonNode exps = q.path("explicacoes");
+            for (int k = 0; k < 4; k++) e[k] = exps.has(k) ? exps.get(k).asText() : null;
+            if (q.has("dados")) questao.setDados(q.get("dados").toString());
+        }
+        questao.setAlternativaA(itens[0]);
+        questao.setAlternativaB(itens[1]);
+        questao.setAlternativaC(itens[2]);
+        questao.setAlternativaD(itens[3]);
+        questao.setExplicacaoA(e[0]);
+        questao.setExplicacaoB(e[1]);
+        questao.setExplicacaoC(e[2]);
+        questao.setExplicacaoD(e[3]);
+        validar(questao);
+        return questao;
+    }
+
+    private static void validar(Questao q) {
+        String g = q.getRespostaCorreta();
+        int n = q.getItens().size();
+        String problema = null;
+        if (q.getItens().stream().anyMatch(x -> x.length() > 255)) problema = "item com mais de 255 letras";
+        else if (!q.isCompleta()) problema = "faltam itens";
+        else switch (q.getTipo()) {
+            case Questao.GOLPE -> { if (!g.matches("[GS]{" + n + "}")) problema = "gabarito deve ter um G ou S por mensagem"; }
+            case Questao.ORDENAR -> {
+                List<String> letras = List.of("A", "B", "C", "D").subList(0, n);
+                if (g.length() != n || !g.chars().mapToObj(c -> String.valueOf((char) c)).sorted().toList().equals(letras))
+                    problema = "gabarito deve ter cada letra dos itens uma vez";
+            }
+            case Questao.CALCULAR -> { if (com.finquest.api.service.QuestaoService.numero(g) == null) problema = "gabarito deve ser um número"; }
+            default -> { if (!List.of("A", "B", "C", "D").subList(0, n).contains(g)) problema = "letra certa fora das alternativas"; }
+        }
+        if (problema != null) throw new IllegalStateException("Questão inválida (" + problema + "): " + q.getEnunciado());
     }
 }

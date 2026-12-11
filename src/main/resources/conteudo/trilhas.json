@@ -177,7 +177,19 @@
         "Desde 2024 existe limite: juros e encargos do rotativo não passam de 100% da dívida.",
         "1% ao mês seria baratíssimo. O limite é 100% do valor da dívida."
        ]
-      ]
+      ],
+      {
+       "tipo": "calcular",
+       "enunciado": "A fatura do cartão era R$ 800 e você pagou R$ 300. O resto foi pro rotativo a 15% ao mês. Quanto vai dever no mês seguinte?",
+       "gabarito": "575",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "Ficaram R$ 800 − R$ 300 = R$ 500. Os juros são 15% de R$ 500 = R$ 75. No mês seguinte: R$ 500 + R$ 75 = R$ 575."
+       ]
+      }
      ]
     },
     {
@@ -352,7 +364,28 @@
         "A conta de luz não mostra se o CPF está negativado.",
         "Streaming não tem nada a ver com cadastro de dívidas."
        ]
-      ]
+      ],
+      {
+       "tipo": "ordenar",
+       "enunciado": "Coloque as dívidas na ordem do método avalanche: da mais cara (juros mais altos) para a mais barata.",
+       "itens": [
+        "Consignado",
+        "Rotativo do cartão",
+        "Empréstimo pessoal",
+        "Cheque especial"
+       ],
+       "gabarito": "BDCA",
+       "dados": {
+        "topo": "Mais cara",
+        "base": "Mais barata"
+       },
+       "explicacoes": [
+        "Consignado é a mais barata: a parcela sai direto do salário, então o banco corre pouco risco e cobra menos juros.",
+        "Rotativo do cartão é a mais cara: tem uma das taxas mais altas do país. É a primeira a atacar.",
+        "Empréstimo pessoal costuma cobrar menos que o rotativo e o cheque especial, mas mais que o consignado.",
+        "Cheque especial vem logo depois do rotativo: a lei limita a 8% ao mês, o que ainda é caríssimo."
+       ]
+      }
      ]
     },
     {
@@ -527,7 +560,24 @@
         "Isso: o próximo passo é manter o controle e não voltar pro buraco.",
         "Cheque especial é das dívidas mais caras. É assim que se volta pro buraco."
        ]
-      ]
+      ],
+      {
+       "tipo": "golpe",
+       "enunciado": "Golpe ou não? Classifique cada oferta pra negociar a sua dívida.",
+       "itens": [
+        "No app oficial do Serasa Limpa Nome: \"Sua dívida de R$ 2.000 pode ser paga por R$ 600 à vista.\"",
+        "WhatsApp: \"Limpamos seu nome em 24h! Pague só a taxa de R$ 150 e tiramos seu CPF do Serasa.\"",
+        "WhatsApp: \"Feirão Desenrola! Acesse desenrola-dividas.com e informe a senha do seu banco.\"",
+        "No app do seu banco: \"Renegocie o cheque especial em 12 parcelas de R$ 90.\""
+       ],
+       "gabarito": "SGGS",
+       "explicacoes": [
+        "Seguro: o Serasa Limpa Nome é um canal oficial, e desconto grande à vista é comum em dívida antiga.",
+        "Golpe: ninguém precisa pagar adiantado pra negociar, e limpar o nome sem pagar a dívida não existe.",
+        "Golpe: programa oficial só vale em site terminado em gov.br, e nenhum canal sério pede a senha do banco.",
+        "Seguro: a proposta veio pelo app do próprio credor. Só aceite se a parcela couber no orçamento."
+       ]
+      }
      ]
     }
    ]
@@ -1224,7 +1274,19 @@
         "Investir bem começa por saber quanto dá pra investir.",
         "Isso: sem orçamento o dinheiro some e as contas pegam de surpresa."
        ]
-      ]
+      ],
+      {
+       "tipo": "calcular",
+       "enunciado": "Sua renda é R$ 2.400. No método 50-30-20, quanto vai pra poupança e investimentos?",
+       "gabarito": "480",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "20% de R$ 2.400 = 0,2 × 2.400 = R$ 480. O resto: R$ 1.200 (50%) pra necessidades e R$ 720 (30%) pra desejos."
+       ]
+      }
      ]
     },
     {
@@ -1394,7 +1456,40 @@
         "Isso: com reserva, um imprevisto não vira desespero.",
         "A reserva rende, sim, se estiver aplicada com liquidez diária."
        ]
-      ]
+      ],
+      {
+       "tipo": "ordenar",
+       "enunciado": "Sobrou dinheiro no mês. Coloque na ordem: o que vem primeiro até o que vem por último.",
+       "itens": [
+        "Investir na bolsa pensando no longo prazo",
+        "Pagar aluguel, luz e comida",
+        "Montar a reserva de emergência",
+        "Quitar o rotativo do cartão"
+       ],
+       "gabarito": "BDCA",
+       "dados": {
+        "topo": "Primeiro",
+        "base": "Por último"
+       },
+       "explicacoes": [
+        "Investir no longo prazo vem por último: sem reserva, um imprevisto obriga a vender na hora errada.",
+        "O essencial vem primeiro: ficar sem luz ou ser despejado custa mais caro que qualquer outra coisa da lista.",
+        "A reserva vem depois da dívida cara e antes da bolsa: ela é o primeiro objetivo de quem já não paga juros altos.",
+        "O rotativo vem logo depois do essencial: os juros dele crescem mais rápido do que qualquer investimento rende."
+       ]
+      },
+      {
+       "tipo": "calcular",
+       "enunciado": "Você gasta R$ 1.500 por mês. Quanto precisa guardar pra ter uma reserva de 6 meses?",
+       "gabarito": "9000",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "6 × R$ 1.500 = R$ 9.000. Se ainda está longe, comece pela reserva de 3 meses: 3 × R$ 1.500 = R$ 4.500."
+       ]
+      }
      ]
     }
    ]
@@ -1746,7 +1841,19 @@
         "Cheque especial é crédito caro.",
         "Frete pago só aumenta o custo."
        ]
-      ]
+      ],
+      {
+       "tipo": "calcular",
+       "enunciado": "O celular custa R$ 1.200 à vista ou 12 × R$ 125. Quanto você paga a mais se parcelar?",
+       "gabarito": "300",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "12 × R$ 125 = R$ 1.500. R$ 1.500 − R$ 1.200 = R$ 300 a mais só por parcelar."
+       ]
+      }
      ]
     },
     {
@@ -1916,7 +2023,24 @@
         "Print não é prova: se faz em segundos.",
         "Outro PIX só aumenta o prejuízo."
        ]
-      ]
+      ],
+      {
+       "tipo": "golpe",
+       "enunciado": "Golpe ou não? Classifique cada mensagem que chegou no seu celular.",
+       "itens": [
+        "Número desconhecido: \"Oi mãe, troquei de número, salva esse. Preciso pagar um boleto urgente, me faz um PIX de R$ 800 hoje?\"",
+        "Do número da sua prima que você já tinha salvo: \"Chego no almoço de domingo às 13h, levo a sobremesa!\"",
+        "Ligação: \"Aqui é da central de segurança do seu banco. Detectamos uma invasão. Faça um PIX de teste de R$ 1 pra proteger sua conta.\"",
+        "Notificação no app do banco, logo depois de você pagar o pão: \"PIX de R$ 25,00 para Padaria Pão Quente concluído.\""
+       ],
+       "gabarito": "GSGS",
+       "explicacoes": [
+        "Golpe: número novo, urgência e pedido de PIX são os três sinais do falso parente. Ligue pro número antigo antes de qualquer coisa.",
+        "Seguro: vem do número que você já conhecia e não pede dinheiro nenhum.",
+        "Golpe: banco nunca pede PIX \"de teste\" nem pra \"proteger a conta\". Desligue e ligue você mesmo pro número do cartão.",
+        "Seguro: é o aviso do seu próprio app, sobre um pagamento que você acabou de fazer, e não pede nada."
+       ]
+      }
      ]
     },
     {
@@ -2086,7 +2210,24 @@
         "Golpe usa site falso, não o oficial.",
         "Golpista pode usar o nome do gerente, mas o normal é ameaça e prazo curto."
        ]
-      ]
+      ],
+      {
+       "tipo": "golpe",
+       "enunciado": "Golpe ou não? Classifique cada situação.",
+       "itens": [
+        "SMS: \"BANCO: sua conta será bloqueada hoje. Regularize em bancobrasil-seguro.net\"",
+        "Anúncio: \"Tênis de R$ 600 por R$ 99, só hoje!\", numa loja que você nunca ouviu falar.",
+        "Pagando a conta de luz no app do banco, o beneficiário é a empresa de energia e o valor bate com a fatura.",
+        "Você pagaria o boleto da escola que chegou por e-mail, mas no app o beneficiário aparece como \"Carlos M. Pagamentos\"."
+       ],
+       "gabarito": "GGSG",
+       "explicacoes": [
+        "Golpe: ameaça de bloqueio, prazo curto e um endereço que não é o site oficial. Abra o app do banco você mesmo.",
+        "Golpe: preço bom demais e loja desconhecida. Pesquise o nome da loja com \"reclamação\" antes de comprar.",
+        "Seguro: beneficiário certo e valor certo são justamente o que você deve conferir antes de pagar.",
+        "Golpe: o beneficiário não é a escola. É o golpe do boleto falso: os números foram trocados e o dinheiro iria pra outra pessoa."
+       ]
+      }
      ]
     },
     {
@@ -2608,7 +2749,19 @@
         "12% ao mês é o valor do ano todo num mês só.",
         "0,1% ao mês daria pouco mais de 1% ao ano."
        ]
-      ]
+      ],
+      {
+       "tipo": "calcular",
+       "enunciado": "Uma dívida de R$ 1.500 tem juros de 2% ao mês. Quantos reais de juros entram no primeiro mês?",
+       "gabarito": "30",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "2% de R$ 1.500 = 0,02 × 1.500 = R$ 30."
+       ]
+      }
      ]
     },
     {
@@ -2778,7 +2931,19 @@
         "Valem pra qualquer idade. Começar cedo dá mais tempo.",
         "Imposto não depende de idade."
        ]
-      ]
+      ],
+      {
+       "tipo": "calcular",
+       "enunciado": "Você deve R$ 2.000 a 5% ao mês, com juros compostos. Quanto vai dever depois de 2 meses?",
+       "gabarito": "2205",
+       "dados": {
+        "prefixo": "R$",
+        "tolerancia": 1
+       },
+       "explicacoes": [
+        "Mês 1: R$ 2.000 + 5% (R$ 100) = R$ 2.100. Mês 2: R$ 2.100 + 5% (R$ 105) = R$ 2.205. Os R$ 5 a mais no 2º mês são juros sobre juros."
+       ]
+      }
      ]
     },
     {

@@ -40,7 +40,11 @@ public class QuestaoController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    /** Corpo: { "jogadorId": 1, "resposta": "B" }. Devolve { correta, respostaCorreta, vidas (só se errou) }. */
+    /**
+     * Corpo: { "jogadorId": 1, "resposta": "B", "revisao": false }.
+     * Devolve { correta, respostaCorreta, explicacao, explicacaoCorreta, vidas (só se errou) }.
+     * revisao = true na rodada do fim da lição em que as questões erradas voltam.
+     */
     @PostMapping("/{id}/conferir")
     public ResponseEntity<?> conferir(@PathVariable Long id, @RequestBody Map<String, Object> payload) {
         if (payload.get("jogadorId") == null || payload.get("resposta") == null) {
@@ -48,7 +52,8 @@ public class QuestaoController {
         }
         try {
             Long jogadorId = Long.valueOf(payload.get("jogadorId").toString());
-            return ResponseEntity.ok(questaoService.conferir(id, jogadorId, payload.get("resposta").toString()));
+            boolean revisao = Boolean.parseBoolean(String.valueOf(payload.getOrDefault("revisao", "false")));
+            return ResponseEntity.ok(questaoService.conferir(id, jogadorId, payload.get("resposta").toString(), revisao));
         } catch (IllegalArgumentException e) {
             return ResponseEntity.badRequest().body(Map.of("erro", e.getMessage()));
         } catch (IllegalStateException e) {

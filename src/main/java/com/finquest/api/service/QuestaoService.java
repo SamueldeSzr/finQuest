@@ -65,33 +65,46 @@ public class QuestaoService {
 
     /**
      * Confere a resposta de uma questão do quiz (POST /questoes/{id}/conferir).
-     * O gabarito não sai mais da API: o front manda a letra e recebe se acertou e qual era a certa.
+     * O gabarito não sai mais da API: o front manda a letra e recebe se acertou, qual era a certa
+     * e a explicação da alternativa escolhida e da certa.
      * Errar tira 1 vida aqui mesmo (antes o front chamava /vidas/perder). XP e moedas continuam vindo só
      * da conclusão da lição, como antes. Sem vidas e errou: IllegalStateException, e a certa não é revelada.
+     * revisao = true: é a rodada do fim da lição em que as erradas voltam (ver RespostaQuiz).
      */
-    public Map<String, Object> conferir(Long questaoId, Long jogadorId, String resposta) {
+    public Map<String, Object> conferir(Long questaoId, Long jogadorId, String resposta, boolean revisao) {
         Questao questao = questaoRepository.findById(questaoId)
                 .orElseThrow(() -> new IllegalArgumentException("Questão não encontrada"));
         String letra = resposta == null ? "" : resposta.trim().toUpperCase();
         if (!List.of("A", "B", "C", "D").contains(letra)) throw new IllegalArgumentException("Resposta deve ser A, B, C ou D.");
 
-        boolean correta = letra.equalsIgnoreCase(questao.getRespostaCorreta());
+        String certa = questao.getRespostaCorreta().trim().toUpperCase();
+        boolean correta = letra.equals(certa);
         Map<String, Object> r = new LinkedHashMap<>();
         if (!correta) r.put("vidas", vidaService.estado(vidaService.perderVida(jogadorId))); // sem vidas: para aqui
-        registrarResposta(jogadorId, questao, correta);
+        registrarResposta(jogadorId, questao, correta, revisao);
         r.put("correta", correta);
-        r.put("respostaCorreta", questao.getRespostaCorreta().toUpperCase());
+        r.put("respostaCorreta", certa);
+        r.put("explicacao", questao.explicacaoDe(letra));        // da alternativa que o jogador escolheu
+        r.put("explicacaoCorreta", questao.explicacaoDe(certa)); // da certa (igual à de cima quando acertou)
         return r;
     }
 
-    /** Guarda a resposta pra contar os acertos quando a lição for concluída (ver RespostaQuiz). */
-    private void registrarResposta(Long jogadorId, Questao questao, boolean correta) {
-        RespostaQuiz resposta = respostaQuizRepository.findByJogadorIdAndQuestaoId(jogadorId, questao.getId())
-                .orElseGet(RespostaQuiz::new);
+    /**
+     * Guarda a resposta pra contar os acertos quando a lição for concluída (ver RespostaQuiz).
+     * Na revisão, uma questão que já estava errada continua errada pra pontuação e só fica "corrigida" ao acertar.
+     */
+    private void registrarResposta(Long jogadorId, Questao questao, boolean correta, boolean revisao) {
+        Optional<RespostaQuiz> existente = respostaQuizRepository.findByJogadorIdAndQuestaoId(jogadorId, questao.getId());
+        RespostaQuiz resposta = existente.orElseGet(RespostaQuiz::new);
+        if (revisao && existente.isPresent() && !resposta.isCorreta()) {
+            resposta.setCorrigida(correta);
+        } else {
+            resposta.setCorreta(correta);
+            resposta.setCorrigida(false);
+        }
         resposta.setJogadorId(jogadorId);
         resposta.setQuestaoId(questao.getId());
         resposta.setLicaoId(questao.getLicaoId());
-        resposta.setCorreta(correta);
         resposta.setRespondidaEm(LocalDateTime.now());
         respostaQuizRepository.save(resposta);
     }

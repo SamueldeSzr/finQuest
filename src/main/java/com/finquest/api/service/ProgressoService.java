@@ -80,7 +80,8 @@ public class ProgressoService {
     /**
      * Conclusão completa de lição, usada por POST /progresso/concluir:
      * 1. confere que o jogador respondeu todas as questões da lição (por POST /questoes/{id}/conferir)
-     *    e conta os acertos AQUI, a partir dessas respostas: o número que o front manda é ignorado;
+     *    e acertou na revisão as que tinha errado, e conta os acertos AQUI, a partir dessas respostas
+     *    (vale a 1ª resposta; acertar na revisão não vira acerto): o número que o front manda é ignorado;
      * 2. registra o progresso (e a ofensiva, dentro de concluirLicao);
      * 3. na PRIMEIRA conclusão daquela lição, paga o XP e as moedas da lição.
      * Refazer uma lição já concluída não paga de novo (evita farmar moeda).
@@ -98,6 +99,10 @@ public class ProgressoService {
                 .filter(r -> questoesDaLicao.contains(r.getQuestaoId())).toList();
         if (respostas.size() < questoesDaLicao.size()) {
             throw new IllegalStateException("Responda todas as questões da lição antes de concluir.");
+        }
+        // As erradas voltam no fim da lição: só conclui quem acertou cada uma delas na revisão
+        if (respostas.stream().anyMatch(r -> !r.isCorreta() && !r.isCorrigida())) {
+            throw new IllegalStateException("Acerte as questões que você errou antes de concluir a lição.");
         }
         int totalQuestoes = questoesDaLicao.size();
         int pontuacao = (int) respostas.stream().filter(RespostaQuiz::isCorreta).count();

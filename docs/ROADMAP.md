@@ -101,8 +101,8 @@ Ideias para deixar as lições mais divertidas, dar recompensa ao acerto e conse
 
 ## 6. Prioridades sugeridas
 
-1. [ ] Explicação por alternativa + questão errada volta no fim
-2. [ ] Corrigir o viés da resposta mais longa
+1. [x] Explicação por alternativa + questão errada volta no fim (dez/2026)
+2. [x] Corrigir o viés da resposta mais longa (dez/2026: a certa é a mais longa em 42 de 210, antes 137)
 3. [ ] Tipos "golpe ou não?", "ordenar" e "calcular"
 4. [ ] Combo, lição perfeita e baú
 5. [ ] PWA → teste fechado na Play Store

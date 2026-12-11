@@ -10,6 +10,8 @@ import java.time.LocalDateTime;
  * Ao concluir a lição, o back conta os acertos daqui (antes o número vinha do navegador e dava pra inventar)
  * e apaga as respostas daquela lição: a próxima tentativa começa do zero.
  * Uma linha por jogador e questão: responder de novo a mesma questão troca a resposta anterior.
+ * Exceção: a rodada de revisão do fim da lição (questões erradas voltam). Aí o erro continua contando
+ * na pontuação e só marca "corrigida" quando o jogador acerta. A lição só conclui com todas corrigidas.
  */
 @Data
 @Entity
@@ -31,6 +33,13 @@ public class RespostaQuiz {
     private Long questaoId;
 
     private boolean correta;
+
+    /** Errou na primeira vez e acertou na revisão do fim da lição. Boolean (não boolean) pra coluna nova aceitar as linhas antigas. */
+    private Boolean corrigida;
+
+    public boolean isCorrigida() {
+        return Boolean.TRUE.equals(corrigida);
+    }
 
     private LocalDateTime respondidaEm;
 }

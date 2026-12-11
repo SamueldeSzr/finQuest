@@ -180,7 +180,7 @@ public class ConteudoTrilhas implements CommandLineRunner {
         }
     }
 
-    /** questoes: [enunciado, A, B, C, D, letraCerta] */
+    /** questoes: [enunciado, A, B, C, D, letraCerta, [explicacaoA, explicacaoB, explicacaoC, explicacaoD]] (explicações opcionais) */
     private void salvarQuestoes(Long licaoId, JsonNode questoes) {
         List<Questao> atuais = new ArrayList<>(questoesAtuais.getOrDefault(licaoId, List.of()));
         atuais.sort(Comparator.comparing(Questao::getId));
@@ -188,10 +188,15 @@ public class ConteudoTrilhas implements CommandLineRunner {
             JsonNode q = questoes.get(i);
             String[] v = new String[6];
             for (int k = 0; k < 6; k++) v[k] = q.get(k).asText();
+            String[] e = new String[4];
+            JsonNode exps = q.get(6);
+            for (int k = 0; k < 4; k++) e[k] = exps != null && exps.has(k) ? exps.get(k).asText() : null;
             Questao questao = i < atuais.size() ? atuais.get(i) : new Questao();
             if (questao.getId() != null && v[0].equals(questao.getEnunciado()) && v[1].equals(questao.getAlternativaA())
                     && v[2].equals(questao.getAlternativaB()) && v[3].equals(questao.getAlternativaC())
-                    && v[4].equals(questao.getAlternativaD()) && v[5].equals(questao.getRespostaCorreta())) continue;
+                    && v[4].equals(questao.getAlternativaD()) && v[5].equals(questao.getRespostaCorreta())
+                    && Objects.equals(e[0], questao.getExplicacaoA()) && Objects.equals(e[1], questao.getExplicacaoB())
+                    && Objects.equals(e[2], questao.getExplicacaoC()) && Objects.equals(e[3], questao.getExplicacaoD())) continue;
             questao.setLicaoId(licaoId);
             questao.setEnunciado(v[0]);
             questao.setAlternativaA(v[1]);
@@ -199,6 +204,10 @@ public class ConteudoTrilhas implements CommandLineRunner {
             questao.setAlternativaC(v[3]);
             questao.setAlternativaD(v[4]);
             questao.setRespostaCorreta(v[5]);
+            questao.setExplicacaoA(e[0]);
+            questao.setExplicacaoB(e[1]);
+            questao.setExplicacaoC(e[2]);
+            questao.setExplicacaoD(e[3]);
             questaoRepository.save(questao);
             gravados++;
         }
